@@ -12,6 +12,9 @@ from sklearn.metrics import (
 )
 from sklearn.model_selection import train_test_split
 
+# NEW: Model comparison dashboard
+from model_comparison_page import render_model_comparison
+
 # =========================================================
 # CONFIGURATION
 # =========================================================
@@ -268,6 +271,7 @@ with st.sidebar:
             "Salary Predictor",
             "Dataset Analytics",
             "Model Insights",
+            "Model Comparison",
             "About SalaryIQ"
         ]
     )
@@ -275,7 +279,8 @@ with st.sidebar:
     st.divider()
 
     st.markdown("### Model Information")
-    st.caption("Algorithm: Linear Regression")
+    st.caption("Predictor: Linear Regression")
+    st.caption("Comparison: 4 ML Algorithms")
     st.caption("Input: Years of Experience")
     st.caption("Output: Estimated Salary")
 
@@ -455,10 +460,6 @@ elif page == "Dataset Analytics":
 
     st.markdown("### Experience vs Salary")
 
-    chart_data = dataset.sort_values("YearsExperience").set_index(
-        "YearsExperience"
-    )
-
     st.scatter_chart(
         dataset,
         x="YearsExperience",
@@ -570,7 +571,22 @@ elif page == "Model Insights":
 
 
 # =========================================================
-# PAGE 4: ABOUT
+# PAGE 4: MODEL COMPARISON
+# =========================================================
+
+elif page == "Model Comparison":
+
+    render_hero(
+        "Compare Machine Learning Models.",
+        "Benchmark regression algorithms and inspect their performance.",
+        "MODEL COMPARISON LAB"
+    )
+
+    render_model_comparison(dataset)
+
+
+# =========================================================
+# PAGE 5: ABOUT
 # =========================================================
 
 elif page == "About SalaryIQ":
@@ -617,7 +633,8 @@ elif page == "About SalaryIQ":
     st.markdown("### Project Information")
 
     st.write("**Project:** SalaryIQ – Salary Prediction System")
-    st.write("**Algorithm:** Linear Regression")
+    st.write("**Prediction Algorithm:** Linear Regression")
+    st.write("**Comparison Algorithms:** Linear Regression, Polynomial Regression, Decision Tree and Random Forest")
     st.write("**Input Feature:** Years of Experience")
     st.write("**Prediction Target:** Salary")
     st.write("**Developer:** Mohammad Bilal Shaikh")
