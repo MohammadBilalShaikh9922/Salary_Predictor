@@ -426,6 +426,7 @@ if page == "Salary Predictor":
             mime="text/csv",
             use_container_width=True
         )
+        render_prediction_history()
 
     st.markdown("---")
     st.caption(
