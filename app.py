@@ -281,6 +281,7 @@ with st.sidebar:
             "Dataset Analytics",
             "Model Insights",
             "Model Comparison",
+            "Prediction History",
             "About SalaryIQ"
         ]
     )
@@ -382,10 +383,8 @@ if page == "Salary Predictor":
             "YearsExperience": [experience]
         })
 
-        # Calculate prediction first.
         prediction = float(model.predict(input_data)[0])
 
-        # Record the successfully calculated prediction.
         record_prediction(experience, prediction)
 
         st.markdown("---")
@@ -438,9 +437,6 @@ if page == "Salary Predictor":
             mime="text/csv",
             use_container_width=True
         )
-
-    # Always display prediction history on the Salary Predictor page.
-    render_prediction_history()
 
     st.markdown("---")
 
@@ -605,7 +601,22 @@ elif page == "Model Comparison":
 
 
 # =========================================================
-# PAGE 5: ABOUT
+# PAGE 5: PREDICTION HISTORY
+# =========================================================
+
+elif page == "Prediction History":
+
+    render_hero(
+        "Your Prediction History.",
+        "Review, analyze and download your previous salary predictions.",
+        "PREDICTION TRACKER"
+    )
+
+    render_prediction_history()
+
+
+# =========================================================
+# PAGE 6: ABOUT SALARYIQ
 # =========================================================
 
 elif page == "About SalaryIQ":
