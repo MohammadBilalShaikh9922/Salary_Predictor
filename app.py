@@ -3,8 +3,10 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import joblib
+
 from pathlib import Path
 from datetime import datetime
+
 from sklearn.metrics import (
     mean_absolute_error,
     mean_squared_error,
@@ -12,9 +14,12 @@ from sklearn.metrics import (
 )
 from sklearn.model_selection import train_test_split
 
-# NEW: Model comparison dashboard
 from model_comparison_page import render_model_comparison
-from prediction_history import record_prediction, render_prediction_history
+from prediction_history import (
+    record_prediction,
+    render_prediction_history
+)
+
 
 # =========================================================
 # CONFIGURATION
@@ -30,6 +35,7 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+
 
 # =========================================================
 # CUSTOM STYLING
@@ -196,6 +202,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 # =========================================================
 # LOAD MODEL AND DATA
 # =========================================================
@@ -255,6 +262,7 @@ test_predictions = model.predict(X_test)
 mae = mean_absolute_error(y_test, test_predictions)
 rmse = np.sqrt(mean_squared_error(y_test, test_predictions))
 r2 = r2_score(y_test, test_predictions)
+
 
 # =========================================================
 # SIDEBAR NAVIGATION
@@ -320,6 +328,7 @@ if page == "Salary Predictor":
 
     with col1:
         st.markdown("### Enter Your Experience")
+
         st.write(
             "Provide your professional experience to generate "
             "an estimated salary."
@@ -368,13 +377,16 @@ if page == "Salary Predictor":
         """, unsafe_allow_html=True)
 
     if predict_button:
-        record_prediction(experience, prediction)
 
         input_data = pd.DataFrame({
             "YearsExperience": [experience]
         })
 
+        # Calculate prediction first.
         prediction = float(model.predict(input_data)[0])
+
+        # Record the successfully calculated prediction.
+        record_prediction(experience, prediction)
 
         st.markdown("---")
         st.markdown("### Your Prediction")
@@ -426,9 +438,12 @@ if page == "Salary Predictor":
             mime="text/csv",
             use_container_width=True
         )
-        render_prediction_history()
+
+    # Always display prediction history on the Salary Predictor page.
+    render_prediction_history()
 
     st.markdown("---")
+
     st.caption(
         "Salary estimates are model outputs, not guaranteed compensation "
         "or verified market salary offers."
@@ -560,6 +575,7 @@ elif page == "Model Insights":
     )
 
     if hasattr(model, "coef_"):
+
         st.markdown("### Model Coefficients")
 
         st.metric(
@@ -637,7 +653,10 @@ elif page == "About SalaryIQ":
 
     st.write("**Project:** SalaryIQ – Salary Prediction System")
     st.write("**Prediction Algorithm:** Linear Regression")
-    st.write("**Comparison Algorithms:** Linear Regression, Polynomial Regression, Decision Tree and Random Forest")
+    st.write(
+        "**Comparison Algorithms:** Linear Regression, Polynomial Regression, "
+        "Decision Tree and Random Forest"
+    )
     st.write("**Input Feature:** Years of Experience")
     st.write("**Prediction Target:** Salary")
     st.write("**Developer:** Mohammad Bilal Shaikh")
