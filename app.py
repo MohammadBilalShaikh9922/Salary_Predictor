@@ -368,6 +368,7 @@ if page == "Salary Predictor":
         """, unsafe_allow_html=True)
 
     if predict_button:
+        record_prediction(experience, prediction)
 
         input_data = pd.DataFrame({
             "YearsExperience": [experience]
