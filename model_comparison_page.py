@@ -10,6 +10,7 @@ from model_benchmark import compare_models
 def render_model_comparison(dataset):
 
     st.markdown("## 🤖 Machine Learning Model Lab")
+
     st.write(
         "Compare multiple regression algorithms and examine "
         "their performance on the salary dataset."
@@ -21,11 +22,46 @@ def render_model_comparison(dataset):
         "The dataset is small, so results should be interpreted cautiously."
     )
 
-    if st.button("Run Model Benchmark", type="primary"):
-        st.session_state["salaryiq_benchmark_requested"] = True
+    # Check whether benchmark results already exist.
+    has_results = (
+        "salaryiq_benchmark_results" in st.session_state
+        and "salaryiq_benchmark_models" in st.session_state
+        and "salaryiq_benchmark_test_data" in st.session_state
+    )
 
-    if not st.session_state.get("salaryiq_benchmark_requested", False):
-        st.markdown("### Algorithms available")
+    button_label = (
+        "🔄 Run Benchmark Again"
+        if has_results
+        else "🚀 Run Model Benchmark"
+    )
+
+    run_benchmark = st.button(
+        button_label,
+        type="primary"
+    )
+
+    # Train models only when the user explicitly clicks the button.
+    if run_benchmark:
+
+        with st.spinner("Training and evaluating models..."):
+
+            try:
+                results, fitted_models, test_data = compare_models(dataset)
+
+                st.session_state["salaryiq_benchmark_results"] = results
+                st.session_state["salaryiq_benchmark_models"] = fitted_models
+                st.session_state["salaryiq_benchmark_test_data"] = test_data
+
+                st.success("Model benchmark completed successfully!")
+
+            except Exception as error:
+                st.error(f"Model benchmarking failed: {error}")
+                return
+
+    # If no benchmark has been run yet, show available algorithms.
+    if "salaryiq_benchmark_results" not in st.session_state:
+
+        st.markdown("### Algorithms Available")
 
         algorithms = [
             ("Linear Regression", "Baseline linear relationship"),
@@ -37,21 +73,13 @@ def render_model_comparison(dataset):
         for name, description in algorithms:
             st.markdown(f"**{name}** — {description}")
 
-        st.caption("Select Run Model Benchmark to start the comparison.")
+        st.caption(
+            "Select Run Model Benchmark to start the comparison."
+        )
+
         return
 
-    with st.spinner("Training and evaluating models..."):
-        try:
-            results, fitted_models, test_data = compare_models(dataset)
-
-            st.session_state["salaryiq_benchmark_results"] = results
-            st.session_state["salaryiq_benchmark_models"] = fitted_models
-            st.session_state["salaryiq_benchmark_test_data"] = test_data
-
-        except Exception as error:
-            st.error(f"Model benchmarking failed: {error}")
-            return
-
+    # Retrieve saved results instead of retraining.
     results = st.session_state["salaryiq_benchmark_results"]
     fitted_models = st.session_state["salaryiq_benchmark_models"]
     test_data = st.session_state["salaryiq_benchmark_test_data"]
@@ -73,8 +101,14 @@ def render_model_comparison(dataset):
     best_row = results.iloc[0]
 
     col1.metric("Selected Model", best_model_name)
-    col2.metric("Cross-validation MAE", f"{best_row['CV MAE']:,.2f}")
-    col3.metric("Test RMSE", f"{best_row['Test RMSE']:,.2f}")
+    col2.metric(
+        "Cross-validation MAE",
+        f"{best_row['CV MAE']:,.2f}"
+    )
+    col3.metric(
+        "Test RMSE",
+        f"{best_row['Test RMSE']:,.2f}"
+    )
 
     st.markdown("---")
     st.markdown("### Complete Model Comparison")
@@ -96,7 +130,7 @@ def render_model_comparison(dataset):
     )
 
     st.download_button(
-        "Download Model Comparison CSV",
+        "📥 Download Model Comparison CSV",
         data=results.to_csv(index=False).encode("utf-8"),
         file_name="salaryiq_model_comparison.csv",
         mime="text/csv"
@@ -135,6 +169,7 @@ def render_model_comparison(dataset):
     )
 
     comparison = test_data[selected_model].copy()
+
     comparison.index = range(1, len(comparison) + 1)
     comparison.index.name = "Test Record"
 
