@@ -14,6 +14,7 @@ from sklearn.model_selection import train_test_split
 
 # NEW: Model comparison dashboard
 from model_comparison_page import render_model_comparison
+from prediction_history import record_prediction, render_prediction_history
 
 # =========================================================
 # CONFIGURATION
