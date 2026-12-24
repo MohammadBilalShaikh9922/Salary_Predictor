@@ -1,5 +1,10 @@
 
-"""SalaryIQ - Prediction History Management."""
+"""
+SalaryIQ - Advanced Prediction History Management.
+
+Stores salary predictions and the professional factors
+used to generate them in the current Streamlit session.
+"""
 
 from datetime import datetime
 
@@ -10,22 +15,35 @@ import streamlit as st
 HISTORY_KEY = "salaryiq_prediction_history"
 
 
-def record_prediction(experience, prediction):
-    """Save a prediction in the current user's Streamlit session."""
+def record_prediction(experience, prediction, input_data=None):
+    """
+    Save a prediction and its input factors.
+
+    input_data should be a one-row DataFrame containing
+    the seven prediction features.
+    """
 
     if HISTORY_KEY not in st.session_state:
         st.session_state[HISTORY_KEY] = []
 
-    st.session_state[HISTORY_KEY].append({
-        "Date & Time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+    record = {
+        "Date & Time": datetime.now().strftime(
+            "%Y-%m-%d %H:%M:%S"
+        ),
         "Years of Experience": float(experience),
-        "Estimated Salary": round(float(prediction), 2),
-        "Model": "Linear Regression"
-    })
+        "Estimated Salary (INR)": round(float(prediction), 2),
+        "Model": "Random Forest"
+    }
+
+    if input_data is not None and not input_data.empty:
+        for column in input_data.columns:
+            record[column] = input_data.iloc[0][column]
+
+    st.session_state[HISTORY_KEY].append(record)
 
 
 def render_prediction_history():
-    """Display, download, and clear the prediction history."""
+    """Display, download, and clear prediction history."""
 
     st.markdown("---")
     st.markdown("## 📊 Prediction History")
@@ -41,25 +59,69 @@ def render_prediction_history():
 
     history_df = pd.DataFrame(history)
 
+    salary_column = "Estimated Salary (INR)"
+
     total_predictions = len(history_df)
-    average_prediction = history_df["Estimated Salary"].mean()
-    highest_prediction = history_df["Estimated Salary"].max()
+    average_prediction = history_df[salary_column].mean()
+    highest_prediction = history_df[salary_column].max()
+    lowest_prediction = history_df[salary_column].min()
 
-    col1, col2, col3 = st.columns(3)
+    col1, col2, col3, col4 = st.columns(4)
 
-    col1.metric("Total Predictions", total_predictions)
-    col2.metric("Average Estimate", f"{average_prediction:,.2f}")
-    col3.metric("Highest Estimate", f"{highest_prediction:,.2f}")
+    col1.metric(
+        "Total Predictions",
+        total_predictions
+    )
 
+    col2.metric(
+        "Average Estimate",
+        f"₹{average_prediction:,.0f}"
+    )
+
+    col3.metric(
+        "Highest Estimate",
+        f"₹{highest_prediction:,.0f}"
+    )
+
+    col4.metric(
+        "Lowest Estimate",
+        f"₹{lowest_prediction:,.0f}"
+    )
+
+    st.markdown("---")
     st.markdown("### Your Previous Predictions")
 
+    display_history = history_df.iloc[::-1].reset_index(drop=True)
+
     st.dataframe(
-        history_df.iloc[::-1],
+        display_history,
         use_container_width=True,
         hide_index=True
     )
 
-    csv_data = history_df.to_csv(index=False).encode("utf-8")
+    st.markdown("---")
+    st.markdown("### Prediction Trends")
+
+    trend_data = history_df.copy()
+
+    trend_data["Prediction Number"] = range(
+        1,
+        len(trend_data) + 1
+    )
+
+    trend_data = trend_data.set_index("Prediction Number")
+
+    st.line_chart(
+        trend_data[[salary_column]],
+        use_container_width=True
+    )
+
+    st.markdown("---")
+    st.markdown("### Export Your History")
+
+    csv_data = history_df.to_csv(
+        index=False
+    ).encode("utf-8")
 
     col1, col2 = st.columns(2)
 
@@ -79,3 +141,8 @@ def render_prediction_history():
         ):
             st.session_state[HISTORY_KEY] = []
             st.rerun()
+
+    st.caption(
+        "History is stored in the current Streamlit session. "
+        "It may not persist after the session ends."
+    )
