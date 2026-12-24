@@ -1,18 +1,22 @@
 
-import streamlit as st
-import pandas as pd
-import numpy as np
-import joblib
+"""
+SalaryIQ - Salary Intelligence Platform
+Multi-feature salary prediction dashboard.
+"""
 
 from pathlib import Path
 from datetime import datetime
 
-from sklearn.metrics import (
-    mean_absolute_error,
-    mean_squared_error,
-    r2_score
+import pandas as pd
+import streamlit as st
+
+from model_training import (
+    FEATURE_COLUMNS,
+    CATEGORICAL_FEATURES,
+    load_salary_dataset,
+    train_salary_model,
+    predict_salary
 )
-from sklearn.model_selection import train_test_split
 
 from model_comparison_page import render_model_comparison
 from prediction_history import (
@@ -26,8 +30,6 @@ from prediction_history import (
 # =========================================================
 
 ROOT = Path(__file__).resolve().parent
-MODEL_PATH = ROOT / "model.pkl"
-DATA_PATH = ROOT / "Salary_Data.csv"
 
 st.set_page_config(
     page_title="SalaryIQ | Salary Intelligence",
@@ -204,64 +206,60 @@ st.markdown("""
 
 
 # =========================================================
-# LOAD MODEL AND DATA
+# LOAD DATA AND TRAIN MODEL
 # =========================================================
-
-@st.cache_resource
-def load_model():
-    return joblib.load(MODEL_PATH)
-
 
 @st.cache_data
 def load_dataset():
-    return pd.read_csv(DATA_PATH)
+    return load_salary_dataset()
+
+
+@st.cache_resource
+def load_trained_model():
+    data = load_dataset()
+    return train_salary_model(data)
 
 
 try:
-    model = load_model()
     dataset = load_dataset()
-
-    required_columns = {"YearsExperience", "Salary"}
-
-    if not required_columns.issubset(dataset.columns):
-        st.error("The dataset does not contain the required columns.")
-        st.stop()
-
-    dataset = dataset[["YearsExperience", "Salary"]].copy()
-    dataset = dataset.dropna()
-
-    if dataset.empty:
-        st.error("The salary dataset is empty.")
-        st.stop()
-
-except FileNotFoundError as error:
-    st.error(f"Required project file not found: {error}")
-    st.stop()
+    model, metrics, model_comparison = load_trained_model()
 
 except Exception as error:
-    st.error(f"Unable to load the application: {error}")
+    st.error(f"Unable to initialize SalaryIQ: {error}")
+    st.info(
+        "Check that Salary_Data.csv and model_training.py "
+        "are present and committed in your repository."
+    )
     st.stop()
 
 
 # =========================================================
-# MODEL EVALUATION
+# HELPER FUNCTIONS
 # =========================================================
 
-X = dataset[["YearsExperience"]]
-y = dataset["Salary"]
+def render_hero(title, subtitle, label):
+    st.markdown(f"""
+    <div class="hero">
+        <div class="hero-label">{label}</div>
+        <h1>{title}</h1>
+        <p>{subtitle}</p>
+    </div>
+    """, unsafe_allow_html=True)
 
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.2,
-    random_state=0
-)
 
-test_predictions = model.predict(X_test)
+def format_salary(value):
+    return f"₹{value:,.0f}"
 
-mae = mean_absolute_error(y_test, test_predictions)
-rmse = np.sqrt(mean_squared_error(y_test, test_predictions))
-r2 = r2_score(y_test, test_predictions)
+
+def get_category_options(column):
+    values = (
+        dataset[column]
+        .dropna()
+        .astype(str)
+        .unique()
+        .tolist()
+    )
+    return sorted(values)
 
 
 # =========================================================
@@ -289,28 +287,14 @@ with st.sidebar:
     st.divider()
 
     st.markdown("### Model Information")
-    st.caption("Predictor: Linear Regression")
+    st.caption("Predictor: Random Forest")
     st.caption("Comparison: 4 ML Algorithms")
-    st.caption("Input: Years of Experience")
-    st.caption("Output: Estimated Salary")
+    st.caption("Input: 7 Salary Factors")
+    st.caption("Currency: Indian Rupees (INR)")
 
     st.divider()
 
     st.caption("Developed by Mohammad Bilal Shaikh")
-
-
-# =========================================================
-# HERO SECTION
-# =========================================================
-
-def render_hero(title, subtitle, label):
-    st.markdown(f"""
-    <div class="hero">
-        <div class="hero-label">{label}</div>
-        <h1>{title}</h1>
-        <p>{subtitle}</p>
-    </div>
-    """, unsafe_allow_html=True)
 
 
 # =========================================================
@@ -321,129 +305,178 @@ if page == "Salary Predictor":
 
     render_hero(
         "Know Your Earning Potential.",
-        "Estimate salary using machine learning and professional experience.",
+        "Estimate salary using multiple professional and career factors.",
         "SALARY PREDICTION WORKSPACE"
     )
 
-    col1, col2 = st.columns([1.15, 0.85], gap="large")
+    st.markdown("### Enter Your Professional Details")
 
-    with col1:
-        st.markdown("### Enter Your Experience")
+    st.write(
+        "Complete the fields below to generate a personalized "
+        "machine learning salary estimate."
+    )
 
-        st.write(
-            "Provide your professional experience to generate "
-            "an estimated salary."
-        )
+    with st.form("salary_prediction_form"):
 
-        max_experience = float(dataset["YearsExperience"].max())
+        col1, col2 = st.columns(2, gap="large")
 
-        experience = st.number_input(
-            "Years of Experience",
-            min_value=0.0,
-            max_value=50.0,
-            value=2.0,
-            step=0.5,
-            help="Enter your total professional experience in years."
-        )
+        with col1:
+            experience = st.number_input(
+                "Years of Experience",
+                min_value=0.0,
+                max_value=50.0,
+                value=2.0,
+                step=0.5
+            )
 
-        st.caption(
-            f"Dataset experience range: "
-            f"{dataset['YearsExperience'].min():.1f} to "
-            f"{max_experience:.1f} years"
-        )
+            education = st.selectbox(
+                "Education Level",
+                get_category_options("EducationLevel")
+            )
 
-        predict_button = st.button(
+            job_role = st.selectbox(
+                "Job Role",
+                get_category_options("JobRole")
+            )
+
+            industry = st.selectbox(
+                "Industry",
+                get_category_options("Industry")
+            )
+
+        with col2:
+            location = st.selectbox(
+                "Work Location",
+                get_category_options("Location")
+            )
+
+            company_size = st.selectbox(
+                "Company Size",
+                get_category_options("CompanySize")
+            )
+
+            primary_skill = st.selectbox(
+                "Primary Skill",
+                get_category_options("PrimarySkill")
+            )
+
+            st.markdown("#### Prediction Currency")
+            st.info("Indian Rupee (INR) · Annual Salary")
+
+        predict_button = st.form_submit_button(
             "Calculate Estimated Salary  →",
             use_container_width=True
         )
 
-    with col2:
-        st.markdown("### How It Works")
-
-        st.markdown("""
-        <div class="info-card">
-            <h4>01 · Experience Analysis</h4>
-            <p>Your experience is provided to the trained prediction model.</p>
-        </div>
-        <br>
-        <div class="info-card">
-            <h4>02 · Machine Learning</h4>
-            <p>Linear Regression estimates salary based on learned relationships.</p>
-        </div>
-        <br>
-        <div class="info-card">
-            <h4>03 · Salary Estimation</h4>
-            <p>Your estimated salary is displayed with supporting information.</p>
-        </div>
-        """, unsafe_allow_html=True)
-
     if predict_button:
 
-        input_data = pd.DataFrame({
-            "YearsExperience": [experience]
-        })
+        input_data = pd.DataFrame([{
+            "YearsExperience": experience,
+            "EducationLevel": education,
+            "JobRole": job_role,
+            "Industry": industry,
+            "Location": location,
+            "CompanySize": company_size,
+            "PrimarySkill": primary_skill
+        }])
 
-        prediction = float(model.predict(input_data)[0])
+        try:
+            prediction = predict_salary(model, input_data)
 
-        record_prediction(experience, prediction)
+            record_prediction(experience, prediction)
 
-        st.markdown("---")
-        st.markdown("### Your Prediction")
+            st.markdown("---")
+            st.markdown("### Your Prediction")
 
-        st.markdown(f"""
-        <div class="result-card">
-            <div class="result-caption">Estimated Annual Salary</div>
-            <div class="result-value">{prediction:,.2f}</div>
-            <p style="color:#b7d9d2; margin-bottom:0;">
-                Based on {experience:.1f} years of professional experience
-            </p>
-        </div>
-        """, unsafe_allow_html=True)
+            st.markdown(f"""
+            <div class="result-card">
+                <div class="result-caption">
+                    Estimated Annual Salary
+                </div>
+                <div class="result-value">
+                    ₹{prediction:,.2f}
+                </div>
+                <p style="color:#b7d9d2; margin-bottom:0;">
+                    Estimated using seven professional and career factors.
+                </p>
+            </div>
+            """, unsafe_allow_html=True)
 
-        if experience > max_experience:
-            st.warning(
-                "Your experience is above the maximum experience in the "
-                "training dataset. This estimate involves extrapolation "
-                "and may be less reliable."
+            st.markdown("#### Prediction Summary")
+
+            summary1, summary2, summary3 = st.columns(3)
+
+            summary1.metric(
+                "Experience",
+                f"{experience:.1f} years"
             )
 
-        elif experience < float(dataset["YearsExperience"].min()):
-            st.warning(
-                "Your experience is below the minimum experience in "
-                "the training dataset. Treat this estimate cautiously."
+            summary2.metric(
+                "Job Role",
+                job_role
             )
 
-        st.markdown("#### Prediction Summary")
+            summary3.metric(
+                "Estimated Salary",
+                format_salary(prediction)
+            )
 
-        summary_col1, summary_col2 = st.columns(2)
+            st.markdown("#### Your Submitted Details")
 
-        with summary_col1:
-            st.metric("Experience", f"{experience:.1f} years")
+            st.dataframe(
+                input_data,
+                use_container_width=True,
+                hide_index=True
+            )
 
-        with summary_col2:
-            st.metric("Estimated Salary", f"{prediction:,.2f}")
+            report = input_data.copy()
+            report["Estimated Annual Salary (INR)"] = round(
+                prediction, 2
+            )
+            report["Prediction Date"] = datetime.now().strftime(
+                "%Y-%m-%d %H:%M:%S"
+            )
 
-        report = pd.DataFrame({
-            "Date": [datetime.now().strftime("%Y-%m-%d %H:%M:%S")],
-            "Years of Experience": [experience],
-            "Estimated Salary": [round(prediction, 2)],
-            "Model": ["Linear Regression"]
-        })
+            st.download_button(
+                "⬇ Download Prediction Report",
+                data=report.to_csv(index=False).encode("utf-8"),
+                file_name="salaryiq_prediction_report.csv",
+                mime="text/csv",
+                use_container_width=True
+            )
 
-        st.download_button(
-            "⬇ Download Prediction Report",
-            data=report.to_csv(index=False).encode("utf-8"),
-            file_name="salary_prediction_report.csv",
-            mime="text/csv",
-            use_container_width=True
-        )
+        except Exception as error:
+            st.error(f"Prediction failed: {error}")
 
     st.markdown("---")
 
-    st.caption(
-        "Salary estimates are model outputs, not guaranteed compensation "
-        "or verified market salary offers."
-    )
+    st.markdown("### How SalaryIQ Works")
+
+    col1, col2, col3 = st.columns(3)
+
+    with col1:
+        st.markdown("""
+        <div class="info-card">
+            <h4>01 · Career Profile</h4>
+            <p>Provide experience, education, role and professional details.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with col2:
+        st.markdown("""
+        <div class="info-card">
+            <h4>02 · Machine Learning</h4>
+            <p>The trained Random Forest model analyzes the supplied factors.</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+    with col3:
+        st.markdown("""
+        <div class="info-card">
+            <h4>03 · Salary Estimation</h4>
+            <p>Receive an estimated annual salary in Indian Rupees.</p>
+        </div>
+        """, unsafe_allow_html=True)
 
 
 # =========================================================
@@ -454,7 +487,7 @@ elif page == "Dataset Analytics":
 
     render_hero(
         "Explore Salary Data.",
-        "Understand the relationship between professional experience and salary.",
+        "Discover patterns across professional roles, industries and locations.",
         "DATA ANALYTICS"
     )
 
@@ -465,9 +498,9 @@ elif page == "Dataset Analytics":
 
     metric1, metric2, metric3, metric4 = st.columns(4)
 
-    metric1.metric("Total Records", total_records)
-    metric2.metric("Average Salary", f"{average_salary:,.0f}")
-    metric3.metric("Highest Salary", f"{highest_salary:,.0f}")
+    metric1.metric("Total Records", f"{total_records:,}")
+    metric2.metric("Average Salary", format_salary(average_salary))
+    metric3.metric("Highest Salary", format_salary(highest_salary))
     metric4.metric("Average Experience", f"{average_experience:.1f} yrs")
 
     st.markdown("---")
@@ -479,13 +512,48 @@ elif page == "Dataset Analytics":
         x="YearsExperience",
         y="Salary",
         x_label="Years of Experience",
-        y_label="Salary",
+        y_label="Annual Salary (INR)",
         use_container_width=True
     )
 
+    st.markdown("---")
+    st.markdown("### Salary Distribution by Category")
+
+    category = st.selectbox(
+        "Choose a category",
+        [
+            "JobRole",
+            "EducationLevel",
+            "Industry",
+            "Location",
+            "CompanySize",
+            "PrimarySkill"
+        ]
+    )
+
+    category_summary = (
+        dataset.groupby(category)["Salary"]
+        .mean()
+        .sort_values(ascending=False)
+        .reset_index()
+    )
+
+    category_summary["Salary"] = category_summary["Salary"].round(0)
+
+    st.bar_chart(
+        category_summary.set_index(category),
+        y="Salary",
+        use_container_width=True
+    )
+
+    st.markdown("---")
     st.markdown("### Dataset Overview")
 
-    tab1, tab2 = st.tabs(["Data Preview", "Statistical Summary"])
+    tab1, tab2, tab3 = st.tabs([
+        "Data Preview",
+        "Statistical Summary",
+        "Dataset Information"
+    ])
 
     with tab1:
         st.dataframe(
@@ -496,15 +564,43 @@ elif page == "Dataset Analytics":
 
     with tab2:
         st.dataframe(
-            dataset.describe().round(2),
+            dataset.describe(include="all").transpose(),
             use_container_width=True
+        )
+
+    with tab3:
+        information = pd.DataFrame({
+            "Column": dataset.columns,
+            "Data Type": [
+                str(dtype) for dtype in dataset.dtypes
+            ],
+            "Missing Values": [
+                int(dataset[column].isna().sum())
+                for column in dataset.columns
+            ],
+            "Unique Values": [
+                int(dataset[column].nunique())
+                for column in dataset.columns
+            ]
+        })
+
+        st.dataframe(
+            information,
+            use_container_width=True,
+            hide_index=True
         )
 
     st.download_button(
         "⬇ Download Dataset",
         data=dataset.to_csv(index=False).encode("utf-8"),
-        file_name="salary_dataset.csv",
+        file_name="salaryiq_dataset.csv",
         mime="text/csv"
+    )
+
+    st.warning(
+        "This version uses a synthetic educational dataset. "
+        "Its values are simulated and do not represent verified "
+        "salary survey results."
     )
 
 
@@ -516,7 +612,7 @@ elif page == "Model Insights":
 
     render_hero(
         "Understand the Model.",
-        "Evaluate the performance of the trained salary prediction model.",
+        "Explore how the trained machine learning model performs.",
         "MODEL PERFORMANCE"
     )
 
@@ -524,65 +620,83 @@ elif page == "Model Insights":
 
     metric1, metric2, metric3 = st.columns(3)
 
-    metric1.metric("Mean Absolute Error", f"{mae:,.2f}")
-    metric2.metric("Root Mean Squared Error", f"{rmse:,.2f}")
-    metric3.metric("R² Score", f"{r2:.4f}")
+    metric1.metric(
+        "Mean Absolute Error",
+        format_salary(metrics["MAE"])
+    )
+
+    metric2.metric(
+        "Root Mean Squared Error",
+        format_salary(metrics["RMSE"])
+    )
+
+    metric3.metric(
+        "R² Score",
+        f"{metrics['R2']:.4f}"
+    )
 
     st.caption(
-        "Metrics are calculated on a held-out test set using the same "
-        "80/20 split configuration as the original training notebook."
+        "Evaluation uses a held-out test set. Results are specific "
+        "to this synthetic dataset and should not be treated as "
+        "proof of real-world salary prediction accuracy."
+    )
+
+    st.markdown("---")
+
+    st.markdown("### Training Information")
+
+    info1, info2, info3 = st.columns(3)
+
+    info1.metric(
+        "Training Records",
+        metrics["Training Records"]
+    )
+
+    info2.metric(
+        "Testing Records",
+        metrics["Testing Records"]
+    )
+
+    info3.metric(
+        "Input Features",
+        len(FEATURE_COLUMNS)
     )
 
     st.markdown("---")
 
     st.markdown("### Actual vs Predicted Salary")
 
-    comparison = pd.DataFrame({
-        "Actual Salary": y_test.to_numpy(),
-        "Predicted Salary": test_predictions
-    })
-
     st.dataframe(
-        comparison.round(2),
+        model_comparison.round(2),
         use_container_width=True,
         hide_index=True
     )
 
-    st.markdown("### Model Relationship")
+    st.markdown("### Actual vs Predicted Visualization")
 
-    experience_range = np.linspace(
-        dataset["YearsExperience"].min(),
-        dataset["YearsExperience"].max(),
-        100
-    )
-
-    prediction_curve = model.predict(
-        pd.DataFrame({"YearsExperience": experience_range})
-    )
-
-    relationship = pd.DataFrame({
-        "Years of Experience": experience_range,
-        "Predicted Salary": prediction_curve
-    }).set_index("Years of Experience")
+    chart_data = model_comparison.reset_index(drop=True)
+    chart_data.index = range(1, len(chart_data) + 1)
+    chart_data.index.name = "Test Record"
 
     st.line_chart(
-        relationship,
+        chart_data,
         use_container_width=True
     )
 
-    if hasattr(model, "coef_"):
+    st.markdown("---")
 
-        st.markdown("### Model Coefficients")
+    st.markdown("### Model Configuration")
 
-        st.metric(
-            "Estimated Salary Change per Additional Year",
-            f"{float(model.coef_[0]):,.2f}"
-        )
+    st.write("**Algorithm:** Random Forest Regressor")
+    st.write("**Number of Trees:** 300")
+    st.write("**Maximum Tree Depth:** 18")
+    st.write("**Training/Test Split:** 80% / 20%")
+    st.write("**Preprocessing:** Scaling and One-Hot Encoding")
 
-        st.caption(
-            "This is the fitted linear relationship in the dataset's "
-            "salary units. It is not a guaranteed salary increase."
-        )
+    st.info(
+        "Categorical features are converted into numerical "
+        "representations through One-Hot Encoding before training."
+    )
 
 
 # =========================================================
@@ -614,6 +728,11 @@ elif page == "Prediction History":
 
     render_prediction_history()
 
+    st.caption(
+        "Prediction history is currently stored in the active "
+        "Streamlit session. It may not persist between sessions."
+    )
+
 
 # =========================================================
 # PAGE 6: ABOUT SALARYIQ
@@ -623,20 +742,37 @@ elif page == "About SalaryIQ":
 
     render_hero(
         "About SalaryIQ.",
-        "A machine learning project focused on salary estimation and data-driven insights.",
+        "A multi-feature machine learning project focused on salary estimation.",
         "PROJECT OVERVIEW"
     )
 
     st.markdown("### Project Description")
 
     st.write("""
-    SalaryIQ is an interactive salary prediction application that uses
-    Linear Regression to estimate salary based on years of professional
-    experience.
+    SalaryIQ is an interactive salary intelligence platform.
 
-    It combines a machine learning model with an interactive dashboard
-    to demonstrate prediction, data analysis, and model evaluation.
+    It uses multiple professional and career-related factors to
+    estimate annual salary. The application combines machine learning,
+    data analytics, model evaluation and prediction tracking in one
+    dashboard.
     """)
+
+    st.markdown("### Prediction Features")
+
+    feature_labels = {
+        "YearsExperience": "Years of Experience",
+        "EducationLevel": "Education Level",
+        "JobRole": "Job Role",
+        "Industry": "Industry",
+        "Location": "Work Location",
+        "CompanySize": "Company Size",
+        "PrimarySkill": "Primary Skill"
+    }
+
+    for feature in FEATURE_COLUMNS:
+        st.markdown(f"- **{feature_labels.get(feature, feature)}**")
+
+    st.markdown("---")
 
     st.markdown("### Technology Stack")
 
@@ -653,23 +789,26 @@ elif page == "About SalaryIQ":
 
     st.markdown("""
     1. Load the salary dataset.
-    2. Prepare experience and salary features.
-    3. Split the data into training and testing sets.
-    4. Train a Linear Regression model.
-    5. Evaluate the trained model.
-    6. Generate salary estimates from user inputs.
+    2. Validate and prepare numerical and categorical features.
+    3. Preprocess missing values and categorical variables.
+    4. Split the dataset into training and testing sets.
+    5. Train a Random Forest regression pipeline.
+    6. Evaluate model performance.
+    7. Generate salary estimates from user inputs.
+    8. Compare multiple machine learning algorithms.
     """)
 
     st.markdown("### Project Information")
 
-    st.write("**Project:** SalaryIQ – Salary Prediction System")
-    st.write("**Prediction Algorithm:** Linear Regression")
+    st.write("**Project:** SalaryIQ – Salary Intelligence Platform")
+    st.write("**Prediction Algorithm:** Random Forest Regressor")
     st.write(
-        "**Comparison Algorithms:** Linear Regression, Polynomial Regression, "
-        "Decision Tree and Random Forest"
+        "**Comparison Algorithms:** Linear Regression, Decision Tree, "
+        "Random Forest and Extra Trees"
     )
-    st.write("**Input Feature:** Years of Experience")
-    st.write("**Prediction Target:** Salary")
+    st.write("**Input Features:** 7")
+    st.write("**Prediction Target:** Annual Salary")
+    st.write("**Currency:** INR")
     st.write("**Developer:** Mohammad Bilal Shaikh")
 
     st.markdown("---")
@@ -677,9 +816,11 @@ elif page == "About SalaryIQ":
     st.markdown("### Important Disclaimer")
 
     st.info(
-        "This application is an educational machine learning demonstration. "
-        "Predictions are based on a small dataset and should not be treated "
-        "as actual salary offers or guaranteed market compensation."
+        "SalaryIQ is an educational machine learning demonstration. "
+        "The current dataset contains synthetic simulated records, "
+        "not verified salary survey data. Predictions are estimates "
+        "and must not be treated as actual salary offers or guaranteed "
+        "market compensation."
     )
 
 
