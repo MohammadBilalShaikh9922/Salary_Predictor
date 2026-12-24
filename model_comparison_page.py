@@ -1,33 +1,143 @@
 
-"""SalaryIQ - Interactive Model Comparison Dashboard."""
+"""
+SalaryIQ - Advanced Interactive Model Comparison Dashboard.
 
-import streamlit as st
+Features:
+- Four regression algorithms
+- Automatic dataset-change detection
+- Cross-validation and test-set comparisons
+- Actual vs predicted salary inspection
+- CSV export of benchmark results
+"""
+
+import hashlib
+
 import pandas as pd
+import streamlit as st
 
 from model_benchmark import compare_models
 
+
+# =========================================================
+# SESSION STATE KEYS
+# =========================================================
+
+RESULTS_KEY = "salaryiq_benchmark_results"
+MODELS_KEY = "salaryiq_benchmark_models"
+TEST_DATA_KEY = "salaryiq_benchmark_test_data"
+FINGERPRINT_KEY = "salaryiq_benchmark_dataset_fingerprint"
+
+
+# =========================================================
+# DATASET VERSION DETECTION
+# =========================================================
+
+def get_dataset_fingerprint(dataset):
+    """Create a fingerprint to detect changes in the dataset."""
+
+    dataset_bytes = dataset.to_csv(
+        index=False
+    ).encode("utf-8")
+
+    return hashlib.sha256(dataset_bytes).hexdigest()
+
+
+def clear_benchmark_results():
+    """Remove previously saved benchmark results."""
+
+    for key in [
+        RESULTS_KEY,
+        MODELS_KEY,
+        TEST_DATA_KEY,
+        FINGERPRINT_KEY
+    ]:
+        st.session_state.pop(key, None)
+
+
+# =========================================================
+# MAIN COMPARISON DASHBOARD
+# =========================================================
 
 def render_model_comparison(dataset):
 
     st.markdown("## 🤖 Machine Learning Model Lab")
 
     st.write(
-        "Compare multiple regression algorithms and examine "
-        "their performance on the salary dataset."
+        "Compare four regression algorithms using multiple "
+        "professional and career-related salary factors."
     )
 
     st.info(
-        "Models are evaluated using a held-out test set and "
-        "5-fold cross-validation on the training data. "
-        "The dataset is small, so results should be interpreted cautiously."
+        "Each algorithm uses the same training and testing split. "
+        "Performance is evaluated with 5-fold cross-validation "
+        "and a separate test set."
     )
 
-    # Check whether benchmark results already exist.
-    has_results = (
-        "salaryiq_benchmark_results" in st.session_state
-        and "salaryiq_benchmark_models" in st.session_state
-        and "salaryiq_benchmark_test_data" in st.session_state
+    current_fingerprint = get_dataset_fingerprint(dataset)
+
+    # Detect whether the dataset has changed since the last benchmark.
+    saved_fingerprint = st.session_state.get(FINGERPRINT_KEY)
+
+    if (
+        saved_fingerprint is not None
+        and saved_fingerprint != current_fingerprint
+    ):
+        clear_benchmark_results()
+
+        st.warning(
+            "The dataset has changed. Previous benchmark results "
+            "were cleared. Run a new benchmark to evaluate the "
+            "updated dataset."
+        )
+
+    # Verify that all required results exist.
+    has_results = all(
+        key in st.session_state
+        for key in [
+            RESULTS_KEY,
+            MODELS_KEY,
+            TEST_DATA_KEY
+        ]
     )
+
+    # =====================================================
+    # AVAILABLE ALGORITHMS
+    # =====================================================
+
+    st.markdown("### Algorithms Available")
+
+    algorithms = [
+        (
+            "Linear Regression",
+            "A simple baseline model that learns linear relationships."
+        ),
+        (
+            "Decision Tree",
+            "Learns non-linear patterns using decision rules."
+        ),
+        (
+            "Random Forest",
+            "Combines multiple decision trees to improve prediction stability."
+        ),
+        (
+            "Extra Trees",
+            "Uses randomized decision trees to capture complex patterns."
+        )
+    ]
+
+    algorithm_columns = st.columns(2)
+
+    for index, (name, description) in enumerate(algorithms):
+
+        with algorithm_columns[index % 2]:
+            st.markdown(f"**{name}**")
+            st.caption(description)
+
+    st.markdown("---")
+
+    # =====================================================
+    # RUN BENCHMARK
+    # =====================================================
 
     button_label = (
         "🔄 Run Benchmark Again"
@@ -37,78 +147,103 @@ def render_model_comparison(dataset):
 
     run_benchmark = st.button(
         button_label,
-        type="primary"
+        type="primary",
+        use_container_width=True
     )
 
-    # Train models only when the user explicitly clicks the button.
     if run_benchmark:
 
-        with st.spinner("Training and evaluating models..."):
+        with st.spinner(
+            "Training and evaluating all four models. Please wait..."
+        ):
 
             try:
-                results, fitted_models, test_data = compare_models(dataset)
+                results, fitted_models, test_data = compare_models(
+                    dataset
+                )
 
-                st.session_state["salaryiq_benchmark_results"] = results
-                st.session_state["salaryiq_benchmark_models"] = fitted_models
-                st.session_state["salaryiq_benchmark_test_data"] = test_data
+                st.session_state[RESULTS_KEY] = results
+                st.session_state[MODELS_KEY] = fitted_models
+                st.session_state[TEST_DATA_KEY] = test_data
+                st.session_state[FINGERPRINT_KEY] = current_fingerprint
 
-                st.success("Model benchmark completed successfully!")
+                st.success(
+                    "All four models were benchmarked successfully!"
+                )
+
+                has_results = True
 
             except Exception as error:
-                st.error(f"Model benchmarking failed: {error}")
+                st.error(
+                    f"Model benchmarking failed: {error}"
+                )
                 return
 
-    # If no benchmark has been run yet, show available algorithms.
-    if "salaryiq_benchmark_results" not in st.session_state:
+    # =====================================================
+    # EMPTY STATE
+    # =====================================================
 
-        st.markdown("### Algorithms Available")
+    if not has_results:
 
-        algorithms = [
-            ("Linear Regression", "Baseline linear relationship"),
-            ("Polynomial Regression", "Captures simple curved relationships"),
-            ("Decision Tree", "Learns non-linear decision rules"),
-            ("Random Forest", "Combines multiple decision trees")
-        ]
-
-        for name, description in algorithms:
-            st.markdown(f"**{name}** — {description}")
-
-        st.caption(
-            "Select Run Model Benchmark to start the comparison."
+        st.info(
+            "Click Run Model Benchmark to train and compare "
+            "the four available regression algorithms."
         )
 
         return
 
-    # Retrieve saved results instead of retraining.
-    results = st.session_state["salaryiq_benchmark_results"]
-    fitted_models = st.session_state["salaryiq_benchmark_models"]
-    test_data = st.session_state["salaryiq_benchmark_test_data"]
+    # =====================================================
+    # RETRIEVE BENCHMARK RESULTS
+    # =====================================================
 
-    best_model_name = results.iloc[0]["Model"]
+    results = st.session_state[RESULTS_KEY]
+    fitted_models = st.session_state[MODELS_KEY]
+    test_data = st.session_state[TEST_DATA_KEY]
 
-    st.success(f"Lowest cross-validation MAE: {best_model_name}")
+    if results.empty:
+        st.warning("No benchmark results are available.")
+        return
+
+    best_row = results.iloc[0]
+    best_model_name = best_row["Model"]
+
+    st.success(
+        f"Best model in this experiment: {best_model_name}"
+    )
 
     st.caption(
-        "This is the best result by cross-validation MAE, "
-        "not a guarantee of future prediction performance."
+        "The selected model has the lowest cross-validation MAE "
+        "in this benchmark. This does not guarantee better "
+        "performance on future real-world data."
     )
+
+    # =====================================================
+    # PERFORMANCE OVERVIEW
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### Performance Overview")
 
     col1, col2, col3 = st.columns(3)
 
-    best_row = results.iloc[0]
+    col1.metric(
+        "Best Performing Model",
+        best_model_name
+    )
 
-    col1.metric("Selected Model", best_model_name)
     col2.metric(
         "Cross-validation MAE",
-        f"{best_row['CV MAE']:,.2f}"
+        f"₹{best_row['CV MAE']:,.2f}"
     )
+
     col3.metric(
         "Test RMSE",
-        f"{best_row['Test RMSE']:,.2f}"
+        f"₹{best_row['Test RMSE']:,.2f}"
     )
+
+    # =====================================================
+    # COMPLETE COMPARISON TABLE
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### Complete Model Comparison")
@@ -119,9 +254,9 @@ def render_model_comparison(dataset):
         include="number"
     ).columns
 
-    display_results[numeric_columns] = display_results[
-        numeric_columns
-    ].round(4)
+    display_results[numeric_columns] = (
+        display_results[numeric_columns].round(4)
+    )
 
     st.dataframe(
         display_results,
@@ -129,12 +264,21 @@ def render_model_comparison(dataset):
         hide_index=True
     )
 
+    csv_data = results.to_csv(
+        index=False
+    ).encode("utf-8")
+
     st.download_button(
         "📥 Download Model Comparison CSV",
-        data=results.to_csv(index=False).encode("utf-8"),
+        data=csv_data,
         file_name="salaryiq_model_comparison.csv",
-        mime="text/csv"
+        mime="text/csv",
+        use_container_width=True
     )
+
+    # =====================================================
+    # ERROR COMPARISON
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### Error Comparison")
@@ -143,7 +287,19 @@ def render_model_comparison(dataset):
         ["CV MAE", "Test MAE", "Test RMSE"]
     ]
 
-    st.bar_chart(error_chart)
+    st.bar_chart(
+        error_chart,
+        use_container_width=True
+    )
+
+    st.caption(
+        "Lower MAE and RMSE values generally indicate "
+        "smaller prediction errors."
+    )
+
+    # =====================================================
+    # R2 COMPARISON
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### R² Score Comparison")
@@ -152,53 +308,92 @@ def render_model_comparison(dataset):
         ["CV R²", "Test R²"]
     ]
 
-    st.bar_chart(r2_chart)
+    st.bar_chart(
+        r2_chart,
+        use_container_width=True
+    )
 
     st.caption(
-        "R² can be negative on small test sets. A negative score means "
-        "the model performed worse than predicting the test-set mean."
+        "R² measures how well the model explains variation in "
+        "the target. A negative score means the model performed "
+        "worse than predicting the test-set mean."
     )
+
+    # =====================================================
+    # ACTUAL VS PREDICTED
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### Actual vs Predicted Salary")
 
+    available_models = list(fitted_models.keys())
+
     selected_model = st.selectbox(
         "Choose a model to inspect",
-        options=list(fitted_models.keys()),
-        index=list(fitted_models.keys()).index(best_model_name)
+        options=available_models,
+        index=available_models.index(best_model_name)
     )
 
     comparison = test_data[selected_model].copy()
 
-    comparison.index = range(1, len(comparison) + 1)
+    comparison.index = range(
+        1,
+        len(comparison) + 1
+    )
+
     comparison.index.name = "Test Record"
+
+    st.markdown("#### Prediction Details")
 
     st.dataframe(
         comparison.round(2),
         use_container_width=True
     )
 
-    chart_data = comparison.reset_index()
+    chart_data = comparison.copy()
 
-    st.markdown("#### Prediction Details")
+    st.markdown("#### Actual vs Predicted Visualization")
 
-    st.bar_chart(
-        chart_data.set_index("Test Record")[
-            ["Actual Salary", "Predicted Salary"]
-        ]
+    st.line_chart(
+        chart_data,
+        use_container_width=True
     )
+
+    # =====================================================
+    # MODEL SELECTION NOTES
+    # =====================================================
 
     st.markdown("---")
     st.markdown("### Model Selection Notes")
 
     st.write(
-        f"The model with the lowest cross-validation MAE in this run "
-        f"is **{best_model_name}**."
+        f"The model with the lowest cross-validation MAE "
+        f"in this experiment is **{best_model_name}**."
+    )
+
+    st.write(
+        f"Its cross-validation MAE is "
+        f"₹{best_row['CV MAE']:,.2f}, while its test-set "
+        f"MAE is ₹{best_row['Test MAE']:,.2f}."
     )
 
     st.warning(
-        "The dataset contains only a small number of records. "
-        "A model that performs best in this experiment may not "
-        "generalize well to new salary data. Collecting more "
-        "representative records is recommended."
+        "SalaryIQ currently uses synthetic educational data. "
+        "Benchmark scores describe performance on this simulated "
+        "dataset and should not be interpreted as verified "
+        "real-world salary prediction accuracy."
     )
+
+    # =====================================================
+    # RESET BENCHMARK
+    # =====================================================
+
+    st.markdown("---")
+
+    if st.button(
+        "🗑 Clear Benchmark Results",
+        use_container_width=True
+    ):
+        clear_benchmark_results()
+        st.rerun()
+s
