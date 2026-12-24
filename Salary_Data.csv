@@ -1,0 +1,1501 @@
+YearsExperience,EducationLevel,JobRole,Industry,Location,CompanySize,PrimarySkill,Salary,Currency,SalaryPeriod,DataType
+5.6,Bachelor's,Data Scientist,Education,Chennai,Medium,Python / Machine Learning,1352000,INR,Annual,Synthetic
+6.8,Master's,Cybersecurity Analyst,Information Technology,Pune,Startup,Security / Networking,1279000,INR,Annual,Synthetic
+5.2,Bachelor's,Business Analyst,Manufacturing,Kolkata,Small,Excel / Power BI,786000,INR,Annual,Synthetic
+9.9,Bachelor's,Backend Developer,Telecommunications,Chennai,Large,Python / Java,1610000,INR,Annual,Synthetic
+13.8,PhD,Backend Developer,Education,Ahmedabad,Large,Python / Java,2154000,INR,Annual,Synthetic
+5.0,Bachelor's,AI Engineer,E-commerce,Kolkata,Enterprise,Python / Deep Learning,1779000,INR,Annual,Synthetic
+6.9,Master's,Data Scientist,Banking & Finance,Ahmedabad,Large,Python / Machine Learning,1630000,INR,Annual,Synthetic
+18.6,Master's,Cloud Engineer,Education,Chennai,Medium,AWS / Azure,2703000,INR,Annual,Synthetic
+1.4,Diploma,Machine Learning Engineer,Manufacturing,Pune,Medium,Python / TensorFlow,1108000,INR,Annual,Synthetic
+9.5,Bachelor's,Data Scientist,E-commerce,Mumbai,Small,Python / Machine Learning,1979000,INR,Annual,Synthetic
+14.4,Master's,Data Engineer,Healthcare,Chennai,Large,SQL / Spark,2631000,INR,Annual,Synthetic
+3.4,PhD,DevOps Engineer,Healthcare,Hyderabad,Medium,Docker / Kubernetes,1376000,INR,Annual,Synthetic
+1.4,Bachelor's,Cloud Engineer,E-commerce,Ahmedabad,Small,AWS / Azure,853000,INR,Annual,Synthetic
+3.2,Bachelor's,Cybersecurity Analyst,Healthcare,Chennai,Enterprise,Security / Networking,941000,INR,Annual,Synthetic
+18.4,Bachelor's,Cloud Engineer,Healthcare,Jaipur,Medium,AWS / Azure,2580000,INR,Annual,Synthetic
+0.7,Bachelor's,Cybersecurity Analyst,Healthcare,Mumbai,Startup,Security / Networking,664000,INR,Annual,Synthetic
+4.2,Master's,Data Engineer,Information Technology,Hyderabad,Medium,SQL / Spark,1376000,INR,Annual,Synthetic
+1.1,Bachelor's,Data Scientist,Consulting,Ahmedabad,Enterprise,Python / Machine Learning,1103000,INR,Annual,Synthetic
+2.7,Master's,AI Engineer,Banking & Finance,Mumbai,Enterprise,Python / Deep Learning,1710000,INR,Annual,Synthetic
+12.6,Master's,Backend Developer,Banking & Finance,Hyderabad,Medium,Python / Java,1978000,INR,Annual,Synthetic
+5.2,Bachelor's,Data Engineer,Banking & Finance,Ahmedabad,Enterprise,SQL / Spark,1587000,INR,Annual,Synthetic
+11.6,Bachelor's,Frontend Developer,Consulting,Delhi NCR,Enterprise,JavaScript / React,1468000,INR,Annual,Synthetic
+12.0,Master's,Machine Learning Engineer,E-commerce,Ahmedabad,Large,Python / TensorFlow,2646000,INR,Annual,Synthetic
+17.1,Master's,DevOps Engineer,Healthcare,Delhi NCR,Enterprise,Docker / Kubernetes,2465000,INR,Annual,Synthetic
+0.6,Master's,Cybersecurity Analyst,E-commerce,Jaipur,Medium,Security / Networking,771000,INR,Annual,Synthetic
+17.1,Diploma,Business Analyst,Information Technology,Jaipur,Large,Excel / Power BI,1672000,INR,Annual,Synthetic
+12.6,Bachelor's,Frontend Developer,Healthcare,Kochi,Medium,JavaScript / React,1389000,INR,Annual,Synthetic
+3.7,Bachelor's,Cybersecurity Analyst,Banking & Finance,Mumbai,Large,Security / Networking,1033000,INR,Annual,Synthetic
+15.6,Master's,Data Engineer,Education,Delhi NCR,Small,SQL / Spark,2389000,INR,Annual,Synthetic
+17.2,Bachelor's,Backend Developer,Information Technology,Mumbai,Large,Python / Java,2276000,INR,Annual,Synthetic
+5.5,Bachelor's,Backend Developer,E-commerce,Bengaluru,Enterprise,Python / Java,1355000,INR,Annual,Synthetic
+18.4,Bachelor's,Machine Learning Engineer,Education,Hyderabad,Medium,Python / TensorFlow,3225000,INR,Annual,Synthetic
+9.4,Bachelor's,Data Scientist,Education,Kolkata,Enterprise,Python / Machine Learning,1925000,INR,Annual,Synthetic
+12.3,Master's,Data Engineer,Telecommunications,Chennai,Medium,SQL / Spark,2353000,INR,Annual,Synthetic
+19.7,Bachelor's,AI Engineer,Banking & Finance,Jaipur,Small,Python / Deep Learning,3646000,INR,Annual,Synthetic
+7.5,Bachelor's,Data Analyst,Healthcare,Bengaluru,Startup,SQL / Python,985000,INR,Annual,Synthetic
+16.4,Master's,AI Engineer,Banking & Finance,Kolkata,Large,Python / Deep Learning,3463000,INR,Annual,Synthetic
+6.7,Master's,Cybersecurity Analyst,Manufacturing,Ahmedabad,Medium,Security / Networking,1181000,INR,Annual,Synthetic
+16.1,Bachelor's,Software Developer,Healthcare,Kochi,Medium,Java / Python,1974000,INR,Annual,Synthetic
+12.2,Bachelor's,Business Analyst,Manufacturing,Bengaluru,Large,Excel / Power BI,1325000,INR,Annual,Synthetic
+4.7,PhD,Data Scientist,Manufacturing,Ahmedabad,Medium,Python / Machine Learning,1549000,INR,Annual,Synthetic
+8.6,Master's,Cybersecurity Analyst,Consulting,Pune,Medium,Security / Networking,1481000,INR,Annual,Synthetic
+6.7,Bachelor's,Cloud Engineer,Healthcare,Delhi NCR,Enterprise,AWS / Azure,1525000,INR,Annual,Synthetic
+2.0,Bachelor's,Frontend Developer,Consulting,Chennai,Large,JavaScript / React,740000,INR,Annual,Synthetic
+1.1,Bachelor's,Data Analyst,E-commerce,Kochi,Large,SQL / Python,677000,INR,Annual,Synthetic
+7.3,Diploma,DevOps Engineer,Manufacturing,Ahmedabad,Medium,Docker / Kubernetes,1352000,INR,Annual,Synthetic
+0.9,Master's,Backend Developer,Manufacturing,Kochi,Enterprise,Python / Java,858000,INR,Annual,Synthetic
+3.7,Diploma,AI Engineer,Education,Jaipur,Small,Python / Deep Learning,1289000,INR,Annual,Synthetic
+14.6,Diploma,Cloud Engineer,E-commerce,Chennai,Small,AWS / Azure,2259000,INR,Annual,Synthetic
+14.3,Master's,Cybersecurity Analyst,Education,Ahmedabad,Startup,Security / Networking,1704000,INR,Annual,Synthetic
+14.9,Master's,Cybersecurity Analyst,Healthcare,Pune,Medium,Security / Networking,1883000,INR,Annual,Synthetic
+6.7,Master's,Machine Learning Engineer,E-commerce,Delhi NCR,Large,Python / TensorFlow,1874000,INR,Annual,Synthetic
+17.9,Bachelor's,Frontend Developer,E-commerce,Pune,Large,JavaScript / React,1785000,INR,Annual,Synthetic
+12.1,Bachelor's,Backend Developer,Manufacturing,Ahmedabad,Medium,Python / Java,1729000,INR,Annual,Synthetic
+3.0,Bachelor's,Backend Developer,Telecommunications,Kochi,Startup,Python / Java,850000,INR,Annual,Synthetic
+3.3,Bachelor's,Data Analyst,Information Technology,Kolkata,Large,SQL / Python,796000,INR,Annual,Synthetic
+14.0,Bachelor's,Data Engineer,Education,Jaipur,Enterprise,SQL / Spark,2444000,INR,Annual,Synthetic
+3.9,Bachelor's,Data Scientist,Education,Bengaluru,Small,Python / Machine Learning,1229000,INR,Annual,Synthetic
+10.4,Bachelor's,Cloud Engineer,Information Technology,Kochi,Small,AWS / Azure,1854000,INR,Annual,Synthetic
+19.8,Master's,Cloud Engineer,Consulting,Delhi NCR,Small,AWS / Azure,2875000,INR,Annual,Synthetic
+0.6,PhD,DevOps Engineer,Manufacturing,Kolkata,Medium,Docker / Kubernetes,889000,INR,Annual,Synthetic
+0.8,Diploma,Cloud Engineer,Information Technology,Ahmedabad,Small,AWS / Azure,736000,INR,Annual,Synthetic
+19.9,Bachelor's,Frontend Developer,E-commerce,Kolkata,Medium,JavaScript / React,1793000,INR,Annual,Synthetic
+11.9,Bachelor's,DevOps Engineer,Education,Hyderabad,Large,Docker / Kubernetes,1892000,INR,Annual,Synthetic
+3.0,Bachelor's,Frontend Developer,Healthcare,Kolkata,Medium,JavaScript / React,643000,INR,Annual,Synthetic
+18.0,Bachelor's,Software Developer,Consulting,Kolkata,Medium,Java / Python,2183000,INR,Annual,Synthetic
+17.7,Bachelor's,AI Engineer,E-commerce,Jaipur,Startup,Python / Deep Learning,3232000,INR,Annual,Synthetic
+11.0,Master's,Frontend Developer,Banking & Finance,Chennai,Enterprise,JavaScript / React,1354000,INR,Annual,Synthetic
+12.6,Bachelor's,Data Analyst,Healthcare,Delhi NCR,Medium,SQL / Python,1444000,INR,Annual,Synthetic
+5.8,Master's,Backend Developer,Telecommunications,Delhi NCR,Medium,Python / Java,1317000,INR,Annual,Synthetic
+1.5,Diploma,Cybersecurity Analyst,Manufacturing,Mumbai,Startup,Security / Networking,629000,INR,Annual,Synthetic
+12.1,Diploma,Machine Learning Engineer,Consulting,Pune,Large,Python / TensorFlow,2405000,INR,Annual,Synthetic
+6.2,Bachelor's,Backend Developer,Banking & Finance,Pune,Enterprise,Python / Java,1424000,INR,Annual,Synthetic
+13.4,Bachelor's,Data Scientist,Consulting,Kolkata,Startup,Python / Machine Learning,2249000,INR,Annual,Synthetic
+16.8,Bachelor's,Cloud Engineer,Telecommunications,Chennai,Small,AWS / Azure,2416000,INR,Annual,Synthetic
+0.9,PhD,Backend Developer,Banking & Finance,Jaipur,Small,Python / Java,923000,INR,Annual,Synthetic
+12.1,Bachelor's,Software Developer,Consulting,Ahmedabad,Large,Java / Python,1810000,INR,Annual,Synthetic
+5.0,Bachelor's,Machine Learning Engineer,Healthcare,Mumbai,Enterprise,Python / TensorFlow,1541000,INR,Annual,Synthetic
+17.5,Bachelor's,Data Engineer,Telecommunications,Mumbai,Medium,SQL / Spark,2992000,INR,Annual,Synthetic
+5.4,Bachelor's,Cloud Engineer,Manufacturing,Hyderabad,Medium,AWS / Azure,1553000,INR,Annual,Synthetic
+12.4,Bachelor's,DevOps Engineer,Information Technology,Kochi,Large,Docker / Kubernetes,1745000,INR,Annual,Synthetic
+11.3,Bachelor's,Backend Developer,Banking & Finance,Pune,Large,Python / Java,1799000,INR,Annual,Synthetic
+8.2,Master's,Data Scientist,Manufacturing,Mumbai,Small,Python / Machine Learning,1675000,INR,Annual,Synthetic
+13.7,Bachelor's,Cybersecurity Analyst,Healthcare,Pune,Small,Security / Networking,1673000,INR,Annual,Synthetic
+14.7,Bachelor's,Business Analyst,Information Technology,Chennai,Medium,Excel / Power BI,1510000,INR,Annual,Synthetic
+11.6,Master's,Cloud Engineer,Information Technology,Kochi,Large,AWS / Azure,2166000,INR,Annual,Synthetic
+15.3,Master's,Data Scientist,Education,Kolkata,Large,Python / Machine Learning,2442000,INR,Annual,Synthetic
+19.7,Bachelor's,Software Developer,Banking & Finance,Chennai,Large,Java / Python,2347000,INR,Annual,Synthetic
+8.7,Bachelor's,Cybersecurity Analyst,Information Technology,Mumbai,Large,Security / Networking,1451000,INR,Annual,Synthetic
+10.5,Diploma,Cybersecurity Analyst,Telecommunications,Hyderabad,Small,Security / Networking,1499000,INR,Annual,Synthetic
+0.7,Bachelor's,Backend Developer,Information Technology,Delhi NCR,Medium,Python / Java,737000,INR,Annual,Synthetic
+16.0,Diploma,Cybersecurity Analyst,Manufacturing,Bengaluru,Startup,Security / Networking,1730000,INR,Annual,Synthetic
+10.6,Master's,AI Engineer,Telecommunications,Ahmedabad,Enterprise,Python / Deep Learning,2750000,INR,Annual,Synthetic
+8.5,Bachelor's,Frontend Developer,Manufacturing,Kochi,Medium,JavaScript / React,1000000,INR,Annual,Synthetic
+2.3,Master's,AI Engineer,E-commerce,Bengaluru,Small,Python / Deep Learning,1434000,INR,Annual,Synthetic
+17.8,Diploma,Software Developer,Education,Bengaluru,Startup,Java / Python,2034000,INR,Annual,Synthetic
+8.2,Master's,Machine Learning Engineer,Manufacturing,Mumbai,Large,Python / TensorFlow,2177000,INR,Annual,Synthetic
+13.8,Master's,Cloud Engineer,E-commerce,Ahmedabad,Large,AWS / Azure,2466000,INR,Annual,Synthetic
+3.4,Bachelor's,Business Analyst,Information Technology,Chennai,Large,Excel / Power BI,900000,INR,Annual,Synthetic
+19.3,Diploma,Data Scientist,Healthcare,Bengaluru,Small,Python / Machine Learning,2682000,INR,Annual,Synthetic
+4.0,Diploma,Cybersecurity Analyst,Banking & Finance,Bengaluru,Enterprise,Security / Networking,1017000,INR,Annual,Synthetic
+4.4,Master's,Machine Learning Engineer,Information Technology,Pune,Large,Python / TensorFlow,1626000,INR,Annual,Synthetic
+17.3,Bachelor's,Cybersecurity Analyst,Healthcare,Chennai,Large,Security / Networking,2051000,INR,Annual,Synthetic
+18.3,Bachelor's,Data Analyst,Banking & Finance,Kolkata,Large,SQL / Python,1628000,INR,Annual,Synthetic
+4.6,Bachelor's,Cybersecurity Analyst,Information Technology,Bengaluru,Enterprise,Security / Networking,1258000,INR,Annual,Synthetic
+9.7,Master's,Cybersecurity Analyst,Healthcare,Pune,Enterprise,Security / Networking,1494000,INR,Annual,Synthetic
+14.8,Bachelor's,Cybersecurity Analyst,Telecommunications,Chennai,Medium,Security / Networking,1971000,INR,Annual,Synthetic
+17.6,Bachelor's,Business Analyst,Banking & Finance,Kolkata,Medium,Excel / Power BI,1874000,INR,Annual,Synthetic
+7.9,PhD,Backend Developer,Healthcare,Hyderabad,Medium,Python / Java,1590000,INR,Annual,Synthetic
+10.6,Bachelor's,Cloud Engineer,Information Technology,Bengaluru,Large,AWS / Azure,2027000,INR,Annual,Synthetic
+15.0,Master's,Software Developer,Information Technology,Mumbai,Large,Java / Python,2030000,INR,Annual,Synthetic
+14.8,Diploma,Cybersecurity Analyst,Banking & Finance,Ahmedabad,Startup,Security / Networking,1822000,INR,Annual,Synthetic
+15.8,Bachelor's,Data Engineer,E-commerce,Jaipur,Small,SQL / Spark,2501000,INR,Annual,Synthetic
+11.6,Master's,Backend Developer,Manufacturing,Ahmedabad,Enterprise,Python / Java,1777000,INR,Annual,Synthetic
+2.5,Master's,Data Engineer,Education,Delhi NCR,Enterprise,SQL / Spark,1255000,INR,Annual,Synthetic
+18.1,Master's,Data Engineer,Manufacturing,Ahmedabad,Enterprise,SQL / Spark,2926000,INR,Annual,Synthetic
+17.4,Bachelor's,Data Analyst,Telecommunications,Hyderabad,Medium,SQL / Python,1653000,INR,Annual,Synthetic
+16.1,Bachelor's,Data Scientist,Consulting,Pune,Large,Python / Machine Learning,2631000,INR,Annual,Synthetic
+2.4,Bachelor's,Machine Learning Engineer,Healthcare,Hyderabad,Large,Python / TensorFlow,1243000,INR,Annual,Synthetic
+4.5,Bachelor's,Data Scientist,Education,Ahmedabad,Medium,Python / Machine Learning,1340000,INR,Annual,Synthetic
+15.0,Bachelor's,Backend Developer,Consulting,Kolkata,Small,Python / Java,1892000,INR,Annual,Synthetic
+1.0,Bachelor's,Cloud Engineer,Telecommunications,Kochi,Enterprise,AWS / Azure,1094000,INR,Annual,Synthetic
+19.6,Bachelor's,Business Analyst,Education,Kochi,Startup,Excel / Power BI,1585000,INR,Annual,Synthetic
+7.9,Bachelor's,Backend Developer,Banking & Finance,Bengaluru,Medium,Python / Java,1521000,INR,Annual,Synthetic
+14.5,Bachelor's,AI Engineer,Consulting,Pune,Large,Python / Deep Learning,2976000,INR,Annual,Synthetic
+17.8,Bachelor's,Data Engineer,Telecommunications,Bengaluru,Large,SQL / Spark,2879000,INR,Annual,Synthetic
+8.2,Master's,Data Analyst,Banking & Finance,Jaipur,Small,SQL / Python,1191000,INR,Annual,Synthetic
+6.7,Bachelor's,Cybersecurity Analyst,Information Technology,Jaipur,Large,Security / Networking,1353000,INR,Annual,Synthetic
+12.4,Bachelor's,Data Engineer,Manufacturing,Pune,Small,SQL / Spark,2250000,INR,Annual,Synthetic
+11.8,Master's,Business Analyst,E-commerce,Mumbai,Large,Excel / Power BI,1488000,INR,Annual,Synthetic
+8.5,Master's,Data Engineer,Healthcare,Delhi NCR,Small,SQL / Spark,1886000,INR,Annual,Synthetic
+12.2,Bachelor's,Data Engineer,E-commerce,Kolkata,Large,SQL / Spark,2166000,INR,Annual,Synthetic
+18.7,Bachelor's,Data Scientist,Consulting,Kochi,Large,Python / Machine Learning,2716000,INR,Annual,Synthetic
+9.6,Diploma,Data Engineer,E-commerce,Ahmedabad,Small,SQL / Spark,1749000,INR,Annual,Synthetic
+4.3,Diploma,Cybersecurity Analyst,Information Technology,Bengaluru,Small,Security / Networking,982000,INR,Annual,Synthetic
+7.9,Master's,Software Developer,Healthcare,Pune,Large,Java / Python,1463000,INR,Annual,Synthetic
+8.2,PhD,Business Analyst,Banking & Finance,Kolkata,Startup,Excel / Power BI,1055000,INR,Annual,Synthetic
+3.1,Diploma,Data Analyst,Manufacturing,Delhi NCR,Small,SQL / Python,673000,INR,Annual,Synthetic
+3.7,Master's,Frontend Developer,Education,Kochi,Medium,JavaScript / React,926000,INR,Annual,Synthetic
+13.8,Diploma,Backend Developer,Education,Delhi NCR,Enterprise,Python / Java,2077000,INR,Annual,Synthetic
+7.1,Bachelor's,DevOps Engineer,Manufacturing,Delhi NCR,Medium,Docker / Kubernetes,1395000,INR,Annual,Synthetic
+19.1,Master's,Machine Learning Engineer,Education,Hyderabad,Medium,Python / TensorFlow,3279000,INR,Annual,Synthetic
+5.3,Bachelor's,Software Developer,E-commerce,Pune,Enterprise,Java / Python,1245000,INR,Annual,Synthetic
+2.4,Diploma,Frontend Developer,Manufacturing,Jaipur,Medium,JavaScript / React,429000,INR,Annual,Synthetic
+15.2,Bachelor's,DevOps Engineer,Information Technology,Jaipur,Medium,Docker / Kubernetes,2288000,INR,Annual,Synthetic
+17.7,PhD,AI Engineer,Telecommunications,Mumbai,Medium,Python / Deep Learning,3601000,INR,Annual,Synthetic
+5.9,Bachelor's,Data Analyst,Telecommunications,Ahmedabad,Medium,SQL / Python,1039000,INR,Annual,Synthetic
+4.4,Bachelor's,Machine Learning Engineer,Information Technology,Hyderabad,Medium,Python / TensorFlow,1413000,INR,Annual,Synthetic
+4.1,Bachelor's,Cybersecurity Analyst,Telecommunications,Chennai,Large,Security / Networking,1106000,INR,Annual,Synthetic
+10.7,Bachelor's,Data Analyst,Manufacturing,Jaipur,Startup,SQL / Python,1082000,INR,Annual,Synthetic
+9.6,Bachelor's,AI Engineer,Healthcare,Jaipur,Large,Python / Deep Learning,2268000,INR,Annual,Synthetic
+5.6,Master's,Software Developer,Telecommunications,Mumbai,Small,Java / Python,1110000,INR,Annual,Synthetic
+1.4,Master's,DevOps Engineer,Healthcare,Hyderabad,Medium,Docker / Kubernetes,1044000,INR,Annual,Synthetic
+9.9,Master's,Software Developer,Healthcare,Jaipur,Small,Java / Python,1559000,INR,Annual,Synthetic
+19.2,Master's,Backend Developer,Banking & Finance,Kochi,Medium,Python / Java,2697000,INR,Annual,Synthetic
+13.2,Bachelor's,Business Analyst,Healthcare,Pune,Large,Excel / Power BI,1524000,INR,Annual,Synthetic
+10.2,Bachelor's,Data Scientist,Education,Jaipur,Medium,Python / Machine Learning,1731000,INR,Annual,Synthetic
+2.7,Bachelor's,Data Engineer,Consulting,Chennai,Small,SQL / Spark,1052000,INR,Annual,Synthetic
+5.4,Bachelor's,Data Engineer,Manufacturing,Delhi NCR,Small,SQL / Spark,1308000,INR,Annual,Synthetic
+6.2,Master's,Cybersecurity Analyst,Telecommunications,Pune,Large,Security / Networking,1401000,INR,Annual,Synthetic
+15.4,Master's,DevOps Engineer,Telecommunications,Kolkata,Small,Docker / Kubernetes,2172000,INR,Annual,Synthetic
+17.6,PhD,Business Analyst,E-commerce,Kolkata,Large,Excel / Power BI,2040000,INR,Annual,Synthetic
+18.1,Bachelor's,Frontend Developer,E-commerce,Kolkata,Medium,JavaScript / React,1771000,INR,Annual,Synthetic
+19.7,Bachelor's,Frontend Developer,Telecommunications,Ahmedabad,Small,JavaScript / React,1799000,INR,Annual,Synthetic
+19.7,Bachelor's,Backend Developer,Education,Kochi,Large,Python / Java,2404000,INR,Annual,Synthetic
+19.1,Bachelor's,Cybersecurity Analyst,E-commerce,Jaipur,Medium,Security / Networking,2229000,INR,Annual,Synthetic
+1.9,Bachelor's,Software Developer,Telecommunications,Ahmedabad,Startup,Java / Python,720000,INR,Annual,Synthetic
+3.2,Bachelor's,Machine Learning Engineer,E-commerce,Kochi,Enterprise,Python / TensorFlow,1401000,INR,Annual,Synthetic
+6.4,Diploma,Frontend Developer,Healthcare,Kolkata,Small,JavaScript / React,925000,INR,Annual,Synthetic
+11.3,Master's,Data Analyst,Healthcare,Kolkata,Medium,SQL / Python,1297000,INR,Annual,Synthetic
+2.4,Bachelor's,Data Scientist,Information Technology,Delhi NCR,Medium,Python / Machine Learning,1059000,INR,Annual,Synthetic
+17.0,Bachelor's,Data Scientist,E-commerce,Ahmedabad,Medium,Python / Machine Learning,2641000,INR,Annual,Synthetic
+12.5,Master's,Cybersecurity Analyst,Manufacturing,Pune,Large,Security / Networking,1750000,INR,Annual,Synthetic
+11.1,Bachelor's,Cloud Engineer,Manufacturing,Delhi NCR,Startup,AWS / Azure,1902000,INR,Annual,Synthetic
+3.7,Master's,Cloud Engineer,Consulting,Chennai,Enterprise,AWS / Azure,1331000,INR,Annual,Synthetic
+5.4,Master's,Backend Developer,Information Technology,Kochi,Large,Python / Java,1220000,INR,Annual,Synthetic
+3.6,Diploma,Cloud Engineer,Education,Pune,Enterprise,AWS / Azure,1302000,INR,Annual,Synthetic
+17.1,Master's,Data Scientist,Education,Kolkata,Large,Python / Machine Learning,2772000,INR,Annual,Synthetic
+11.9,Bachelor's,AI Engineer,E-commerce,Mumbai,Enterprise,Python / Deep Learning,2837000,INR,Annual,Synthetic
+14.8,Master's,Data Engineer,Healthcare,Jaipur,Large,SQL / Spark,2535000,INR,Annual,Synthetic
+6.3,Master's,DevOps Engineer,Healthcare,Jaipur,Medium,Docker / Kubernetes,1373000,INR,Annual,Synthetic
+7.7,Master's,Data Scientist,Manufacturing,Bengaluru,Medium,Python / Machine Learning,1851000,INR,Annual,Synthetic
+8.4,Bachelor's,Backend Developer,Education,Jaipur,Large,Python / Java,1376000,INR,Annual,Synthetic
+15.3,Bachelor's,Cloud Engineer,Manufacturing,Chennai,Medium,AWS / Azure,2261000,INR,Annual,Synthetic
+15.6,Master's,Backend Developer,Telecommunications,Kochi,Large,Python / Java,2370000,INR,Annual,Synthetic
+4.5,PhD,Backend Developer,Manufacturing,Ahmedabad,Startup,Python / Java,1166000,INR,Annual,Synthetic
+18.9,Bachelor's,Data Scientist,Information Technology,Pune,Large,Python / Machine Learning,3005000,INR,Annual,Synthetic
+2.9,Master's,Frontend Developer,Telecommunications,Bengaluru,Small,JavaScript / React,730000,INR,Annual,Synthetic
+18.0,Bachelor's,Machine Learning Engineer,Information Technology,Chennai,Enterprise,Python / TensorFlow,3364000,INR,Annual,Synthetic
+2.5,Master's,Software Developer,Consulting,Bengaluru,Small,Java / Python,1169000,INR,Annual,Synthetic
+5.7,PhD,Cloud Engineer,Consulting,Mumbai,Small,AWS / Azure,1583000,INR,Annual,Synthetic
+17.0,Bachelor's,Business Analyst,Telecommunications,Kochi,Large,Excel / Power BI,1650000,INR,Annual,Synthetic
+4.0,Bachelor's,Business Analyst,Healthcare,Jaipur,Large,Excel / Power BI,711000,INR,Annual,Synthetic
+8.6,Bachelor's,Frontend Developer,Manufacturing,Chennai,Large,JavaScript / React,1226000,INR,Annual,Synthetic
+9.3,Bachelor's,DevOps Engineer,Manufacturing,Bengaluru,Enterprise,Docker / Kubernetes,1683000,INR,Annual,Synthetic
+5.3,Bachelor's,Data Scientist,Manufacturing,Mumbai,Small,Python / Machine Learning,1333000,INR,Annual,Synthetic
+14.3,Diploma,Frontend Developer,Telecommunications,Kochi,Large,JavaScript / React,1367000,INR,Annual,Synthetic
+17.1,Bachelor's,Data Scientist,Banking & Finance,Hyderabad,Medium,Python / Machine Learning,2808000,INR,Annual,Synthetic
+17.6,Bachelor's,Frontend Developer,Information Technology,Pune,Medium,JavaScript / React,1822000,INR,Annual,Synthetic
+7.1,Bachelor's,DevOps Engineer,Healthcare,Hyderabad,Medium,Docker / Kubernetes,1442000,INR,Annual,Synthetic
+10.9,Bachelor's,Frontend Developer,Telecommunications,Chennai,Startup,JavaScript / React,1100000,INR,Annual,Synthetic
+5.3,Master's,AI Engineer,E-commerce,Kolkata,Medium,Python / Deep Learning,1936000,INR,Annual,Synthetic
+5.3,Bachelor's,Backend Developer,Telecommunications,Hyderabad,Large,Python / Java,1216000,INR,Annual,Synthetic
+3.6,Master's,Cloud Engineer,Healthcare,Kochi,Small,AWS / Azure,1083000,INR,Annual,Synthetic
+18.8,Bachelor's,Backend Developer,Consulting,Kolkata,Enterprise,Python / Java,2317000,INR,Annual,Synthetic
+17.8,Bachelor's,Software Developer,Healthcare,Kochi,Medium,Java / Python,2075000,INR,Annual,Synthetic
+15.7,Bachelor's,Cybersecurity Analyst,Education,Hyderabad,Small,Security / Networking,1712000,INR,Annual,Synthetic
+10.6,Bachelor's,DevOps Engineer,E-commerce,Kolkata,Large,Docker / Kubernetes,1744000,INR,Annual,Synthetic
+10.1,Bachelor's,Software Developer,E-commerce,Hyderabad,Small,Java / Python,1587000,INR,Annual,Synthetic
+10.8,Bachelor's,Cybersecurity Analyst,Telecommunications,Kolkata,Startup,Security / Networking,1387000,INR,Annual,Synthetic
+11.0,Master's,Software Developer,Healthcare,Ahmedabad,Large,Java / Python,1715000,INR,Annual,Synthetic
+9.0,Master's,Cloud Engineer,Banking & Finance,Hyderabad,Startup,AWS / Azure,1739000,INR,Annual,Synthetic
+3.1,Bachelor's,Cybersecurity Analyst,E-commerce,Kochi,Startup,Security / Networking,836000,INR,Annual,Synthetic
+3.0,Bachelor's,Backend Developer,Education,Jaipur,Large,Python / Java,1083000,INR,Annual,Synthetic
+19.1,Bachelor's,Cloud Engineer,Banking & Finance,Jaipur,Startup,AWS / Azure,2630000,INR,Annual,Synthetic
+9.9,Master's,Software Developer,E-commerce,Bengaluru,Large,Java / Python,1739000,INR,Annual,Synthetic
+19.1,Master's,Data Analyst,Manufacturing,Ahmedabad,Large,SQL / Python,1713000,INR,Annual,Synthetic
+3.7,Bachelor's,Data Scientist,Manufacturing,Mumbai,Small,Python / Machine Learning,1303000,INR,Annual,Synthetic
+11.3,Bachelor's,Backend Developer,E-commerce,Mumbai,Medium,Python / Java,1751000,INR,Annual,Synthetic
+4.6,Bachelor's,AI Engineer,Information Technology,Kochi,Startup,Python / Deep Learning,1647000,INR,Annual,Synthetic
+5.4,Bachelor's,Data Scientist,Information Technology,Mumbai,Large,Python / Machine Learning,1477000,INR,Annual,Synthetic
+1.1,Master's,Backend Developer,E-commerce,Jaipur,Startup,Python / Java,866000,INR,Annual,Synthetic
+2.8,Master's,Cloud Engineer,Education,Chennai,Enterprise,AWS / Azure,1257000,INR,Annual,Synthetic
+18.4,Bachelor's,Machine Learning Engineer,Information Technology,Hyderabad,Small,Python / TensorFlow,3232000,INR,Annual,Synthetic
+6.8,Bachelor's,Cloud Engineer,Consulting,Pune,Large,AWS / Azure,1633000,INR,Annual,Synthetic
+12.4,Diploma,Software Developer,Manufacturing,Kolkata,Small,Java / Python,1524000,INR,Annual,Synthetic
+9.6,Bachelor's,Cybersecurity Analyst,Information Technology,Ahmedabad,Small,Security / Networking,1454000,INR,Annual,Synthetic
+8.3,Bachelor's,Data Engineer,Healthcare,Chennai,Medium,SQL / Spark,1730000,INR,Annual,Synthetic
+10.9,Bachelor's,Data Engineer,Banking & Finance,Jaipur,Medium,SQL / Spark,2099000,INR,Annual,Synthetic
+4.2,Master's,Machine Learning Engineer,Consulting,Hyderabad,Enterprise,Python / TensorFlow,1656000,INR,Annual,Synthetic
+19.8,Bachelor's,Backend Developer,Telecommunications,Delhi NCR,Startup,Python / Java,2461000,INR,Annual,Synthetic
+16.5,Bachelor's,AI Engineer,Healthcare,Bengaluru,Startup,Python / Deep Learning,3116000,INR,Annual,Synthetic
+15.0,Bachelor's,Data Analyst,Healthcare,Delhi NCR,Medium,SQL / Python,1551000,INR,Annual,Synthetic
+9.6,Bachelor's,Cybersecurity Analyst,Telecommunications,Mumbai,Medium,Security / Networking,1472000,INR,Annual,Synthetic
+3.5,Master's,Backend Developer,Information Technology,Chennai,Enterprise,Python / Java,1179000,INR,Annual,Synthetic
+18.5,Bachelor's,Cloud Engineer,Healthcare,Delhi NCR,Enterprise,AWS / Azure,2760000,INR,Annual,Synthetic
+7.2,Master's,Business Analyst,Banking & Finance,Delhi NCR,Enterprise,Excel / Power BI,1294000,INR,Annual,Synthetic
+1.5,Master's,Backend Developer,Telecommunications,Chennai,Small,Python / Java,843000,INR,Annual,Synthetic
+7.2,Bachelor's,Software Developer,Manufacturing,Kolkata,Medium,Java / Python,1201000,INR,Annual,Synthetic
+16.0,Bachelor's,Business Analyst,E-commerce,Delhi NCR,Large,Excel / Power BI,1615000,INR,Annual,Synthetic
+12.6,PhD,Data Scientist,Banking & Finance,Bengaluru,Medium,Python / Machine Learning,2612000,INR,Annual,Synthetic
+15.1,Bachelor's,Business Analyst,Healthcare,Bengaluru,Large,Excel / Power BI,1712000,INR,Annual,Synthetic
+16.0,Diploma,Data Scientist,Education,Kolkata,Small,Python / Machine Learning,2353000,INR,Annual,Synthetic
+4.6,Master's,Business Analyst,Banking & Finance,Kochi,Medium,Excel / Power BI,1066000,INR,Annual,Synthetic
+18.5,Master's,Business Analyst,Banking & Finance,Ahmedabad,Enterprise,Excel / Power BI,1784000,INR,Annual,Synthetic
+9.0,Bachelor's,Data Scientist,Information Technology,Kolkata,Small,Python / Machine Learning,1493000,INR,Annual,Synthetic
+13.0,Bachelor's,Cybersecurity Analyst,Education,Kochi,Enterprise,Security / Networking,1653000,INR,Annual,Synthetic
+0.5,Bachelor's,Frontend Developer,Information Technology,Jaipur,Medium,JavaScript / React,465000,INR,Annual,Synthetic
+19.9,Master's,Cybersecurity Analyst,Telecommunications,Delhi NCR,Startup,Security / Networking,2287000,INR,Annual,Synthetic
+6.0,Bachelor's,Data Analyst,Consulting,Mumbai,Small,SQL / Python,957000,INR,Annual,Synthetic
+1.7,Diploma,Machine Learning Engineer,Manufacturing,Kolkata,Small,Python / TensorFlow,1126000,INR,Annual,Synthetic
+9.4,Master's,Backend Developer,E-commerce,Kolkata,Medium,Python / Java,1539000,INR,Annual,Synthetic
+3.0,PhD,Machine Learning Engineer,Banking & Finance,Bengaluru,Startup,Python / TensorFlow,1579000,INR,Annual,Synthetic
+3.5,Master's,Software Developer,Information Technology,Jaipur,Large,Java / Python,1079000,INR,Annual,Synthetic
+12.8,Bachelor's,Business Analyst,Banking & Finance,Jaipur,Enterprise,Excel / Power BI,1512000,INR,Annual,Synthetic
+8.2,Diploma,Data Scientist,Consulting,Hyderabad,Medium,Python / Machine Learning,1642000,INR,Annual,Synthetic
+18.5,Master's,Cloud Engineer,Banking & Finance,Chennai,Small,AWS / Azure,2878000,INR,Annual,Synthetic
+6.7,Master's,Data Scientist,Information Technology,Mumbai,Medium,Python / Machine Learning,1665000,INR,Annual,Synthetic
+14.7,Bachelor's,Machine Learning Engineer,Education,Mumbai,Large,Python / TensorFlow,2968000,INR,Annual,Synthetic
+9.5,Bachelor's,Business Analyst,E-commerce,Bengaluru,Medium,Excel / Power BI,1185000,INR,Annual,Synthetic
+13.4,Bachelor's,Cybersecurity Analyst,Healthcare,Hyderabad,Startup,Security / Networking,1735000,INR,Annual,Synthetic
+12.2,Bachelor's,Machine Learning Engineer,Manufacturing,Bengaluru,Medium,Python / TensorFlow,2505000,INR,Annual,Synthetic
+9.7,Bachelor's,Software Developer,Telecommunications,Mumbai,Medium,Java / Python,1497000,INR,Annual,Synthetic
+19.0,Bachelor's,DevOps Engineer,Consulting,Chennai,Medium,Docker / Kubernetes,2639000,INR,Annual,Synthetic
+7.2,Bachelor's,DevOps Engineer,E-commerce,Kolkata,Startup,Docker / Kubernetes,1339000,INR,Annual,Synthetic
+4.0,Master's,Data Engineer,Manufacturing,Hyderabad,Enterprise,SQL / Spark,1239000,INR,Annual,Synthetic
+13.7,Bachelor's,Backend Developer,Consulting,Delhi NCR,Small,Python / Java,1698000,INR,Annual,Synthetic
+17.0,Bachelor's,Frontend Developer,E-commerce,Bengaluru,Small,JavaScript / React,1808000,INR,Annual,Synthetic
+1.3,Bachelor's,Business Analyst,Healthcare,Ahmedabad,Small,Excel / Power BI,669000,INR,Annual,Synthetic
+9.3,Bachelor's,Business Analyst,Consulting,Kolkata,Medium,Excel / Power BI,1310000,INR,Annual,Synthetic
+17.9,Bachelor's,Software Developer,Banking & Finance,Kochi,Medium,Java / Python,2197000,INR,Annual,Synthetic
+15.1,Bachelor's,Data Analyst,Information Technology,Pune,Small,SQL / Python,1382000,INR,Annual,Synthetic
+19.8,Bachelor's,Data Scientist,Telecommunications,Jaipur,Medium,Python / Machine Learning,2813000,INR,Annual,Synthetic
+10.9,Bachelor's,DevOps Engineer,Consulting,Hyderabad,Large,Docker / Kubernetes,1876000,INR,Annual,Synthetic
+13.4,Master's,Backend Developer,Information Technology,Pune,Small,Python / Java,1900000,INR,Annual,Synthetic
+6.4,Bachelor's,Backend Developer,Education,Kolkata,Enterprise,Python / Java,1411000,INR,Annual,Synthetic
+19.0,Master's,Backend Developer,Education,Mumbai,Medium,Python / Java,2680000,INR,Annual,Synthetic
+7.6,Master's,Cybersecurity Analyst,Consulting,Mumbai,Small,Security / Networking,1419000,INR,Annual,Synthetic
+14.9,Master's,Data Analyst,E-commerce,Kochi,Enterprise,SQL / Python,1660000,INR,Annual,Synthetic
+8.4,Bachelor's,Data Analyst,Healthcare,Bengaluru,Large,SQL / Python,1046000,INR,Annual,Synthetic
+11.5,Bachelor's,Software Developer,Telecommunications,Delhi NCR,Medium,Java / Python,1804000,INR,Annual,Synthetic
+14.5,Bachelor's,Backend Developer,Banking & Finance,Bengaluru,Large,Python / Java,2161000,INR,Annual,Synthetic
+10.4,Master's,Cloud Engineer,Education,Mumbai,Medium,AWS / Azure,1895000,INR,Annual,Synthetic
+18.2,Diploma,Backend Developer,Manufacturing,Pune,Medium,Python / Java,2329000,INR,Annual,Synthetic
+8.7,PhD,Backend Developer,E-commerce,Pune,Large,Python / Java,1678000,INR,Annual,Synthetic
+13.1,Bachelor's,DevOps Engineer,Telecommunications,Chennai,Large,Docker / Kubernetes,2057000,INR,Annual,Synthetic
+7.2,Master's,Data Scientist,Manufacturing,Chennai,Small,Python / Machine Learning,1468000,INR,Annual,Synthetic
+8.5,Bachelor's,Data Engineer,Telecommunications,Pune,Large,SQL / Spark,1917000,INR,Annual,Synthetic
+9.1,Diploma,Data Engineer,Education,Hyderabad,Medium,SQL / Spark,1787000,INR,Annual,Synthetic
+3.0,Bachelor's,Backend Developer,Consulting,Bengaluru,Startup,Python / Java,1078000,INR,Annual,Synthetic
+2.3,Bachelor's,Cybersecurity Analyst,Consulting,Delhi NCR,Enterprise,Security / Networking,962000,INR,Annual,Synthetic
+13.5,Bachelor's,Software Developer,Telecommunications,Kochi,Medium,Java / Python,1763000,INR,Annual,Synthetic
+13.3,Bachelor's,DevOps Engineer,Manufacturing,Kolkata,Medium,Docker / Kubernetes,1860000,INR,Annual,Synthetic
+13.4,Bachelor's,Software Developer,Healthcare,Kochi,Medium,Java / Python,1821000,INR,Annual,Synthetic
+0.9,Bachelor's,Data Engineer,Information Technology,Mumbai,Medium,SQL / Spark,955000,INR,Annual,Synthetic
+6.9,Bachelor's,Data Engineer,E-commerce,Bengaluru,Small,SQL / Spark,1613000,INR,Annual,Synthetic
+4.4,PhD,AI Engineer,Education,Ahmedabad,Enterprise,Python / Deep Learning,1774000,INR,Annual,Synthetic
+15.7,Bachelor's,Backend Developer,Banking & Finance,Hyderabad,Large,Python / Java,2243000,INR,Annual,Synthetic
+17.3,Bachelor's,Software Developer,Telecommunications,Jaipur,Large,Java / Python,1985000,INR,Annual,Synthetic
+5.3,Bachelor's,Data Analyst,Banking & Finance,Chennai,Medium,SQL / Python,905000,INR,Annual,Synthetic
+13.5,Bachelor's,Frontend Developer,E-commerce,Bengaluru,Small,JavaScript / React,1540000,INR,Annual,Synthetic
+3.0,Bachelor's,Cybersecurity Analyst,Banking & Finance,Jaipur,Startup,Security / Networking,808000,INR,Annual,Synthetic
+5.9,Bachelor's,Data Analyst,Manufacturing,Delhi NCR,Medium,SQL / Python,904000,INR,Annual,Synthetic
+3.2,PhD,AI Engineer,Education,Jaipur,Small,Python / Deep Learning,1496000,INR,Annual,Synthetic
+6.0,Bachelor's,Data Engineer,Education,Chennai,Large,SQL / Spark,1489000,INR,Annual,Synthetic
+13.7,Master's,Data Scientist,Manufacturing,Mumbai,Enterprise,Python / Machine Learning,2346000,INR,Annual,Synthetic
+18.3,Diploma,Software Developer,Banking & Finance,Kolkata,Medium,Java / Python,2202000,INR,Annual,Synthetic
+4.4,Bachelor's,Data Engineer,Telecommunications,Mumbai,Medium,SQL / Spark,1468000,INR,Annual,Synthetic
+11.1,Bachelor's,Software Developer,Information Technology,Kolkata,Large,Java / Python,1549000,INR,Annual,Synthetic
+14.2,Diploma,Data Scientist,Healthcare,Chennai,Small,Python / Machine Learning,2194000,INR,Annual,Synthetic
+19.1,Bachelor's,Business Analyst,Telecommunications,Ahmedabad,Enterprise,Excel / Power BI,1734000,INR,Annual,Synthetic
+12.4,Master's,Cloud Engineer,Manufacturing,Jaipur,Medium,AWS / Azure,2155000,INR,Annual,Synthetic
+5.5,Master's,Data Scientist,Information Technology,Chennai,Startup,Python / Machine Learning,1430000,INR,Annual,Synthetic
+12.7,Bachelor's,Software Developer,Education,Jaipur,Small,Java / Python,1527000,INR,Annual,Synthetic
+6.7,Bachelor's,Machine Learning Engineer,E-commerce,Mumbai,Enterprise,Python / TensorFlow,1950000,INR,Annual,Synthetic
+19.5,Bachelor's,Business Analyst,Consulting,Mumbai,Small,Excel / Power BI,1745000,INR,Annual,Synthetic
+8.3,Diploma,Cloud Engineer,Telecommunications,Kochi,Large,AWS / Azure,1534000,INR,Annual,Synthetic
+13.9,Bachelor's,Cloud Engineer,Telecommunications,Delhi NCR,Small,AWS / Azure,2071000,INR,Annual,Synthetic
+1.0,Bachelor's,DevOps Engineer,Manufacturing,Chennai,Small,Docker / Kubernetes,699000,INR,Annual,Synthetic
+8.3,PhD,Cybersecurity Analyst,Education,Mumbai,Enterprise,Security / Networking,1679000,INR,Annual,Synthetic
+17.6,Diploma,Software Developer,Banking & Finance,Bengaluru,Small,Java / Python,2129000,INR,Annual,Synthetic
+12.4,Bachelor's,Data Scientist,Telecommunications,Kolkata,Startup,Python / Machine Learning,2047000,INR,Annual,Synthetic
+9.2,Master's,Business Analyst,Information Technology,Jaipur,Medium,Excel / Power BI,1167000,INR,Annual,Synthetic
+18.8,Master's,AI Engineer,E-commerce,Kochi,Enterprise,Python / Deep Learning,3775000,INR,Annual,Synthetic
+17.2,Bachelor's,DevOps Engineer,Education,Chennai,Medium,Docker / Kubernetes,2247000,INR,Annual,Synthetic
+6.8,Bachelor's,Machine Learning Engineer,Education,Chennai,Small,Python / TensorFlow,1713000,INR,Annual,Synthetic
+11.1,Master's,Machine Learning Engineer,Healthcare,Mumbai,Enterprise,Python / TensorFlow,2552000,INR,Annual,Synthetic
+10.1,Master's,Data Analyst,E-commerce,Pune,Large,SQL / Python,1529000,INR,Annual,Synthetic
+12.8,Bachelor's,Data Scientist,Telecommunications,Chennai,Enterprise,Python / Machine Learning,2288000,INR,Annual,Synthetic
+7.0,Master's,Data Engineer,E-commerce,Delhi NCR,Large,SQL / Spark,1770000,INR,Annual,Synthetic
+5.3,Diploma,Data Engineer,Banking & Finance,Mumbai,Large,SQL / Spark,1606000,INR,Annual,Synthetic
+18.3,Master's,Frontend Developer,Healthcare,Chennai,Medium,JavaScript / React,2011000,INR,Annual,Synthetic
+18.5,Diploma,Software Developer,E-commerce,Kolkata,Medium,Java / Python,2059000,INR,Annual,Synthetic
+16.9,Bachelor's,Cybersecurity Analyst,Telecommunications,Jaipur,Large,Security / Networking,1940000,INR,Annual,Synthetic
+19.6,Diploma,Backend Developer,Consulting,Kochi,Large,Python / Java,2456000,INR,Annual,Synthetic
+15.0,Bachelor's,Cybersecurity Analyst,Telecommunications,Hyderabad,Enterprise,Security / Networking,1925000,INR,Annual,Synthetic
+15.4,Bachelor's,DevOps Engineer,E-commerce,Hyderabad,Medium,Docker / Kubernetes,2240000,INR,Annual,Synthetic
+15.4,Bachelor's,Software Developer,Manufacturing,Jaipur,Small,Java / Python,1753000,INR,Annual,Synthetic
+9.9,Bachelor's,Machine Learning Engineer,Education,Kolkata,Medium,Python / TensorFlow,2222000,INR,Annual,Synthetic
+9.4,Bachelor's,DevOps Engineer,E-commerce,Bengaluru,Large,Docker / Kubernetes,1647000,INR,Annual,Synthetic
+5.2,Master's,Business Analyst,E-commerce,Kolkata,Medium,Excel / Power BI,961000,INR,Annual,Synthetic
+13.1,Master's,Software Developer,Banking & Finance,Mumbai,Large,Java / Python,2082000,INR,Annual,Synthetic
+6.1,Bachelor's,Business Analyst,Education,Chennai,Medium,Excel / Power BI,894000,INR,Annual,Synthetic
+5.5,Bachelor's,Data Engineer,Education,Hyderabad,Startup,SQL / Spark,1272000,INR,Annual,Synthetic
+11.9,Bachelor's,AI Engineer,Banking & Finance,Kochi,Medium,Python / Deep Learning,2519000,INR,Annual,Synthetic
+8.5,Master's,Software Developer,Healthcare,Pune,Large,Java / Python,1473000,INR,Annual,Synthetic
+4.8,Bachelor's,DevOps Engineer,Healthcare,Jaipur,Enterprise,Docker / Kubernetes,1182000,INR,Annual,Synthetic
+16.4,Bachelor's,DevOps Engineer,Consulting,Bengaluru,Medium,Docker / Kubernetes,2405000,INR,Annual,Synthetic
+17.3,Master's,Machine Learning Engineer,Information Technology,Pune,Medium,Python / TensorFlow,3113000,INR,Annual,Synthetic
+3.8,PhD,Data Scientist,Banking & Finance,Kolkata,Medium,Python / Machine Learning,1473000,INR,Annual,Synthetic
+0.6,Bachelor's,Data Engineer,Healthcare,Kolkata,Medium,SQL / Spark,891000,INR,Annual,Synthetic
+7.1,Master's,Data Analyst,Telecommunications,Mumbai,Startup,SQL / Python,1068000,INR,Annual,Synthetic
+16.1,Bachelor's,Software Developer,Banking & Finance,Pune,Enterprise,Java / Python,2271000,INR,Annual,Synthetic
+16.9,Master's,Backend Developer,Telecommunications,Mumbai,Enterprise,Python / Java,2404000,INR,Annual,Synthetic
+3.2,Diploma,DevOps Engineer,Manufacturing,Chennai,Medium,Docker / Kubernetes,952000,INR,Annual,Synthetic
+15.6,Bachelor's,DevOps Engineer,Education,Mumbai,Medium,Docker / Kubernetes,2175000,INR,Annual,Synthetic
+2.8,Bachelor's,Data Scientist,Information Technology,Ahmedabad,Startup,Python / Machine Learning,1018000,INR,Annual,Synthetic
+8.1,Bachelor's,AI Engineer,Banking & Finance,Pune,Medium,Python / Deep Learning,2136000,INR,Annual,Synthetic
+20.0,Master's,Data Scientist,Information Technology,Ahmedabad,Medium,Python / Machine Learning,2929000,INR,Annual,Synthetic
+4.3,Bachelor's,Cloud Engineer,Consulting,Jaipur,Large,AWS / Azure,1088000,INR,Annual,Synthetic
+3.5,Master's,AI Engineer,Manufacturing,Ahmedabad,Startup,Python / Deep Learning,1400000,INR,Annual,Synthetic
+8.7,Master's,AI Engineer,Telecommunications,Kochi,Large,Python / Deep Learning,2312000,INR,Annual,Synthetic
+12.6,Bachelor's,Machine Learning Engineer,Education,Kochi,Small,Python / TensorFlow,2414000,INR,Annual,Synthetic
+18.7,Master's,AI Engineer,Telecommunications,Pune,Large,Python / Deep Learning,3756000,INR,Annual,Synthetic
+19.6,Bachelor's,Data Scientist,Banking & Finance,Hyderabad,Large,Python / Machine Learning,3144000,INR,Annual,Synthetic
+1.9,Bachelor's,Data Engineer,Telecommunications,Ahmedabad,Small,SQL / Spark,1064000,INR,Annual,Synthetic
+3.2,Bachelor's,Backend Developer,Manufacturing,Hyderabad,Medium,Python / Java,1111000,INR,Annual,Synthetic
+15.9,Master's,Software Developer,Information Technology,Ahmedabad,Large,Java / Python,2207000,INR,Annual,Synthetic
+5.8,Master's,Data Analyst,Telecommunications,Ahmedabad,Large,SQL / Python,1152000,INR,Annual,Synthetic
+17.8,Master's,Cybersecurity Analyst,E-commerce,Kochi,Startup,Security / Networking,2253000,INR,Annual,Synthetic
+13.4,Master's,Frontend Developer,Information Technology,Hyderabad,Medium,JavaScript / React,1652000,INR,Annual,Synthetic
+2.7,PhD,Business Analyst,Healthcare,Hyderabad,Medium,Excel / Power BI,986000,INR,Annual,Synthetic
+16.7,Bachelor's,Frontend Developer,E-commerce,Pune,Large,JavaScript / React,1683000,INR,Annual,Synthetic
+3.9,Master's,Frontend Developer,Healthcare,Bengaluru,Large,JavaScript / React,980000,INR,Annual,Synthetic
+8.8,Bachelor's,AI Engineer,Healthcare,Bengaluru,Startup,Python / Deep Learning,2139000,INR,Annual,Synthetic
+11.3,Bachelor's,Data Scientist,Manufacturing,Chennai,Large,Python / Machine Learning,2064000,INR,Annual,Synthetic
+10.3,Bachelor's,Cloud Engineer,E-commerce,Chennai,Large,AWS / Azure,1844000,INR,Annual,Synthetic
+13.9,Bachelor's,Cloud Engineer,E-commerce,Jaipur,Large,AWS / Azure,2209000,INR,Annual,Synthetic
+13.2,Bachelor's,Frontend Developer,Education,Ahmedabad,Startup,JavaScript / React,1058000,INR,Annual,Synthetic
+19.8,Bachelor's,Software Developer,Information Technology,Ahmedabad,Medium,Java / Python,2489000,INR,Annual,Synthetic
+20.0,Bachelor's,Data Analyst,Healthcare,Pune,Medium,SQL / Python,1791000,INR,Annual,Synthetic
+10.6,Bachelor's,DevOps Engineer,Information Technology,Chennai,Small,Docker / Kubernetes,1796000,INR,Annual,Synthetic
+2.4,Master's,DevOps Engineer,Consulting,Ahmedabad,Medium,Docker / Kubernetes,1192000,INR,Annual,Synthetic
+14.7,Bachelor's,Machine Learning Engineer,Banking & Finance,Bengaluru,Startup,Python / TensorFlow,2853000,INR,Annual,Synthetic
+19.5,Bachelor's,Data Analyst,Education,Chennai,Startup,SQL / Python,1790000,INR,Annual,Synthetic
+6.7,Bachelor's,Data Scientist,Banking & Finance,Ahmedabad,Large,Python / Machine Learning,1468000,INR,Annual,Synthetic
+9.5,Bachelor's,Data Analyst,Healthcare,Ahmedabad,Small,SQL / Python,1271000,INR,Annual,Synthetic
+8.8,Bachelor's,Cybersecurity Analyst,Telecommunications,Jaipur,Large,Security / Networking,1456000,INR,Annual,Synthetic
+1.5,Master's,AI Engineer,Education,Chennai,Startup,Python / Deep Learning,1190000,INR,Annual,Synthetic
+13.6,Bachelor's,Data Scientist,Banking & Finance,Hyderabad,Medium,Python / Machine Learning,2429000,INR,Annual,Synthetic
+7.4,Master's,Cloud Engineer,Banking & Finance,Hyderabad,Medium,AWS / Azure,1611000,INR,Annual,Synthetic
+15.9,Master's,Machine Learning Engineer,Consulting,Kolkata,Large,Python / TensorFlow,3038000,INR,Annual,Synthetic
+16.7,Bachelor's,Frontend Developer,Healthcare,Chennai,Large,JavaScript / React,1798000,INR,Annual,Synthetic
+16.5,Master's,Business Analyst,Banking & Finance,Chennai,Medium,Excel / Power BI,1614000,INR,Annual,Synthetic
+8.6,Bachelor's,Cloud Engineer,Manufacturing,Mumbai,Large,AWS / Azure,1773000,INR,Annual,Synthetic
+6.8,Master's,AI Engineer,Information Technology,Chennai,Small,Python / Deep Learning,2053000,INR,Annual,Synthetic
+15.1,Master's,Data Analyst,Education,Bengaluru,Medium,SQL / Python,1759000,INR,Annual,Synthetic
+16.1,Master's,Machine Learning Engineer,Consulting,Delhi NCR,Startup,Python / TensorFlow,2913000,INR,Annual,Synthetic
+10.1,Master's,Software Developer,Education,Jaipur,Medium,Java / Python,1645000,INR,Annual,Synthetic
+17.9,Master's,Software Developer,Healthcare,Ahmedabad,Small,Java / Python,2144000,INR,Annual,Synthetic
+3.3,PhD,DevOps Engineer,Information Technology,Chennai,Enterprise,Docker / Kubernetes,1326000,INR,Annual,Synthetic
+17.6,Bachelor's,Cybersecurity Analyst,E-commerce,Kochi,Medium,Security / Networking,1956000,INR,Annual,Synthetic
+2.4,Master's,Software Developer,Healthcare,Kochi,Medium,Java / Python,819000,INR,Annual,Synthetic
+3.5,Master's,DevOps Engineer,Consulting,Chennai,Medium,Docker / Kubernetes,1237000,INR,Annual,Synthetic
+10.9,Bachelor's,Backend Developer,Manufacturing,Ahmedabad,Small,Python / Java,1501000,INR,Annual,Synthetic
+1.8,Master's,Data Engineer,Consulting,Hyderabad,Small,SQL / Spark,1211000,INR,Annual,Synthetic
+1.5,Bachelor's,Backend Developer,Education,Jaipur,Enterprise,Python / Java,769000,INR,Annual,Synthetic
+0.5,Bachelor's,Data Scientist,Manufacturing,Hyderabad,Large,Python / Machine Learning,794000,INR,Annual,Synthetic
+9.0,Bachelor's,DevOps Engineer,Information Technology,Bengaluru,Small,Docker / Kubernetes,1610000,INR,Annual,Synthetic
+15.6,Bachelor's,Data Analyst,Information Technology,Mumbai,Large,SQL / Python,1683000,INR,Annual,Synthetic
+1.2,Master's,Machine Learning Engineer,Information Technology,Jaipur,Medium,Python / TensorFlow,1166000,INR,Annual,Synthetic
+13.2,Bachelor's,Machine Learning Engineer,Telecommunications,Bengaluru,Startup,Python / TensorFlow,2593000,INR,Annual,Synthetic
+16.6,Bachelor's,Software Developer,Banking & Finance,Jaipur,Medium,Java / Python,2140000,INR,Annual,Synthetic
+3.8,Bachelor's,Data Scientist,Consulting,Pune,Small,Python / Machine Learning,1271000,INR,Annual,Synthetic
+3.4,Bachelor's,Data Analyst,Banking & Finance,Delhi NCR,Small,SQL / Python,770000,INR,Annual,Synthetic
+17.3,Master's,Cloud Engineer,Consulting,Chennai,Large,AWS / Azure,2601000,INR,Annual,Synthetic
+16.6,Master's,DevOps Engineer,Manufacturing,Chennai,Small,Docker / Kubernetes,2368000,INR,Annual,Synthetic
+11.0,Diploma,Data Scientist,Information Technology,Mumbai,Enterprise,Python / Machine Learning,2130000,INR,Annual,Synthetic
+16.5,Bachelor's,Software Developer,Information Technology,Pune,Large,Java / Python,1998000,INR,Annual,Synthetic
+2.3,Bachelor's,Data Engineer,E-commerce,Hyderabad,Large,SQL / Spark,1122000,INR,Annual,Synthetic
+8.2,Bachelor's,DevOps Engineer,Healthcare,Chennai,Large,Docker / Kubernetes,1508000,INR,Annual,Synthetic
+14.9,Bachelor's,Cloud Engineer,Healthcare,Ahmedabad,Enterprise,AWS / Azure,2322000,INR,Annual,Synthetic
+5.5,Bachelor's,Cybersecurity Analyst,Telecommunications,Chennai,Medium,Security / Networking,1035000,INR,Annual,Synthetic
+15.2,Bachelor's,Data Engineer,Banking & Finance,Bengaluru,Medium,SQL / Spark,2692000,INR,Annual,Synthetic
+10.3,Bachelor's,Backend Developer,Banking & Finance,Bengaluru,Medium,Python / Java,1601000,INR,Annual,Synthetic
+15.1,Bachelor's,Machine Learning Engineer,Manufacturing,Kolkata,Enterprise,Python / TensorFlow,2733000,INR,Annual,Synthetic
+9.6,Bachelor's,AI Engineer,Consulting,Chennai,Small,Python / Deep Learning,2258000,INR,Annual,Synthetic
+7.7,Master's,Cybersecurity Analyst,Healthcare,Kochi,Medium,Security / Networking,1308000,INR,Annual,Synthetic
+4.8,Master's,Data Analyst,Consulting,Chennai,Large,SQL / Python,868000,INR,Annual,Synthetic
+4.6,Bachelor's,Cloud Engineer,Healthcare,Delhi NCR,Medium,AWS / Azure,1243000,INR,Annual,Synthetic
+15.2,Master's,Data Scientist,Healthcare,Pune,Enterprise,Python / Machine Learning,2522000,INR,Annual,Synthetic
+2.8,Master's,Cloud Engineer,Information Technology,Mumbai,Medium,AWS / Azure,1217000,INR,Annual,Synthetic
+2.2,Bachelor's,Cybersecurity Analyst,E-commerce,Jaipur,Small,Security / Networking,794000,INR,Annual,Synthetic
+3.9,Bachelor's,Data Scientist,E-commerce,Hyderabad,Medium,Python / Machine Learning,1208000,INR,Annual,Synthetic
+3.9,Bachelor's,Backend Developer,Manufacturing,Chennai,Medium,Python / Java,1162000,INR,Annual,Synthetic
+16.6,Master's,Data Scientist,Banking & Finance,Delhi NCR,Startup,Python / Machine Learning,2699000,INR,Annual,Synthetic
+8.3,Bachelor's,Data Engineer,Banking & Finance,Pune,Startup,SQL / Spark,1674000,INR,Annual,Synthetic
+19.8,Master's,DevOps Engineer,E-commerce,Delhi NCR,Small,Docker / Kubernetes,2759000,INR,Annual,Synthetic
+3.2,Bachelor's,Data Analyst,Information Technology,Hyderabad,Large,SQL / Python,839000,INR,Annual,Synthetic
+13.2,Bachelor's,Frontend Developer,Banking & Finance,Mumbai,Enterprise,JavaScript / React,1691000,INR,Annual,Synthetic
+9.3,Master's,DevOps Engineer,Manufacturing,Chennai,Medium,Docker / Kubernetes,1657000,INR,Annual,Synthetic
+8.2,Bachelor's,Software Developer,Consulting,Chennai,Startup,Java / Python,1372000,INR,Annual,Synthetic
+17.6,Master's,Data Scientist,Telecommunications,Mumbai,Medium,Python / Machine Learning,2792000,INR,Annual,Synthetic
+19.5,PhD,Backend Developer,Banking & Finance,Delhi NCR,Enterprise,Python / Java,2937000,INR,Annual,Synthetic
+17.5,Master's,Data Engineer,Consulting,Ahmedabad,Large,SQL / Spark,3015000,INR,Annual,Synthetic
+4.2,Bachelor's,Business Analyst,Telecommunications,Bengaluru,Small,Excel / Power BI,860000,INR,Annual,Synthetic
+4.8,Master's,Software Developer,Manufacturing,Kochi,Small,Java / Python,1038000,INR,Annual,Synthetic
+13.3,Diploma,DevOps Engineer,Banking & Finance,Kolkata,Enterprise,Docker / Kubernetes,2137000,INR,Annual,Synthetic
+6.1,Bachelor's,Data Engineer,Telecommunications,Ahmedabad,Enterprise,SQL / Spark,1566000,INR,Annual,Synthetic
+14.8,Master's,Software Developer,Information Technology,Pune,Startup,Java / Python,2101000,INR,Annual,Synthetic
+11.5,Master's,DevOps Engineer,Manufacturing,Ahmedabad,Large,Docker / Kubernetes,1934000,INR,Annual,Synthetic
+11.2,Bachelor's,DevOps Engineer,Banking & Finance,Hyderabad,Startup,Docker / Kubernetes,1790000,INR,Annual,Synthetic
+16.7,Bachelor's,Backend Developer,Consulting,Ahmedabad,Startup,Python / Java,2094000,INR,Annual,Synthetic
+14.4,Master's,Data Analyst,Information Technology,Jaipur,Large,SQL / Python,1483000,INR,Annual,Synthetic
+1.0,Master's,Business Analyst,Manufacturing,Bengaluru,Medium,Excel / Power BI,787000,INR,Annual,Synthetic
+1.5,Bachelor's,Data Engineer,Banking & Finance,Bengaluru,Medium,SQL / Spark,1055000,INR,Annual,Synthetic
+12.2,Master's,Data Scientist,Manufacturing,Pune,Enterprise,Python / Machine Learning,2319000,INR,Annual,Synthetic
+10.0,Bachelor's,Business Analyst,E-commerce,Kolkata,Large,Excel / Power BI,1130000,INR,Annual,Synthetic
+5.6,Bachelor's,AI Engineer,Consulting,Ahmedabad,Startup,Python / Deep Learning,1697000,INR,Annual,Synthetic
+8.7,Bachelor's,Data Scientist,Manufacturing,Chennai,Large,Python / Machine Learning,1836000,INR,Annual,Synthetic
+15.3,PhD,Cloud Engineer,Healthcare,Mumbai,Large,AWS / Azure,2407000,INR,Annual,Synthetic
+16.6,Bachelor's,Data Scientist,Information Technology,Hyderabad,Medium,Python / Machine Learning,2775000,INR,Annual,Synthetic
+11.4,Bachelor's,Cloud Engineer,Telecommunications,Chennai,Enterprise,AWS / Azure,1994000,INR,Annual,Synthetic
+8.0,Bachelor's,Backend Developer,E-commerce,Kochi,Large,Python / Java,1474000,INR,Annual,Synthetic
+5.8,Master's,Data Analyst,Information Technology,Mumbai,Startup,SQL / Python,1046000,INR,Annual,Synthetic
+10.7,Bachelor's,DevOps Engineer,Telecommunications,Hyderabad,Small,Docker / Kubernetes,1818000,INR,Annual,Synthetic
+6.6,Bachelor's,Data Scientist,Banking & Finance,Kolkata,Large,Python / Machine Learning,1581000,INR,Annual,Synthetic
+11.5,PhD,Business Analyst,Banking & Finance,Bengaluru,Enterprise,Excel / Power BI,1752000,INR,Annual,Synthetic
+13.7,Diploma,Machine Learning Engineer,Information Technology,Jaipur,Startup,Python / TensorFlow,2612000,INR,Annual,Synthetic
+1.8,Bachelor's,DevOps Engineer,Healthcare,Kochi,Startup,Docker / Kubernetes,968000,INR,Annual,Synthetic
+0.5,Bachelor's,Cloud Engineer,Banking & Finance,Hyderabad,Large,AWS / Azure,1014000,INR,Annual,Synthetic
+4.6,Master's,Cybersecurity Analyst,Information Technology,Ahmedabad,Startup,Security / Networking,1215000,INR,Annual,Synthetic
+17.9,Bachelor's,Backend Developer,E-commerce,Ahmedabad,Startup,Python / Java,2323000,INR,Annual,Synthetic
+13.1,Bachelor's,Backend Developer,Banking & Finance,Kolkata,Enterprise,Python / Java,1831000,INR,Annual,Synthetic
+3.9,Bachelor's,Business Analyst,Banking & Finance,Mumbai,Large,Excel / Power BI,1165000,INR,Annual,Synthetic
+17.9,Master's,Cybersecurity Analyst,E-commerce,Pune,Enterprise,Security / Networking,2228000,INR,Annual,Synthetic
+9.7,Master's,AI Engineer,Information Technology,Hyderabad,Large,Python / Deep Learning,2627000,INR,Annual,Synthetic
+9.8,Bachelor's,Data Analyst,Consulting,Mumbai,Medium,SQL / Python,1229000,INR,Annual,Synthetic
+18.7,Bachelor's,Business Analyst,E-commerce,Bengaluru,Enterprise,Excel / Power BI,2021000,INR,Annual,Synthetic
+1.7,Master's,Data Scientist,Consulting,Kolkata,Small,Python / Machine Learning,965000,INR,Annual,Synthetic
+4.7,Diploma,Software Developer,Consulting,Delhi NCR,Small,Java / Python,1103000,INR,Annual,Synthetic
+11.9,Bachelor's,Cybersecurity Analyst,Consulting,Bengaluru,Enterprise,Security / Networking,1740000,INR,Annual,Synthetic
+4.3,Bachelor's,Software Developer,Telecommunications,Pune,Large,Java / Python,1190000,INR,Annual,Synthetic
+13.8,Bachelor's,Cybersecurity Analyst,E-commerce,Bengaluru,Enterprise,Security / Networking,1956000,INR,Annual,Synthetic
+4.7,Bachelor's,Backend Developer,Manufacturing,Chennai,Small,Python / Java,1148000,INR,Annual,Synthetic
+2.4,Bachelor's,Machine Learning Engineer,Information Technology,Ahmedabad,Enterprise,Python / TensorFlow,1156000,INR,Annual,Synthetic
+4.5,Bachelor's,Frontend Developer,Education,Hyderabad,Large,JavaScript / React,845000,INR,Annual,Synthetic
+8.7,Bachelor's,Data Engineer,Healthcare,Bengaluru,Large,SQL / Spark,1932000,INR,Annual,Synthetic
+3.9,Master's,Cybersecurity Analyst,Information Technology,Delhi NCR,Enterprise,Security / Networking,1226000,INR,Annual,Synthetic
+3.1,Bachelor's,Business Analyst,Banking & Finance,Pune,Medium,Excel / Power BI,883000,INR,Annual,Synthetic
+17.3,Bachelor's,DevOps Engineer,Banking & Finance,Bengaluru,Large,Docker / Kubernetes,2512000,INR,Annual,Synthetic
+6.7,Master's,AI Engineer,Information Technology,Pune,Large,Python / Deep Learning,2069000,INR,Annual,Synthetic
+7.5,Bachelor's,Cybersecurity Analyst,Manufacturing,Delhi NCR,Large,Security / Networking,1410000,INR,Annual,Synthetic
+1.6,Master's,Business Analyst,Information Technology,Chennai,Enterprise,Excel / Power BI,670000,INR,Annual,Synthetic
+7.5,Bachelor's,Software Developer,Education,Delhi NCR,Large,Java / Python,1363000,INR,Annual,Synthetic
+5.7,Master's,Frontend Developer,E-commerce,Kolkata,Startup,JavaScript / React,912000,INR,Annual,Synthetic
+12.4,Bachelor's,Data Scientist,Manufacturing,Hyderabad,Small,Python / Machine Learning,1989000,INR,Annual,Synthetic
+4.5,Bachelor's,Frontend Developer,Healthcare,Jaipur,Enterprise,JavaScript / React,911000,INR,Annual,Synthetic
+17.8,Bachelor's,DevOps Engineer,Banking & Finance,Kochi,Enterprise,Docker / Kubernetes,2652000,INR,Annual,Synthetic
+18.6,Diploma,Backend Developer,Banking & Finance,Mumbai,Enterprise,Python / Java,2617000,INR,Annual,Synthetic
+2.4,Bachelor's,Data Scientist,Manufacturing,Kochi,Startup,Python / Machine Learning,923000,INR,Annual,Synthetic
+2.6,Master's,Business Analyst,Manufacturing,Mumbai,Medium,Excel / Power BI,908000,INR,Annual,Synthetic
+2.7,Master's,DevOps Engineer,Healthcare,Bengaluru,Large,Docker / Kubernetes,1260000,INR,Annual,Synthetic
+12.6,Bachelor's,AI Engineer,Healthcare,Delhi NCR,Large,Python / Deep Learning,2769000,INR,Annual,Synthetic
+2.9,Master's,Software Developer,Consulting,Pune,Startup,Java / Python,878000,INR,Annual,Synthetic
+17.1,Master's,Backend Developer,Education,Hyderabad,Large,Python / Java,2285000,INR,Annual,Synthetic
+15.2,Master's,Data Engineer,E-commerce,Mumbai,Small,SQL / Spark,2718000,INR,Annual,Synthetic
+16.5,Master's,Machine Learning Engineer,Banking & Finance,Chennai,Medium,Python / TensorFlow,3159000,INR,Annual,Synthetic
+10.8,Master's,Software Developer,Healthcare,Jaipur,Small,Java / Python,1489000,INR,Annual,Synthetic
+19.9,Bachelor's,Machine Learning Engineer,Telecommunications,Kochi,Startup,Python / TensorFlow,3201000,INR,Annual,Synthetic
+1.4,Bachelor's,DevOps Engineer,Telecommunications,Bengaluru,Startup,Docker / Kubernetes,944000,INR,Annual,Synthetic
+8.3,Master's,Cloud Engineer,Banking & Finance,Delhi NCR,Enterprise,AWS / Azure,1849000,INR,Annual,Synthetic
+6.8,Bachelor's,AI Engineer,Information Technology,Chennai,Large,Python / Deep Learning,2026000,INR,Annual,Synthetic
+19.0,Bachelor's,Cybersecurity Analyst,E-commerce,Chennai,Enterprise,Security / Networking,2390000,INR,Annual,Synthetic
+11.7,Diploma,DevOps Engineer,Education,Kolkata,Medium,Docker / Kubernetes,1640000,INR,Annual,Synthetic
+16.2,Master's,Data Scientist,Banking & Finance,Kochi,Medium,Python / Machine Learning,2614000,INR,Annual,Synthetic
+3.8,Bachelor's,AI Engineer,E-commerce,Chennai,Medium,Python / Deep Learning,1533000,INR,Annual,Synthetic
+19.6,Master's,Data Analyst,Banking & Finance,Pune,Large,SQL / Python,2006000,INR,Annual,Synthetic
+10.2,Master's,Backend Developer,Banking & Finance,Kochi,Medium,Python / Java,1840000,INR,Annual,Synthetic
+10.1,PhD,Business Analyst,Telecommunications,Kochi,Large,Excel / Power BI,1290000,INR,Annual,Synthetic
+19.4,Bachelor's,Frontend Developer,Healthcare,Hyderabad,Large,JavaScript / React,1919000,INR,Annual,Synthetic
+7.9,Master's,Data Scientist,Healthcare,Delhi NCR,Enterprise,Python / Machine Learning,1922000,INR,Annual,Synthetic
+8.3,Master's,Machine Learning Engineer,Consulting,Jaipur,Small,Python / TensorFlow,2012000,INR,Annual,Synthetic
+11.9,Diploma,Cybersecurity Analyst,Banking & Finance,Delhi NCR,Medium,Security / Networking,1660000,INR,Annual,Synthetic
+3.0,Master's,Software Developer,Banking & Finance,Chennai,Small,Java / Python,1051000,INR,Annual,Synthetic
+6.8,Bachelor's,Software Developer,Consulting,Kochi,Startup,Java / Python,1184000,INR,Annual,Synthetic
+4.3,Bachelor's,DevOps Engineer,Telecommunications,Jaipur,Large,Docker / Kubernetes,1218000,INR,Annual,Synthetic
+2.5,Bachelor's,Data Scientist,Information Technology,Delhi NCR,Medium,Python / Machine Learning,1185000,INR,Annual,Synthetic
+17.4,Bachelor's,AI Engineer,E-commerce,Mumbai,Large,Python / Deep Learning,3381000,INR,Annual,Synthetic
+12.0,Bachelor's,DevOps Engineer,Telecommunications,Chennai,Startup,Docker / Kubernetes,1914000,INR,Annual,Synthetic
+7.5,Bachelor's,Business Analyst,Healthcare,Kolkata,Enterprise,Excel / Power BI,1182000,INR,Annual,Synthetic
+8.5,Bachelor's,Data Scientist,Telecommunications,Bengaluru,Enterprise,Python / Machine Learning,1848000,INR,Annual,Synthetic
+8.9,Bachelor's,Data Scientist,Manufacturing,Delhi NCR,Medium,Python / Machine Learning,1627000,INR,Annual,Synthetic
+12.8,Bachelor's,Software Developer,Healthcare,Kolkata,Enterprise,Java / Python,1773000,INR,Annual,Synthetic
+18.6,Bachelor's,Data Engineer,Education,Pune,Small,SQL / Spark,2813000,INR,Annual,Synthetic
+18.7,Master's,Data Scientist,E-commerce,Delhi NCR,Large,Python / Machine Learning,2866000,INR,Annual,Synthetic
+8.1,Master's,Backend Developer,Consulting,Ahmedabad,Enterprise,Python / Java,1568000,INR,Annual,Synthetic
+6.9,Bachelor's,Data Scientist,Information Technology,Bengaluru,Large,Python / Machine Learning,1535000,INR,Annual,Synthetic
+9.3,Master's,Data Engineer,Healthcare,Delhi NCR,Large,SQL / Spark,2090000,INR,Annual,Synthetic
+11.6,Bachelor's,Data Analyst,Manufacturing,Ahmedabad,Medium,SQL / Python,1243000,INR,Annual,Synthetic
+9.5,Master's,Cloud Engineer,Consulting,Pune,Large,AWS / Azure,1760000,INR,Annual,Synthetic
+13.3,Diploma,Data Analyst,Banking & Finance,Kolkata,Large,SQL / Python,1454000,INR,Annual,Synthetic
+11.3,Master's,Machine Learning Engineer,Consulting,Bengaluru,Small,Python / TensorFlow,2488000,INR,Annual,Synthetic
+6.8,PhD,Machine Learning Engineer,Banking & Finance,Hyderabad,Startup,Python / TensorFlow,2034000,INR,Annual,Synthetic
+7.2,Master's,Cybersecurity Analyst,E-commerce,Kolkata,Large,Security / Networking,1323000,INR,Annual,Synthetic
+7.9,Bachelor's,Data Analyst,Healthcare,Pune,Large,SQL / Python,995000,INR,Annual,Synthetic
+2.3,Bachelor's,Backend Developer,E-commerce,Pune,Medium,Python / Java,866000,INR,Annual,Synthetic
+3.7,Bachelor's,Business Analyst,Consulting,Chennai,Enterprise,Excel / Power BI,855000,INR,Annual,Synthetic
+14.6,Master's,Data Engineer,Manufacturing,Kochi,Large,SQL / Spark,2540000,INR,Annual,Synthetic
+8.1,Master's,Cloud Engineer,Education,Pune,Medium,AWS / Azure,1653000,INR,Annual,Synthetic
+4.7,PhD,Cybersecurity Analyst,Healthcare,Ahmedabad,Medium,Security / Networking,1160000,INR,Annual,Synthetic
+11.5,Bachelor's,Frontend Developer,Consulting,Pune,Large,JavaScript / React,1322000,INR,Annual,Synthetic
+15.2,Diploma,Cybersecurity Analyst,E-commerce,Chennai,Large,Security / Networking,1886000,INR,Annual,Synthetic
+5.5,Bachelor's,Software Developer,Manufacturing,Chennai,Medium,Java / Python,1316000,INR,Annual,Synthetic
+16.6,Bachelor's,DevOps Engineer,Manufacturing,Chennai,Medium,Docker / Kubernetes,2246000,INR,Annual,Synthetic
+18.6,Bachelor's,Data Engineer,Manufacturing,Pune,Large,SQL / Spark,2864000,INR,Annual,Synthetic
+12.1,Bachelor's,Cloud Engineer,Telecommunications,Ahmedabad,Large,AWS / Azure,2310000,INR,Annual,Synthetic
+13.5,Master's,AI Engineer,E-commerce,Bengaluru,Large,Python / Deep Learning,3073000,INR,Annual,Synthetic
+1.5,Bachelor's,Cybersecurity Analyst,Manufacturing,Ahmedabad,Startup,Security / Networking,538000,INR,Annual,Synthetic
+18.9,Bachelor's,AI Engineer,Consulting,Kolkata,Large,Python / Deep Learning,3658000,INR,Annual,Synthetic
+8.2,Diploma,Data Engineer,E-commerce,Delhi NCR,Medium,SQL / Spark,1720000,INR,Annual,Synthetic
+18.5,Master's,Data Analyst,Telecommunications,Hyderabad,Startup,SQL / Python,1850000,INR,Annual,Synthetic
+11.8,Master's,Backend Developer,Banking & Finance,Kolkata,Large,Python / Java,1899000,INR,Annual,Synthetic
+0.6,Diploma,Machine Learning Engineer,Healthcare,Kochi,Large,Python / TensorFlow,970000,INR,Annual,Synthetic
+1.3,Diploma,AI Engineer,Education,Kochi,Medium,Python / Deep Learning,1204000,INR,Annual,Synthetic
+13.8,Bachelor's,Machine Learning Engineer,Manufacturing,Kochi,Large,Python / TensorFlow,2715000,INR,Annual,Synthetic
+11.5,Bachelor's,Machine Learning Engineer,Banking & Finance,Bengaluru,Medium,Python / TensorFlow,2580000,INR,Annual,Synthetic
+1.0,Bachelor's,Machine Learning Engineer,Telecommunications,Delhi NCR,Small,Python / TensorFlow,1117000,INR,Annual,Synthetic
+15.0,Bachelor's,Business Analyst,Education,Hyderabad,Medium,Excel / Power BI,1457000,INR,Annual,Synthetic
+17.1,Master's,Data Engineer,Information Technology,Kochi,Medium,SQL / Spark,2880000,INR,Annual,Synthetic
+10.2,Bachelor's,DevOps Engineer,Information Technology,Kochi,Large,Docker / Kubernetes,1869000,INR,Annual,Synthetic
+9.6,Master's,Frontend Developer,E-commerce,Jaipur,Large,JavaScript / React,1310000,INR,Annual,Synthetic
+0.6,Diploma,Software Developer,Manufacturing,Mumbai,Large,Java / Python,894000,INR,Annual,Synthetic
+15.8,PhD,Data Analyst,Healthcare,Hyderabad,Small,SQL / Python,1779000,INR,Annual,Synthetic
+6.9,PhD,Data Analyst,Education,Ahmedabad,Medium,SQL / Python,1087000,INR,Annual,Synthetic
+17.6,Master's,Frontend Developer,Education,Ahmedabad,Small,JavaScript / React,1685000,INR,Annual,Synthetic
+7.8,Bachelor's,DevOps Engineer,Telecommunications,Hyderabad,Large,Docker / Kubernetes,1573000,INR,Annual,Synthetic
+11.5,Bachelor's,Data Engineer,E-commerce,Mumbai,Small,SQL / Spark,2044000,INR,Annual,Synthetic
+5.8,Master's,AI Engineer,Information Technology,Mumbai,Medium,Python / Deep Learning,1945000,INR,Annual,Synthetic
+3.6,Master's,Data Scientist,Education,Kolkata,Large,Python / Machine Learning,1242000,INR,Annual,Synthetic
+15.6,Bachelor's,Data Scientist,Consulting,Chennai,Large,Python / Machine Learning,2473000,INR,Annual,Synthetic
+10.2,Bachelor's,AI Engineer,E-commerce,Chennai,Small,Python / Deep Learning,2401000,INR,Annual,Synthetic
+11.0,Bachelor's,Data Scientist,Telecommunications,Jaipur,Medium,Python / Machine Learning,1927000,INR,Annual,Synthetic
+19.3,Master's,Data Analyst,Education,Pune,Large,SQL / Python,1910000,INR,Annual,Synthetic
+19.3,Master's,Frontend Developer,Manufacturing,Ahmedabad,Medium,JavaScript / React,1906000,INR,Annual,Synthetic
+17.2,Bachelor's,DevOps Engineer,Banking & Finance,Bengaluru,Startup,Docker / Kubernetes,2438000,INR,Annual,Synthetic
+4.2,Bachelor's,Cloud Engineer,Manufacturing,Kochi,Enterprise,AWS / Azure,1136000,INR,Annual,Synthetic
+12.1,Bachelor's,Data Scientist,Consulting,Kochi,Medium,Python / Machine Learning,2220000,INR,Annual,Synthetic
+17.6,Bachelor's,AI Engineer,Education,Delhi NCR,Medium,Python / Deep Learning,3349000,INR,Annual,Synthetic
+7.8,Diploma,AI Engineer,E-commerce,Hyderabad,Small,Python / Deep Learning,2036000,INR,Annual,Synthetic
+2.5,Master's,Cybersecurity Analyst,Telecommunications,Bengaluru,Medium,Security / Networking,971000,INR,Annual,Synthetic
+16.3,Bachelor's,AI Engineer,Healthcare,Mumbai,Medium,Python / Deep Learning,3199000,INR,Annual,Synthetic
+9.9,Bachelor's,Machine Learning Engineer,Manufacturing,Kochi,Small,Python / TensorFlow,2231000,INR,Annual,Synthetic
+11.5,Bachelor's,DevOps Engineer,Banking & Finance,Mumbai,Medium,Docker / Kubernetes,2060000,INR,Annual,Synthetic
+19.7,Bachelor's,Software Developer,Healthcare,Chennai,Medium,Java / Python,2362000,INR,Annual,Synthetic
+12.3,Bachelor's,Cybersecurity Analyst,Healthcare,Chennai,Enterprise,Security / Networking,1705000,INR,Annual,Synthetic
+8.8,Bachelor's,Data Engineer,Healthcare,Kolkata,Enterprise,SQL / Spark,1916000,INR,Annual,Synthetic
+7.7,Diploma,Cybersecurity Analyst,Healthcare,Jaipur,Small,Security / Networking,1167000,INR,Annual,Synthetic
+8.6,Master's,Business Analyst,Information Technology,Delhi NCR,Startup,Excel / Power BI,1188000,INR,Annual,Synthetic
+2.8,Bachelor's,Business Analyst,Manufacturing,Ahmedabad,Large,Excel / Power BI,756000,INR,Annual,Synthetic
+16.0,Bachelor's,Business Analyst,E-commerce,Delhi NCR,Enterprise,Excel / Power BI,1703000,INR,Annual,Synthetic
+16.8,Bachelor's,Cybersecurity Analyst,Consulting,Chennai,Enterprise,Security / Networking,2125000,INR,Annual,Synthetic
+6.0,Master's,Cloud Engineer,Banking & Finance,Mumbai,Startup,AWS / Azure,1537000,INR,Annual,Synthetic
+6.4,Bachelor's,Data Scientist,Manufacturing,Bengaluru,Small,Python / Machine Learning,1518000,INR,Annual,Synthetic
+17.5,Master's,Cybersecurity Analyst,Banking & Finance,Chennai,Startup,Security / Networking,2077000,INR,Annual,Synthetic
+1.0,Master's,Data Engineer,Telecommunications,Pune,Large,SQL / Spark,1150000,INR,Annual,Synthetic
+10.6,Master's,Software Developer,E-commerce,Hyderabad,Medium,Java / Python,1619000,INR,Annual,Synthetic
+9.5,Bachelor's,Data Engineer,E-commerce,Chennai,Medium,SQL / Spark,1881000,INR,Annual,Synthetic
+14.0,Master's,DevOps Engineer,Manufacturing,Chennai,Medium,Docker / Kubernetes,2110000,INR,Annual,Synthetic
+3.7,Bachelor's,AI Engineer,Education,Jaipur,Small,Python / Deep Learning,1278000,INR,Annual,Synthetic
+13.5,Bachelor's,AI Engineer,Healthcare,Kochi,Large,Python / Deep Learning,2916000,INR,Annual,Synthetic
+7.8,Bachelor's,Backend Developer,Education,Ahmedabad,Startup,Python / Java,1170000,INR,Annual,Synthetic
+12.6,Bachelor's,Cybersecurity Analyst,Banking & Finance,Pune,Large,Security / Networking,1689000,INR,Annual,Synthetic
+1.3,Bachelor's,Frontend Developer,Healthcare,Chennai,Large,JavaScript / React,781000,INR,Annual,Synthetic
+9.5,Bachelor's,Cloud Engineer,Healthcare,Ahmedabad,Large,AWS / Azure,1712000,INR,Annual,Synthetic
+10.7,Bachelor's,Business Analyst,Consulting,Delhi NCR,Medium,Excel / Power BI,1295000,INR,Annual,Synthetic
+4.7,Bachelor's,Machine Learning Engineer,Information Technology,Chennai,Large,Python / TensorFlow,1531000,INR,Annual,Synthetic
+3.2,Bachelor's,Software Developer,E-commerce,Chennai,Large,Java / Python,1068000,INR,Annual,Synthetic
+4.2,Master's,Data Analyst,E-commerce,Chennai,Small,SQL / Python,950000,INR,Annual,Synthetic
+7.2,Diploma,Data Scientist,Education,Delhi NCR,Small,Python / Machine Learning,1539000,INR,Annual,Synthetic
+2.4,Bachelor's,Backend Developer,E-commerce,Mumbai,Large,Python / Java,1077000,INR,Annual,Synthetic
+19.0,Bachelor's,Backend Developer,Consulting,Delhi NCR,Small,Python / Java,2441000,INR,Annual,Synthetic
+8.4,Diploma,Data Scientist,Manufacturing,Bengaluru,Startup,Python / Machine Learning,1577000,INR,Annual,Synthetic
+16.3,Bachelor's,Backend Developer,Manufacturing,Kolkata,Small,Python / Java,2008000,INR,Annual,Synthetic
+19.5,Bachelor's,Business Analyst,Education,Jaipur,Small,Excel / Power BI,1797000,INR,Annual,Synthetic
+2.1,Bachelor's,Machine Learning Engineer,Banking & Finance,Delhi NCR,Medium,Python / TensorFlow,1373000,INR,Annual,Synthetic
+13.2,Bachelor's,Frontend Developer,E-commerce,Hyderabad,Large,JavaScript / React,1444000,INR,Annual,Synthetic
+17.5,Bachelor's,Frontend Developer,Telecommunications,Kochi,Small,JavaScript / React,1628000,INR,Annual,Synthetic
+12.9,Bachelor's,Data Engineer,Banking & Finance,Kolkata,Large,SQL / Spark,2308000,INR,Annual,Synthetic
+8.9,Diploma,Frontend Developer,Information Technology,Chennai,Small,JavaScript / React,1008000,INR,Annual,Synthetic
+8.9,Bachelor's,Cloud Engineer,Banking & Finance,Pune,Medium,AWS / Azure,1755000,INR,Annual,Synthetic
+1.2,Bachelor's,Software Developer,Education,Pune,Small,Java / Python,617000,INR,Annual,Synthetic
+10.9,Bachelor's,Backend Developer,Manufacturing,Bengaluru,Large,Python / Java,1675000,INR,Annual,Synthetic
+19.9,Bachelor's,Frontend Developer,Healthcare,Bengaluru,Enterprise,JavaScript / React,1848000,INR,Annual,Synthetic
+19.2,Bachelor's,Machine Learning Engineer,Manufacturing,Ahmedabad,Medium,Python / TensorFlow,3172000,INR,Annual,Synthetic
+1.3,Bachelor's,Cloud Engineer,Manufacturing,Delhi NCR,Startup,AWS / Azure,848000,INR,Annual,Synthetic
+14.3,Diploma,Machine Learning Engineer,Education,Kochi,Small,Python / TensorFlow,2582000,INR,Annual,Synthetic
+6.4,Master's,Software Developer,Consulting,Delhi NCR,Small,Java / Python,1235000,INR,Annual,Synthetic
+18.1,Bachelor's,Cybersecurity Analyst,Consulting,Kochi,Large,Security / Networking,2190000,INR,Annual,Synthetic
+1.4,Bachelor's,DevOps Engineer,Banking & Finance,Delhi NCR,Startup,Docker / Kubernetes,902000,INR,Annual,Synthetic
+18.7,Bachelor's,Cloud Engineer,Education,Hyderabad,Enterprise,AWS / Azure,2769000,INR,Annual,Synthetic
+16.8,PhD,AI Engineer,E-commerce,Ahmedabad,Medium,Python / Deep Learning,3437000,INR,Annual,Synthetic
+2.8,Bachelor's,AI Engineer,E-commerce,Chennai,Medium,Python / Deep Learning,1346000,INR,Annual,Synthetic
+1.7,Bachelor's,Backend Developer,Manufacturing,Bengaluru,Large,Python / Java,938000,INR,Annual,Synthetic
+16.8,PhD,Cybersecurity Analyst,Telecommunications,Chennai,Startup,Security / Networking,2007000,INR,Annual,Synthetic
+3.5,Bachelor's,Software Developer,E-commerce,Kolkata,Large,Java / Python,1033000,INR,Annual,Synthetic
+10.9,PhD,Backend Developer,Consulting,Hyderabad,Startup,Python / Java,1761000,INR,Annual,Synthetic
+18.4,Bachelor's,Data Engineer,Banking & Finance,Ahmedabad,Large,SQL / Spark,3022000,INR,Annual,Synthetic
+11.6,Bachelor's,DevOps Engineer,Information Technology,Kochi,Medium,Docker / Kubernetes,1830000,INR,Annual,Synthetic
+8.2,Bachelor's,AI Engineer,Information Technology,Chennai,Startup,Python / Deep Learning,2167000,INR,Annual,Synthetic
+9.2,Bachelor's,Backend Developer,Education,Bengaluru,Large,Python / Java,1473000,INR,Annual,Synthetic
+1.7,Master's,Business Analyst,E-commerce,Chennai,Startup,Excel / Power BI,658000,INR,Annual,Synthetic
+19.4,Bachelor's,Machine Learning Engineer,E-commerce,Jaipur,Small,Python / TensorFlow,3362000,INR,Annual,Synthetic
+6.6,PhD,Cybersecurity Analyst,Manufacturing,Mumbai,Large,Security / Networking,1522000,INR,Annual,Synthetic
+4.2,Bachelor's,Data Engineer,E-commerce,Kochi,Medium,SQL / Spark,1456000,INR,Annual,Synthetic
+6.1,Bachelor's,Data Engineer,Telecommunications,Chennai,Enterprise,SQL / Spark,1615000,INR,Annual,Synthetic
+19.3,PhD,Cybersecurity Analyst,Information Technology,Jaipur,Large,Security / Networking,2570000,INR,Annual,Synthetic
+2.3,Diploma,Business Analyst,Banking & Finance,Ahmedabad,Large,Excel / Power BI,720000,INR,Annual,Synthetic
+17.4,Master's,Data Analyst,Consulting,Ahmedabad,Small,SQL / Python,1794000,INR,Annual,Synthetic
+14.3,Bachelor's,Software Developer,E-commerce,Kochi,Small,Java / Python,1747000,INR,Annual,Synthetic
+16.7,Master's,Machine Learning Engineer,Banking & Finance,Mumbai,Enterprise,Python / TensorFlow,3343000,INR,Annual,Synthetic
+19.5,Bachelor's,Cloud Engineer,Healthcare,Delhi NCR,Startup,AWS / Azure,2516000,INR,Annual,Synthetic
+16.9,Bachelor's,Data Analyst,Healthcare,Pune,Medium,SQL / Python,1513000,INR,Annual,Synthetic
+18.9,Master's,Machine Learning Engineer,Healthcare,Bengaluru,Small,Python / TensorFlow,3452000,INR,Annual,Synthetic
+3.0,Bachelor's,Business Analyst,Healthcare,Pune,Small,Excel / Power BI,583000,INR,Annual,Synthetic
+16.0,Bachelor's,Cloud Engineer,Manufacturing,Kolkata,Medium,AWS / Azure,2386000,INR,Annual,Synthetic
+11.1,Bachelor's,Data Engineer,Information Technology,Kolkata,Large,SQL / Spark,2193000,INR,Annual,Synthetic
+11.1,Master's,AI Engineer,Healthcare,Ahmedabad,Large,Python / Deep Learning,2556000,INR,Annual,Synthetic
+18.0,Diploma,DevOps Engineer,E-commerce,Mumbai,Enterprise,Docker / Kubernetes,2508000,INR,Annual,Synthetic
+19.5,Master's,Data Scientist,Telecommunications,Hyderabad,Small,Python / Machine Learning,2887000,INR,Annual,Synthetic
+14.2,PhD,DevOps Engineer,Consulting,Kolkata,Medium,Docker / Kubernetes,2192000,INR,Annual,Synthetic
+9.9,Diploma,Business Analyst,Consulting,Jaipur,Startup,Excel / Power BI,1080000,INR,Annual,Synthetic
+9.4,Bachelor's,Business Analyst,Healthcare,Jaipur,Large,Excel / Power BI,1170000,INR,Annual,Synthetic
+8.0,Master's,Data Scientist,Telecommunications,Pune,Medium,Python / Machine Learning,1704000,INR,Annual,Synthetic
+7.6,Diploma,Business Analyst,Information Technology,Chennai,Medium,Excel / Power BI,1201000,INR,Annual,Synthetic
+8.1,Bachelor's,Cloud Engineer,Telecommunications,Pune,Small,AWS / Azure,1509000,INR,Annual,Synthetic
+2.3,Master's,Data Engineer,Banking & Finance,Jaipur,Large,SQL / Spark,1371000,INR,Annual,Synthetic
+2.0,Bachelor's,Data Scientist,Information Technology,Mumbai,Large,Python / Machine Learning,1041000,INR,Annual,Synthetic
+15.7,Bachelor's,Data Engineer,Manufacturing,Jaipur,Enterprise,SQL / Spark,2608000,INR,Annual,Synthetic
+9.2,Master's,DevOps Engineer,Banking & Finance,Mumbai,Startup,Docker / Kubernetes,1845000,INR,Annual,Synthetic
+18.6,Bachelor's,Cloud Engineer,E-commerce,Pune,Enterprise,AWS / Azure,2861000,INR,Annual,Synthetic
+12.4,Bachelor's,Data Scientist,Information Technology,Jaipur,Small,Python / Machine Learning,2026000,INR,Annual,Synthetic
+1.2,Bachelor's,DevOps Engineer,Manufacturing,Chennai,Medium,Docker / Kubernetes,896000,INR,Annual,Synthetic
+3.6,Master's,DevOps Engineer,Education,Chennai,Small,Docker / Kubernetes,1128000,INR,Annual,Synthetic
+4.5,Master's,Machine Learning Engineer,Telecommunications,Kolkata,Small,Python / TensorFlow,1492000,INR,Annual,Synthetic
+19.5,Bachelor's,Cybersecurity Analyst,Education,Bengaluru,Medium,Security / Networking,2262000,INR,Annual,Synthetic
+4.8,Bachelor's,Frontend Developer,E-commerce,Kolkata,Small,JavaScript / React,980000,INR,Annual,Synthetic
+10.6,Bachelor's,Business Analyst,Banking & Finance,Chennai,Medium,Excel / Power BI,1339000,INR,Annual,Synthetic
+18.8,Bachelor's,Backend Developer,Banking & Finance,Bengaluru,Large,Python / Java,2590000,INR,Annual,Synthetic
+19.6,Diploma,Cybersecurity Analyst,Banking & Finance,Hyderabad,Large,Security / Networking,2370000,INR,Annual,Synthetic
+5.1,PhD,DevOps Engineer,Banking & Finance,Pune,Large,Docker / Kubernetes,1380000,INR,Annual,Synthetic
+1.5,Bachelor's,Cybersecurity Analyst,Healthcare,Hyderabad,Medium,Security / Networking,829000,INR,Annual,Synthetic
+3.5,Master's,DevOps Engineer,Banking & Finance,Delhi NCR,Small,Docker / Kubernetes,1141000,INR,Annual,Synthetic
+1.7,Bachelor's,DevOps Engineer,Telecommunications,Mumbai,Large,Docker / Kubernetes,951000,INR,Annual,Synthetic
+4.3,Bachelor's,Data Scientist,Banking & Finance,Mumbai,Startup,Python / Machine Learning,1465000,INR,Annual,Synthetic
+11.6,Bachelor's,Software Developer,Telecommunications,Kolkata,Small,Java / Python,1549000,INR,Annual,Synthetic
+18.3,Bachelor's,Cloud Engineer,Healthcare,Chennai,Startup,AWS / Azure,2497000,INR,Annual,Synthetic
+11.0,Master's,Business Analyst,Manufacturing,Mumbai,Large,Excel / Power BI,1518000,INR,Annual,Synthetic
+12.7,PhD,Data Analyst,Telecommunications,Ahmedabad,Medium,SQL / Python,1425000,INR,Annual,Synthetic
+4.4,Master's,Data Scientist,Consulting,Ahmedabad,Large,Python / Machine Learning,1354000,INR,Annual,Synthetic
+16.1,Bachelor's,Data Engineer,E-commerce,Pune,Medium,SQL / Spark,2752000,INR,Annual,Synthetic
+12.5,Master's,Business Analyst,Healthcare,Bengaluru,Medium,Excel / Power BI,1506000,INR,Annual,Synthetic
+17.4,Bachelor's,Machine Learning Engineer,Telecommunications,Hyderabad,Medium,Python / TensorFlow,3022000,INR,Annual,Synthetic
+19.0,Master's,Machine Learning Engineer,Manufacturing,Ahmedabad,Startup,Python / TensorFlow,3346000,INR,Annual,Synthetic
+7.3,Bachelor's,Data Scientist,E-commerce,Pune,Medium,Python / Machine Learning,1558000,INR,Annual,Synthetic
+2.3,Bachelor's,Data Engineer,Telecommunications,Jaipur,Large,SQL / Spark,1244000,INR,Annual,Synthetic
+4.9,Bachelor's,Data Analyst,E-commerce,Hyderabad,Medium,SQL / Python,842000,INR,Annual,Synthetic
+9.0,Diploma,Data Engineer,Healthcare,Mumbai,Startup,SQL / Spark,1874000,INR,Annual,Synthetic
+18.9,Bachelor's,Backend Developer,Healthcare,Jaipur,Large,Python / Java,2552000,INR,Annual,Synthetic
+7.9,Master's,Backend Developer,Consulting,Pune,Medium,Python / Java,1449000,INR,Annual,Synthetic
+15.5,Master's,Cloud Engineer,Manufacturing,Mumbai,Startup,AWS / Azure,2379000,INR,Annual,Synthetic
+11.0,PhD,Data Engineer,Information Technology,Kochi,Small,SQL / Spark,2240000,INR,Annual,Synthetic
+4.1,Bachelor's,Cloud Engineer,Consulting,Delhi NCR,Medium,AWS / Azure,1202000,INR,Annual,Synthetic
+6.8,Bachelor's,Cybersecurity Analyst,Manufacturing,Chennai,Medium,Security / Networking,1202000,INR,Annual,Synthetic
+13.2,Bachelor's,DevOps Engineer,Information Technology,Kolkata,Large,Docker / Kubernetes,2030000,INR,Annual,Synthetic
+13.6,Bachelor's,Cybersecurity Analyst,Manufacturing,Kolkata,Small,Security / Networking,1627000,INR,Annual,Synthetic
+9.0,Bachelor's,Data Engineer,Telecommunications,Kolkata,Large,SQL / Spark,1859000,INR,Annual,Synthetic
+5.0,Bachelor's,Backend Developer,Consulting,Pune,Small,Python / Java,1136000,INR,Annual,Synthetic
+14.6,Bachelor's,Machine Learning Engineer,E-commerce,Delhi NCR,Large,Python / TensorFlow,2899000,INR,Annual,Synthetic
+3.8,Bachelor's,Business Analyst,Telecommunications,Bengaluru,Large,Excel / Power BI,846000,INR,Annual,Synthetic
+18.8,Bachelor's,Data Scientist,Healthcare,Jaipur,Medium,Python / Machine Learning,2687000,INR,Annual,Synthetic
+4.2,Bachelor's,DevOps Engineer,Healthcare,Delhi NCR,Startup,Docker / Kubernetes,1104000,INR,Annual,Synthetic
+2.6,Bachelor's,AI Engineer,Telecommunications,Mumbai,Medium,Python / Deep Learning,1397000,INR,Annual,Synthetic
+10.2,Master's,Data Scientist,Education,Jaipur,Enterprise,Python / Machine Learning,1914000,INR,Annual,Synthetic
+10.6,Bachelor's,Cybersecurity Analyst,Consulting,Bengaluru,Enterprise,Security / Networking,1686000,INR,Annual,Synthetic
+10.4,Master's,Data Scientist,Education,Bengaluru,Small,Python / Machine Learning,1788000,INR,Annual,Synthetic
+9.0,Bachelor's,Cloud Engineer,Telecommunications,Kochi,Large,AWS / Azure,1655000,INR,Annual,Synthetic
+19.9,Master's,Data Scientist,Telecommunications,Ahmedabad,Medium,Python / Machine Learning,2936000,INR,Annual,Synthetic
+10.0,Master's,Backend Developer,Healthcare,Jaipur,Small,Python / Java,1537000,INR,Annual,Synthetic
+9.8,Master's,Business Analyst,Education,Kolkata,Large,Excel / Power BI,1370000,INR,Annual,Synthetic
+8.7,Bachelor's,Cloud Engineer,Healthcare,Kochi,Medium,AWS / Azure,1639000,INR,Annual,Synthetic
+1.8,Bachelor's,Backend Developer,Healthcare,Mumbai,Medium,Python / Java,917000,INR,Annual,Synthetic
+12.1,Bachelor's,DevOps Engineer,Education,Delhi NCR,Large,Docker / Kubernetes,1883000,INR,Annual,Synthetic
+4.9,Bachelor's,Cybersecurity Analyst,Telecommunications,Bengaluru,Medium,Security / Networking,1101000,INR,Annual,Synthetic
+12.9,Diploma,Machine Learning Engineer,Healthcare,Hyderabad,Large,Python / TensorFlow,2494000,INR,Annual,Synthetic
+1.5,Bachelor's,Cloud Engineer,Education,Bengaluru,Medium,AWS / Azure,936000,INR,Annual,Synthetic
+19.6,Diploma,Cloud Engineer,Consulting,Bengaluru,Startup,AWS / Azure,2665000,INR,Annual,Synthetic
+9.6,Bachelor's,Frontend Developer,Healthcare,Chennai,Medium,JavaScript / React,1150000,INR,Annual,Synthetic
+18.0,Bachelor's,Cloud Engineer,Telecommunications,Kochi,Enterprise,AWS / Azure,2439000,INR,Annual,Synthetic
+9.8,Bachelor's,AI Engineer,E-commerce,Kolkata,Medium,Python / Deep Learning,2227000,INR,Annual,Synthetic
+1.7,Master's,Cybersecurity Analyst,Manufacturing,Hyderabad,Startup,Security / Networking,935000,INR,Annual,Synthetic
+16.5,Master's,Cybersecurity Analyst,Consulting,Chennai,Large,Security / Networking,2201000,INR,Annual,Synthetic
+13.1,Bachelor's,Business Analyst,Telecommunications,Delhi NCR,Enterprise,Excel / Power BI,1639000,INR,Annual,Synthetic
+15.7,Bachelor's,Software Developer,Education,Bengaluru,Enterprise,Java / Python,2182000,INR,Annual,Synthetic
+8.8,Bachelor's,Cybersecurity Analyst,Telecommunications,Delhi NCR,Medium,Security / Networking,1456000,INR,Annual,Synthetic
+12.9,Bachelor's,Frontend Developer,Consulting,Kolkata,Medium,JavaScript / React,1345000,INR,Annual,Synthetic
+17.2,Bachelor's,Data Engineer,E-commerce,Bengaluru,Medium,SQL / Spark,2739000,INR,Annual,Synthetic
+12.8,Bachelor's,Software Developer,E-commerce,Delhi NCR,Large,Java / Python,1945000,INR,Annual,Synthetic
+7.3,PhD,Software Developer,E-commerce,Ahmedabad,Enterprise,Java / Python,1541000,INR,Annual,Synthetic
+13.4,Bachelor's,Data Scientist,Consulting,Delhi NCR,Large,Python / Machine Learning,2524000,INR,Annual,Synthetic
+13.6,Master's,DevOps Engineer,Telecommunications,Bengaluru,Medium,Docker / Kubernetes,2161000,INR,Annual,Synthetic
+19.2,Bachelor's,Data Scientist,Banking & Finance,Delhi NCR,Startup,Python / Machine Learning,3009000,INR,Annual,Synthetic
+7.7,Bachelor's,Data Scientist,Information Technology,Ahmedabad,Medium,Python / Machine Learning,1605000,INR,Annual,Synthetic
+8.8,Master's,DevOps Engineer,Telecommunications,Bengaluru,Small,Docker / Kubernetes,1810000,INR,Annual,Synthetic
+16.3,Bachelor's,Data Engineer,Education,Delhi NCR,Startup,SQL / Spark,2702000,INR,Annual,Synthetic
+10.4,Master's,Backend Developer,E-commerce,Kolkata,Medium,Python / Java,1639000,INR,Annual,Synthetic
+14.9,Bachelor's,Cloud Engineer,Telecommunications,Hyderabad,Large,AWS / Azure,2319000,INR,Annual,Synthetic
+9.5,Bachelor's,Frontend Developer,Education,Hyderabad,Enterprise,JavaScript / React,1130000,INR,Annual,Synthetic
+4.7,Diploma,Data Scientist,Telecommunications,Jaipur,Large,Python / Machine Learning,1174000,INR,Annual,Synthetic
+15.0,Master's,Cloud Engineer,Consulting,Hyderabad,Enterprise,AWS / Azure,2577000,INR,Annual,Synthetic
+3.1,Bachelor's,Machine Learning Engineer,Manufacturing,Delhi NCR,Large,Python / TensorFlow,1381000,INR,Annual,Synthetic
+4.4,Master's,Data Engineer,Manufacturing,Mumbai,Large,SQL / Spark,1493000,INR,Annual,Synthetic
+12.7,Master's,DevOps Engineer,Education,Kochi,Startup,Docker / Kubernetes,1941000,INR,Annual,Synthetic
+15.1,Master's,DevOps Engineer,Manufacturing,Delhi NCR,Large,Docker / Kubernetes,2177000,INR,Annual,Synthetic
+17.9,Bachelor's,Frontend Developer,Information Technology,Ahmedabad,Small,JavaScript / React,1793000,INR,Annual,Synthetic
+5.8,Master's,Cybersecurity Analyst,E-commerce,Kolkata,Startup,Security / Networking,1104000,INR,Annual,Synthetic
+2.7,Master's,Business Analyst,Banking & Finance,Hyderabad,Small,Excel / Power BI,901000,INR,Annual,Synthetic
+19.1,Bachelor's,Backend Developer,Telecommunications,Hyderabad,Large,Python / Java,2542000,INR,Annual,Synthetic
+3.5,Bachelor's,Data Scientist,Banking & Finance,Ahmedabad,Large,Python / Machine Learning,1354000,INR,Annual,Synthetic
+4.4,Bachelor's,Frontend Developer,Telecommunications,Jaipur,Enterprise,JavaScript / React,877000,INR,Annual,Synthetic
+6.2,Bachelor's,Business Analyst,Healthcare,Mumbai,Enterprise,Excel / Power BI,892000,INR,Annual,Synthetic
+10.8,Master's,DevOps Engineer,Information Technology,Jaipur,Enterprise,Docker / Kubernetes,1951000,INR,Annual,Synthetic
+17.7,Bachelor's,Data Analyst,Information Technology,Jaipur,Small,SQL / Python,1648000,INR,Annual,Synthetic
+15.3,Bachelor's,Cloud Engineer,Telecommunications,Mumbai,Enterprise,AWS / Azure,2372000,INR,Annual,Synthetic
+14.3,Bachelor's,AI Engineer,Information Technology,Mumbai,Large,Python / Deep Learning,3063000,INR,Annual,Synthetic
+3.9,Bachelor's,DevOps Engineer,Education,Kolkata,Enterprise,Docker / Kubernetes,1085000,INR,Annual,Synthetic
+7.5,Bachelor's,Backend Developer,Education,Jaipur,Small,Python / Java,1131000,INR,Annual,Synthetic
+9.8,Master's,Data Scientist,Manufacturing,Hyderabad,Startup,Python / Machine Learning,1911000,INR,Annual,Synthetic
+3.4,Bachelor's,Software Developer,Banking & Finance,Kolkata,Enterprise,Java / Python,996000,INR,Annual,Synthetic
+5.8,Bachelor's,AI Engineer,Education,Kochi,Small,Python / Deep Learning,1625000,INR,Annual,Synthetic
+6.5,Master's,AI Engineer,Manufacturing,Hyderabad,Medium,Python / Deep Learning,1933000,INR,Annual,Synthetic
+3.0,Diploma,Business Analyst,E-commerce,Bengaluru,Medium,Excel / Power BI,910000,INR,Annual,Synthetic
+11.2,Bachelor's,Data Scientist,Information Technology,Kochi,Small,Python / Machine Learning,1940000,INR,Annual,Synthetic
+14.2,Bachelor's,Data Scientist,Telecommunications,Bengaluru,Startup,Python / Machine Learning,2288000,INR,Annual,Synthetic
+1.9,PhD,Backend Developer,Education,Chennai,Enterprise,Python / Java,1044000,INR,Annual,Synthetic
+9.9,Master's,Business Analyst,Information Technology,Chennai,Enterprise,Excel / Power BI,1443000,INR,Annual,Synthetic
+15.8,Bachelor's,Data Analyst,Information Technology,Delhi NCR,Enterprise,SQL / Python,1817000,INR,Annual,Synthetic
+15.1,Diploma,Cloud Engineer,E-commerce,Bengaluru,Small,AWS / Azure,2385000,INR,Annual,Synthetic
+16.4,Bachelor's,Data Engineer,Telecommunications,Kolkata,Small,SQL / Spark,2647000,INR,Annual,Synthetic
+9.2,Bachelor's,Data Analyst,E-commerce,Kolkata,Medium,SQL / Python,1170000,INR,Annual,Synthetic
+16.5,Bachelor's,Data Scientist,E-commerce,Bengaluru,Medium,Python / Machine Learning,2500000,INR,Annual,Synthetic
+5.2,Master's,Backend Developer,Healthcare,Chennai,Startup,Python / Java,1114000,INR,Annual,Synthetic
+7.5,Master's,Cloud Engineer,Information Technology,Pune,Large,AWS / Azure,1693000,INR,Annual,Synthetic
+3.9,Bachelor's,Cybersecurity Analyst,Information Technology,Bengaluru,Enterprise,Security / Networking,1070000,INR,Annual,Synthetic
+9.6,Master's,Backend Developer,Information Technology,Kochi,Medium,Python / Java,1571000,INR,Annual,Synthetic
+8.1,PhD,Software Developer,Manufacturing,Delhi NCR,Medium,Java / Python,1379000,INR,Annual,Synthetic
+5.2,Bachelor's,DevOps Engineer,Education,Kolkata,Medium,Docker / Kubernetes,1045000,INR,Annual,Synthetic
+15.2,Bachelor's,Backend Developer,E-commerce,Jaipur,Startup,Python / Java,1971000,INR,Annual,Synthetic
+6.6,Master's,Software Developer,Information Technology,Ahmedabad,Small,Java / Python,1265000,INR,Annual,Synthetic
+5.8,Bachelor's,Backend Developer,E-commerce,Ahmedabad,Medium,Python / Java,1160000,INR,Annual,Synthetic
+3.1,Master's,Data Analyst,Consulting,Ahmedabad,Medium,SQL / Python,818000,INR,Annual,Synthetic
+9.1,Bachelor's,Software Developer,Banking & Finance,Chennai,Medium,Java / Python,1447000,INR,Annual,Synthetic
+6.4,Bachelor's,Data Engineer,E-commerce,Kolkata,Large,SQL / Spark,1687000,INR,Annual,Synthetic
+7.7,Master's,DevOps Engineer,Telecommunications,Bengaluru,Small,Docker / Kubernetes,1578000,INR,Annual,Synthetic
+5.1,Bachelor's,Cloud Engineer,Healthcare,Jaipur,Startup,AWS / Azure,1259000,INR,Annual,Synthetic
+15.4,Bachelor's,Cybersecurity Analyst,E-commerce,Mumbai,Startup,Security / Networking,1904000,INR,Annual,Synthetic
+18.6,Bachelor's,Data Engineer,E-commerce,Jaipur,Small,SQL / Spark,2732000,INR,Annual,Synthetic
+10.2,Bachelor's,Data Scientist,E-commerce,Jaipur,Medium,Python / Machine Learning,1858000,INR,Annual,Synthetic
+13.0,Bachelor's,Frontend Developer,Manufacturing,Mumbai,Large,JavaScript / React,1355000,INR,Annual,Synthetic
+17.4,Bachelor's,DevOps Engineer,Telecommunications,Ahmedabad,Enterprise,Docker / Kubernetes,2454000,INR,Annual,Synthetic
+20.0,Bachelor's,Data Analyst,Information Technology,Kochi,Large,SQL / Python,1804000,INR,Annual,Synthetic
+12.5,Bachelor's,AI Engineer,Information Technology,Delhi NCR,Medium,Python / Deep Learning,2795000,INR,Annual,Synthetic
+17.9,Bachelor's,Cloud Engineer,E-commerce,Hyderabad,Small,AWS / Azure,2491000,INR,Annual,Synthetic
+18.2,Master's,Software Developer,Consulting,Jaipur,Medium,Java / Python,2278000,INR,Annual,Synthetic
+15.9,Bachelor's,Cybersecurity Analyst,Information Technology,Delhi NCR,Medium,Security / Networking,2046000,INR,Annual,Synthetic
+9.5,Bachelor's,AI Engineer,Information Technology,Mumbai,Enterprise,Python / Deep Learning,2520000,INR,Annual,Synthetic
+2.1,Bachelor's,Data Analyst,Manufacturing,Bengaluru,Medium,SQL / Python,627000,INR,Annual,Synthetic
+0.8,Bachelor's,Data Scientist,E-commerce,Kolkata,Small,Python / Machine Learning,846000,INR,Annual,Synthetic
+9.8,Master's,Business Analyst,Banking & Finance,Chennai,Small,Excel / Power BI,1313000,INR,Annual,Synthetic
+10.1,Bachelor's,DevOps Engineer,Banking & Finance,Bengaluru,Small,Docker / Kubernetes,1911000,INR,Annual,Synthetic
+8.4,Diploma,Data Analyst,Manufacturing,Ahmedabad,Enterprise,SQL / Python,950000,INR,Annual,Synthetic
+11.6,PhD,Business Analyst,Telecommunications,Mumbai,Startup,Excel / Power BI,1387000,INR,Annual,Synthetic
+11.3,Master's,Data Scientist,Manufacturing,Bengaluru,Startup,Python / Machine Learning,2280000,INR,Annual,Synthetic
+16.8,Master's,Business Analyst,Healthcare,Chennai,Small,Excel / Power BI,1669000,INR,Annual,Synthetic
+2.6,Master's,Business Analyst,Telecommunications,Pune,Large,Excel / Power BI,688000,INR,Annual,Synthetic
+4.9,Master's,Data Scientist,Education,Hyderabad,Medium,Python / Machine Learning,1325000,INR,Annual,Synthetic
+16.0,Bachelor's,Cloud Engineer,Healthcare,Kochi,Large,AWS / Azure,2172000,INR,Annual,Synthetic
+17.0,Bachelor's,AI Engineer,E-commerce,Kochi,Medium,Python / Deep Learning,3317000,INR,Annual,Synthetic
+19.9,Bachelor's,AI Engineer,Banking & Finance,Jaipur,Startup,Python / Deep Learning,3705000,INR,Annual,Synthetic
+17.5,Bachelor's,Data Analyst,Manufacturing,Hyderabad,Enterprise,SQL / Python,1665000,INR,Annual,Synthetic
+17.9,Bachelor's,Machine Learning Engineer,Information Technology,Pune,Small,Python / TensorFlow,3137000,INR,Annual,Synthetic
+6.6,Bachelor's,Machine Learning Engineer,Banking & Finance,Jaipur,Startup,Python / TensorFlow,1804000,INR,Annual,Synthetic
+8.3,Bachelor's,Backend Developer,Manufacturing,Hyderabad,Medium,Python / Java,1303000,INR,Annual,Synthetic
+5.7,Master's,Data Scientist,Information Technology,Ahmedabad,Startup,Python / Machine Learning,1316000,INR,Annual,Synthetic
+12.3,Master's,AI Engineer,Consulting,Mumbai,Startup,Python / Deep Learning,2731000,INR,Annual,Synthetic
+18.8,Bachelor's,Cybersecurity Analyst,E-commerce,Kolkata,Large,Security / Networking,2130000,INR,Annual,Synthetic
+7.2,Bachelor's,Cybersecurity Analyst,E-commerce,Delhi NCR,Medium,Security / Networking,1271000,INR,Annual,Synthetic
+11.4,Bachelor's,Machine Learning Engineer,Telecommunications,Kochi,Small,Python / TensorFlow,2205000,INR,Annual,Synthetic
+6.3,Bachelor's,Data Analyst,Manufacturing,Mumbai,Medium,SQL / Python,973000,INR,Annual,Synthetic
+3.8,Master's,AI Engineer,E-commerce,Chennai,Large,Python / Deep Learning,1665000,INR,Annual,Synthetic
+4.3,Master's,Software Developer,Consulting,Kochi,Startup,Java / Python,1079000,INR,Annual,Synthetic
+1.6,Master's,Business Analyst,Consulting,Hyderabad,Startup,Excel / Power BI,741000,INR,Annual,Synthetic
+19.0,Master's,AI Engineer,Banking & Finance,Kolkata,Large,Python / Deep Learning,3738000,INR,Annual,Synthetic
+8.4,PhD,Data Analyst,Manufacturing,Mumbai,Large,SQL / Python,1188000,INR,Annual,Synthetic
+16.8,Bachelor's,Data Analyst,Healthcare,Ahmedabad,Enterprise,SQL / Python,1704000,INR,Annual,Synthetic
+13.8,Diploma,Data Analyst,Consulting,Bengaluru,Medium,SQL / Python,1444000,INR,Annual,Synthetic
+4.2,Bachelor's,Data Scientist,Healthcare,Delhi NCR,Startup,Python / Machine Learning,1192000,INR,Annual,Synthetic
+3.9,Bachelor's,Data Analyst,Healthcare,Jaipur,Medium,SQL / Python,823000,INR,Annual,Synthetic
+16.3,Bachelor's,Cybersecurity Analyst,Manufacturing,Kolkata,Large,Security / Networking,1883000,INR,Annual,Synthetic
+5.7,Bachelor's,Business Analyst,Education,Chennai,Small,Excel / Power BI,945000,INR,Annual,Synthetic
+18.3,PhD,DevOps Engineer,Banking & Finance,Mumbai,Medium,Docker / Kubernetes,2891000,INR,Annual,Synthetic
+3.2,Bachelor's,Cybersecurity Analyst,Telecommunications,Hyderabad,Small,Security / Networking,960000,INR,Annual,Synthetic
+13.7,PhD,DevOps Engineer,Healthcare,Jaipur,Large,Docker / Kubernetes,2148000,INR,Annual,Synthetic
+16.4,Master's,Machine Learning Engineer,Telecommunications,Bengaluru,Large,Python / TensorFlow,3004000,INR,Annual,Synthetic
+5.1,Bachelor's,Software Developer,Telecommunications,Kolkata,Medium,Java / Python,1150000,INR,Annual,Synthetic
+5.9,Master's,AI Engineer,Consulting,Chennai,Enterprise,Python / Deep Learning,2006000,INR,Annual,Synthetic
+19.3,Bachelor's,Machine Learning Engineer,Consulting,Hyderabad,Enterprise,Python / TensorFlow,3429000,INR,Annual,Synthetic
+5.7,Bachelor's,Data Analyst,Manufacturing,Ahmedabad,Small,SQL / Python,905000,INR,Annual,Synthetic
+8.9,Bachelor's,Cloud Engineer,Manufacturing,Hyderabad,Medium,AWS / Azure,1622000,INR,Annual,Synthetic
+8.9,Master's,Cybersecurity Analyst,Consulting,Bengaluru,Large,Security / Networking,1536000,INR,Annual,Synthetic
+5.4,Bachelor's,DevOps Engineer,Banking & Finance,Delhi NCR,Startup,Docker / Kubernetes,1333000,INR,Annual,Synthetic
+15.6,Bachelor's,DevOps Engineer,Manufacturing,Ahmedabad,Medium,Docker / Kubernetes,2092000,INR,Annual,Synthetic
+15.6,Master's,Data Scientist,Education,Jaipur,Small,Python / Machine Learning,2389000,INR,Annual,Synthetic
+7.9,Bachelor's,Cybersecurity Analyst,Banking & Finance,Kolkata,Enterprise,Security / Networking,1480000,INR,Annual,Synthetic
+16.8,Bachelor's,AI Engineer,Consulting,Kolkata,Medium,Python / Deep Learning,3281000,INR,Annual,Synthetic
+4.7,Bachelor's,Cloud Engineer,Manufacturing,Ahmedabad,Large,AWS / Azure,1371000,INR,Annual,Synthetic
+0.6,Bachelor's,Cybersecurity Analyst,Healthcare,Bengaluru,Medium,Security / Networking,844000,INR,Annual,Synthetic
+11.6,Master's,AI Engineer,E-commerce,Bengaluru,Small,Python / Deep Learning,2702000,INR,Annual,Synthetic
+19.9,Bachelor's,Backend Developer,E-commerce,Chennai,Enterprise,Python / Java,2407000,INR,Annual,Synthetic
+1.3,Bachelor's,Data Analyst,Consulting,Kolkata,Startup,SQL / Python,436000,INR,Annual,Synthetic
+4.6,Bachelor's,Backend Developer,Consulting,Kolkata,Startup,Python / Java,1104000,INR,Annual,Synthetic
+10.6,Bachelor's,Machine Learning Engineer,Education,Mumbai,Medium,Python / TensorFlow,2133000,INR,Annual,Synthetic
+16.3,Bachelor's,Data Scientist,Manufacturing,Ahmedabad,Large,Python / Machine Learning,2479000,INR,Annual,Synthetic
+2.2,Bachelor's,Data Scientist,Information Technology,Hyderabad,Medium,Python / Machine Learning,1120000,INR,Annual,Synthetic
+8.2,Bachelor's,Cloud Engineer,Consulting,Jaipur,Startup,AWS / Azure,1665000,INR,Annual,Synthetic
+15.1,Bachelor's,Data Engineer,Banking & Finance,Ahmedabad,Medium,SQL / Spark,2492000,INR,Annual,Synthetic
+7.7,Bachelor's,Data Engineer,Banking & Finance,Kochi,Small,SQL / Spark,1629000,INR,Annual,Synthetic
+4.2,Bachelor's,Cloud Engineer,Information Technology,Kolkata,Startup,AWS / Azure,1151000,INR,Annual,Synthetic
+4.3,Master's,Data Engineer,Consulting,Delhi NCR,Medium,SQL / Spark,1508000,INR,Annual,Synthetic
+8.5,Master's,Business Analyst,E-commerce,Mumbai,Startup,Excel / Power BI,1184000,INR,Annual,Synthetic
+9.8,Bachelor's,Data Scientist,Banking & Finance,Hyderabad,Small,Python / Machine Learning,1958000,INR,Annual,Synthetic
+17.3,Master's,AI Engineer,Information Technology,Jaipur,Large,Python / Deep Learning,3398000,INR,Annual,Synthetic
+13.0,Bachelor's,Backend Developer,E-commerce,Hyderabad,Large,Python / Java,1975000,INR,Annual,Synthetic
+14.0,Diploma,Data Scientist,Manufacturing,Pune,Small,Python / Machine Learning,2218000,INR,Annual,Synthetic
+19.7,Master's,Cybersecurity Analyst,Consulting,Bengaluru,Medium,Security / Networking,2362000,INR,Annual,Synthetic
+8.5,Master's,Cloud Engineer,Telecommunications,Delhi NCR,Small,AWS / Azure,1816000,INR,Annual,Synthetic
+8.4,Master's,Data Analyst,Telecommunications,Kolkata,Enterprise,SQL / Python,1224000,INR,Annual,Synthetic
+18.5,Diploma,Machine Learning Engineer,Education,Kochi,Small,Python / TensorFlow,3182000,INR,Annual,Synthetic
+5.3,Master's,Data Analyst,Consulting,Kochi,Small,SQL / Python,928000,INR,Annual,Synthetic
+14.7,Bachelor's,Software Developer,Healthcare,Delhi NCR,Medium,Java / Python,1966000,INR,Annual,Synthetic
+15.2,Bachelor's,Data Scientist,Consulting,Delhi NCR,Small,Python / Machine Learning,2367000,INR,Annual,Synthetic
+2.4,Bachelor's,Cloud Engineer,Telecommunications,Jaipur,Small,AWS / Azure,916000,INR,Annual,Synthetic
+9.6,PhD,Data Engineer,Consulting,Pune,Startup,SQL / Spark,2140000,INR,Annual,Synthetic
+4.4,Diploma,DevOps Engineer,Information Technology,Delhi NCR,Large,Docker / Kubernetes,1312000,INR,Annual,Synthetic
+4.1,Master's,Cloud Engineer,Information Technology,Chennai,Large,AWS / Azure,1293000,INR,Annual,Synthetic
+9.5,Bachelor's,Business Analyst,Consulting,Ahmedabad,Large,Excel / Power BI,1223000,INR,Annual,Synthetic
+6.1,Master's,Data Engineer,Manufacturing,Jaipur,Large,SQL / Spark,1394000,INR,Annual,Synthetic
+16.0,Master's,Data Analyst,Banking & Finance,Kolkata,Medium,SQL / Python,1626000,INR,Annual,Synthetic
+18.2,Master's,Data Analyst,Consulting,Kolkata,Enterprise,SQL / Python,1950000,INR,Annual,Synthetic
+16.2,Bachelor's,Business Analyst,Information Technology,Kolkata,Large,Excel / Power BI,1637000,INR,Annual,Synthetic
+5.7,Diploma,Data Analyst,Manufacturing,Delhi NCR,Large,SQL / Python,936000,INR,Annual,Synthetic
+5.8,Bachelor's,Data Analyst,Banking & Finance,Bengaluru,Large,SQL / Python,791000,INR,Annual,Synthetic
+5.5,Bachelor's,Machine Learning Engineer,Information Technology,Bengaluru,Medium,Python / TensorFlow,1694000,INR,Annual,Synthetic
+3.1,Bachelor's,AI Engineer,Education,Ahmedabad,Small,Python / Deep Learning,1327000,INR,Annual,Synthetic
+18.9,Bachelor's,Backend Developer,Education,Kolkata,Medium,Python / Java,2356000,INR,Annual,Synthetic
+8.3,Bachelor's,Cloud Engineer,Information Technology,Bengaluru,Startup,AWS / Azure,1732000,INR,Annual,Synthetic
+4.9,Diploma,Frontend Developer,Information Technology,Jaipur,Medium,JavaScript / React,826000,INR,Annual,Synthetic
+17.0,Diploma,Machine Learning Engineer,Telecommunications,Kochi,Startup,Python / TensorFlow,2943000,INR,Annual,Synthetic
+8.3,Master's,Frontend Developer,Information Technology,Kolkata,Startup,JavaScript / React,1001000,INR,Annual,Synthetic
+1.2,Bachelor's,Data Scientist,Manufacturing,Bengaluru,Enterprise,Python / Machine Learning,1024000,INR,Annual,Synthetic
+3.7,PhD,Cybersecurity Analyst,Consulting,Kochi,Large,Security / Networking,1056000,INR,Annual,Synthetic
+13.0,PhD,Machine Learning Engineer,Education,Bengaluru,Medium,Python / TensorFlow,2598000,INR,Annual,Synthetic
+15.8,Bachelor's,Frontend Developer,Banking & Finance,Chennai,Medium,JavaScript / React,1545000,INR,Annual,Synthetic
+4.6,Master's,DevOps Engineer,Banking & Finance,Jaipur,Medium,Docker / Kubernetes,1425000,INR,Annual,Synthetic
+18.4,Bachelor's,Business Analyst,Manufacturing,Delhi NCR,Enterprise,Excel / Power BI,1823000,INR,Annual,Synthetic
+17.1,Master's,Backend Developer,Information Technology,Bengaluru,Large,Python / Java,2478000,INR,Annual,Synthetic
+17.0,Bachelor's,Data Engineer,Telecommunications,Pune,Large,SQL / Spark,2716000,INR,Annual,Synthetic
+4.9,Bachelor's,Cybersecurity Analyst,E-commerce,Hyderabad,Medium,Security / Networking,945000,INR,Annual,Synthetic
+1.5,Diploma,Software Developer,Manufacturing,Kolkata,Medium,Java / Python,782000,INR,Annual,Synthetic
+17.4,Bachelor's,Business Analyst,Banking & Finance,Ahmedabad,Large,Excel / Power BI,1566000,INR,Annual,Synthetic
+6.5,PhD,AI Engineer,Education,Bengaluru,Enterprise,Python / Deep Learning,2090000,INR,Annual,Synthetic
+12.6,Master's,Data Engineer,Manufacturing,Mumbai,Medium,SQL / Spark,2346000,INR,Annual,Synthetic
+15.3,Master's,Backend Developer,Banking & Finance,Ahmedabad,Medium,Python / Java,2217000,INR,Annual,Synthetic
+3.0,PhD,Data Scientist,Healthcare,Mumbai,Medium,Python / Machine Learning,1273000,INR,Annual,Synthetic
+15.7,Master's,Machine Learning Engineer,Information Technology,Pune,Medium,Python / TensorFlow,2876000,INR,Annual,Synthetic
+18.8,Diploma,DevOps Engineer,E-commerce,Chennai,Enterprise,Docker / Kubernetes,2558000,INR,Annual,Synthetic
+14.7,Master's,Data Engineer,Healthcare,Delhi NCR,Large,SQL / Spark,2568000,INR,Annual,Synthetic
+9.1,Bachelor's,Software Developer,Information Technology,Bengaluru,Medium,Java / Python,1448000,INR,Annual,Synthetic
+17.6,Diploma,Backend Developer,Telecommunications,Bengaluru,Medium,Python / Java,2401000,INR,Annual,Synthetic
+10.8,Bachelor's,Data Engineer,Telecommunications,Bengaluru,Medium,SQL / Spark,1995000,INR,Annual,Synthetic
+15.0,Master's,Data Engineer,Information Technology,Hyderabad,Startup,SQL / Spark,2606000,INR,Annual,Synthetic
+16.5,Bachelor's,Cloud Engineer,Banking & Finance,Pune,Medium,AWS / Azure,2513000,INR,Annual,Synthetic
+15.1,Bachelor's,Software Developer,Information Technology,Pune,Large,Java / Python,2085000,INR,Annual,Synthetic
+6.1,Bachelor's,Business Analyst,Manufacturing,Hyderabad,Large,Excel / Power BI,980000,INR,Annual,Synthetic
+2.8,Diploma,Backend Developer,Healthcare,Pune,Small,Python / Java,944000,INR,Annual,Synthetic
+5.1,Bachelor's,DevOps Engineer,Information Technology,Hyderabad,Large,Docker / Kubernetes,1320000,INR,Annual,Synthetic
+10.3,Master's,Data Scientist,Banking & Finance,Delhi NCR,Large,Python / Machine Learning,2143000,INR,Annual,Synthetic
+10.4,Master's,Data Scientist,Consulting,Pune,Small,Python / Machine Learning,1834000,INR,Annual,Synthetic
+11.9,Bachelor's,Backend Developer,Healthcare,Kolkata,Large,Python / Java,1552000,INR,Annual,Synthetic
+8.2,Bachelor's,Data Engineer,Manufacturing,Kolkata,Large,SQL / Spark,1774000,INR,Annual,Synthetic
+15.8,Bachelor's,Cloud Engineer,E-commerce,Delhi NCR,Large,AWS / Azure,2527000,INR,Annual,Synthetic
+18.3,Diploma,Frontend Developer,Banking & Finance,Kolkata,Small,JavaScript / React,1740000,INR,Annual,Synthetic
+5.3,Bachelor's,AI Engineer,Healthcare,Jaipur,Small,Python / Deep Learning,1591000,INR,Annual,Synthetic
+14.9,Master's,Backend Developer,Information Technology,Pune,Medium,Python / Java,2288000,INR,Annual,Synthetic
+13.7,Bachelor's,Data Scientist,Manufacturing,Mumbai,Startup,Python / Machine Learning,2154000,INR,Annual,Synthetic
+10.7,Bachelor's,Data Scientist,Healthcare,Hyderabad,Medium,Python / Machine Learning,1979000,INR,Annual,Synthetic
+4.2,Bachelor's,DevOps Engineer,E-commerce,Kolkata,Large,Docker / Kubernetes,1240000,INR,Annual,Synthetic
+16.0,Bachelor's,Data Scientist,Banking & Finance,Jaipur,Small,Python / Machine Learning,2606000,INR,Annual,Synthetic
+19.2,Bachelor's,DevOps Engineer,Education,Kochi,Medium,Docker / Kubernetes,2464000,INR,Annual,Synthetic
+14.6,Master's,Software Developer,Banking & Finance,Delhi NCR,Enterprise,Java / Python,2100000,INR,Annual,Synthetic
+18.4,Master's,Data Scientist,Telecommunications,Chennai,Medium,Python / Machine Learning,2705000,INR,Annual,Synthetic
+19.7,Master's,Software Developer,Education,Chennai,Medium,Java / Python,2496000,INR,Annual,Synthetic
+7.4,Master's,Business Analyst,Manufacturing,Pune,Medium,Excel / Power BI,1132000,INR,Annual,Synthetic
+12.9,Bachelor's,Backend Developer,Telecommunications,Chennai,Small,Python / Java,1870000,INR,Annual,Synthetic
+9.7,Master's,Cybersecurity Analyst,Consulting,Delhi NCR,Small,Security / Networking,1806000,INR,Annual,Synthetic
+19.7,Bachelor's,Business Analyst,Banking & Finance,Bengaluru,Large,Excel / Power BI,2008000,INR,Annual,Synthetic
+2.3,Diploma,Frontend Developer,Consulting,Ahmedabad,Medium,JavaScript / React,564000,INR,Annual,Synthetic
+8.5,Diploma,Business Analyst,Telecommunications,Jaipur,Small,Excel / Power BI,991000,INR,Annual,Synthetic
+17.6,Bachelor's,DevOps Engineer,E-commerce,Hyderabad,Startup,Docker / Kubernetes,2324000,INR,Annual,Synthetic
+6.0,Bachelor's,Frontend Developer,Healthcare,Kochi,Large,JavaScript / React,913000,INR,Annual,Synthetic
+15.9,Bachelor's,Data Scientist,Manufacturing,Mumbai,Startup,Python / Machine Learning,2390000,INR,Annual,Synthetic
+8.0,Master's,Frontend Developer,Consulting,Kochi,Large,JavaScript / React,1147000,INR,Annual,Synthetic
+19.6,Master's,AI Engineer,Manufacturing,Ahmedabad,Medium,Python / Deep Learning,3573000,INR,Annual,Synthetic
+17.7,Bachelor's,Machine Learning Engineer,Information Technology,Bengaluru,Medium,Python / TensorFlow,3388000,INR,Annual,Synthetic
+6.4,Bachelor's,DevOps Engineer,E-commerce,Kolkata,Small,Docker / Kubernetes,1343000,INR,Annual,Synthetic
+15.5,Master's,Business Analyst,Manufacturing,Hyderabad,Small,Excel / Power BI,1593000,INR,Annual,Synthetic
+7.1,Bachelor's,Business Analyst,E-commerce,Ahmedabad,Medium,Excel / Power BI,1081000,INR,Annual,Synthetic
+12.3,Diploma,Software Developer,Education,Mumbai,Large,Java / Python,1741000,INR,Annual,Synthetic
+13.3,Bachelor's,DevOps Engineer,Manufacturing,Bengaluru,Small,Docker / Kubernetes,2032000,INR,Annual,Synthetic
+16.7,Bachelor's,Data Analyst,Information Technology,Hyderabad,Medium,SQL / Python,1724000,INR,Annual,Synthetic
+1.0,Bachelor's,Software Developer,Telecommunications,Mumbai,Medium,Java / Python,796000,INR,Annual,Synthetic
+4.8,Master's,Backend Developer,Banking & Finance,Hyderabad,Small,Python / Java,1319000,INR,Annual,Synthetic
+14.4,Master's,Backend Developer,E-commerce,Kolkata,Medium,Python / Java,2150000,INR,Annual,Synthetic
+11.5,Master's,Backend Developer,E-commerce,Kolkata,Small,Python / Java,1799000,INR,Annual,Synthetic
+10.2,Bachelor's,Data Scientist,Education,Delhi NCR,Medium,Python / Machine Learning,1837000,INR,Annual,Synthetic
+1.6,Master's,Machine Learning Engineer,Education,Mumbai,Startup,Python / TensorFlow,1290000,INR,Annual,Synthetic
+7.3,Master's,Data Scientist,E-commerce,Bengaluru,Medium,Python / Machine Learning,1701000,INR,Annual,Synthetic
+17.4,Bachelor's,Data Engineer,Telecommunications,Kochi,Medium,SQL / Spark,2774000,INR,Annual,Synthetic
+1.1,Bachelor's,Frontend Developer,Manufacturing,Bengaluru,Medium,JavaScript / React,692000,INR,Annual,Synthetic
+8.2,Bachelor's,Data Engineer,Manufacturing,Mumbai,Medium,SQL / Spark,1725000,INR,Annual,Synthetic
+18.9,Bachelor's,Business Analyst,Manufacturing,Chennai,Enterprise,Excel / Power BI,1775000,INR,Annual,Synthetic
+1.5,Bachelor's,Cloud Engineer,Education,Pune,Medium,AWS / Azure,860000,INR,Annual,Synthetic
+15.1,Bachelor's,Data Engineer,Consulting,Hyderabad,Large,SQL / Spark,2559000,INR,Annual,Synthetic
+5.5,Bachelor's,Business Analyst,Education,Jaipur,Small,Excel / Power BI,654000,INR,Annual,Synthetic
+17.4,Bachelor's,Business Analyst,Banking & Finance,Bengaluru,Medium,Excel / Power BI,1736000,INR,Annual,Synthetic
+15.0,Bachelor's,Business Analyst,E-commerce,Ahmedabad,Startup,Excel / Power BI,1483000,INR,Annual,Synthetic
+17.8,PhD,Business Analyst,E-commerce,Chennai,Medium,Excel / Power BI,2030000,INR,Annual,Synthetic
+4.7,Bachelor's,Software Developer,Telecommunications,Hyderabad,Large,Java / Python,1167000,INR,Annual,Synthetic
+10.9,Bachelor's,Machine Learning Engineer,Telecommunications,Kolkata,Large,Python / TensorFlow,2107000,INR,Annual,Synthetic
+15.7,Bachelor's,Cybersecurity Analyst,Manufacturing,Delhi NCR,Medium,Security / Networking,1981000,INR,Annual,Synthetic
+5.3,Master's,Frontend Developer,E-commerce,Hyderabad,Large,JavaScript / React,1032000,INR,Annual,Synthetic
+5.0,Bachelor's,Data Engineer,Healthcare,Bengaluru,Small,SQL / Spark,1449000,INR,Annual,Synthetic
+1.0,Master's,Machine Learning Engineer,E-commerce,Kochi,Startup,Python / TensorFlow,1096000,INR,Annual,Synthetic
+19.2,Bachelor's,Backend Developer,Education,Mumbai,Large,Python / Java,2442000,INR,Annual,Synthetic
+14.3,Bachelor's,Data Engineer,Healthcare,Kochi,Small,SQL / Spark,2341000,INR,Annual,Synthetic
+12.9,Bachelor's,Business Analyst,Information Technology,Chennai,Startup,Excel / Power BI,1357000,INR,Annual,Synthetic
+15.0,Bachelor's,Data Engineer,Consulting,Kochi,Enterprise,SQL / Spark,2691000,INR,Annual,Synthetic
+10.9,Master's,Frontend Developer,Banking & Finance,Hyderabad,Enterprise,JavaScript / React,1507000,INR,Annual,Synthetic
+9.8,Master's,DevOps Engineer,Telecommunications,Delhi NCR,Large,Docker / Kubernetes,1948000,INR,Annual,Synthetic
+9.3,Bachelor's,Data Engineer,Education,Kolkata,Medium,SQL / Spark,1868000,INR,Annual,Synthetic
+13.0,PhD,Cybersecurity Analyst,Healthcare,Hyderabad,Large,Security / Networking,1987000,INR,Annual,Synthetic
+4.4,Bachelor's,Cloud Engineer,Healthcare,Bengaluru,Small,AWS / Azure,1098000,INR,Annual,Synthetic
+17.8,Bachelor's,Data Engineer,Healthcare,Delhi NCR,Medium,SQL / Spark,2938000,INR,Annual,Synthetic
+16.3,Bachelor's,AI Engineer,Banking & Finance,Kolkata,Medium,Python / Deep Learning,3187000,INR,Annual,Synthetic
+7.3,Diploma,Data Scientist,Banking & Finance,Bengaluru,Enterprise,Python / Machine Learning,1792000,INR,Annual,Synthetic
+11.8,Master's,DevOps Engineer,Banking & Finance,Ahmedabad,Enterprise,Docker / Kubernetes,1988000,INR,Annual,Synthetic
+3.3,Bachelor's,AI Engineer,E-commerce,Kolkata,Large,Python / Deep Learning,1385000,INR,Annual,Synthetic
+19.5,Bachelor's,Data Engineer,Telecommunications,Mumbai,Startup,SQL / Spark,3143000,INR,Annual,Synthetic
+18.1,Bachelor's,Cloud Engineer,Information Technology,Kochi,Medium,AWS / Azure,2536000,INR,Annual,Synthetic
+18.5,Diploma,Data Engineer,Education,Pune,Small,SQL / Spark,2857000,INR,Annual,Synthetic
+7.0,Diploma,Software Developer,Manufacturing,Kolkata,Enterprise,Java / Python,1260000,INR,Annual,Synthetic
+3.8,Master's,Cybersecurity Analyst,Information Technology,Chennai,Small,Security / Networking,1008000,INR,Annual,Synthetic
+4.6,Diploma,Machine Learning Engineer,Education,Kolkata,Startup,Python / TensorFlow,1341000,INR,Annual,Synthetic
+2.3,Bachelor's,Software Developer,Information Technology,Ahmedabad,Large,Java / Python,785000,INR,Annual,Synthetic
+2.8,Bachelor's,Data Engineer,Telecommunications,Kolkata,Medium,SQL / Spark,1132000,INR,Annual,Synthetic
+1.9,Bachelor's,AI Engineer,E-commerce,Kolkata,Large,Python / Deep Learning,1204000,INR,Annual,Synthetic
+19.8,Bachelor's,Frontend Developer,Telecommunications,Jaipur,Startup,JavaScript / React,1703000,INR,Annual,Synthetic
+1.9,Master's,Backend Developer,Consulting,Ahmedabad,Large,Python / Java,1080000,INR,Annual,Synthetic
+3.1,PhD,Data Analyst,Consulting,Jaipur,Startup,SQL / Python,843000,INR,Annual,Synthetic
+16.6,Bachelor's,Data Scientist,Healthcare,Chennai,Startup,Python / Machine Learning,2347000,INR,Annual,Synthetic
+11.8,PhD,Data Analyst,Telecommunications,Bengaluru,Medium,SQL / Python,1599000,INR,Annual,Synthetic
+15.6,Bachelor's,Data Analyst,Consulting,Bengaluru,Small,SQL / Python,1573000,INR,Annual,Synthetic
+12.8,Bachelor's,AI Engineer,Manufacturing,Kolkata,Medium,Python / Deep Learning,2632000,INR,Annual,Synthetic
+17.7,Master's,AI Engineer,Consulting,Delhi NCR,Startup,Python / Deep Learning,3538000,INR,Annual,Synthetic
+13.0,Master's,Cybersecurity Analyst,E-commerce,Pune,Startup,Security / Networking,1721000,INR,Annual,Synthetic
+10.7,Master's,Data Analyst,Healthcare,Bengaluru,Large,SQL / Python,1296000,INR,Annual,Synthetic
+14.4,Bachelor's,Data Analyst,Telecommunications,Kochi,Small,SQL / Python,1550000,INR,Annual,Synthetic
+9.2,Bachelor's,Software Developer,Education,Ahmedabad,Large,Java / Python,1391000,INR,Annual,Synthetic
+7.2,Bachelor's,Data Engineer,Consulting,Ahmedabad,Large,SQL / Spark,1675000,INR,Annual,Synthetic
+9.6,Bachelor's,Frontend Developer,Manufacturing,Mumbai,Startup,JavaScript / React,1095000,INR,Annual,Synthetic
+3.8,Master's,Backend Developer,Manufacturing,Pune,Large,Python / Java,1247000,INR,Annual,Synthetic
+16.0,Diploma,Machine Learning Engineer,Telecommunications,Bengaluru,Small,Python / TensorFlow,2900000,INR,Annual,Synthetic
+5.6,Bachelor's,Cloud Engineer,Healthcare,Jaipur,Medium,AWS / Azure,1189000,INR,Annual,Synthetic
+3.5,Bachelor's,Software Developer,E-commerce,Delhi NCR,Startup,Java / Python,890000,INR,Annual,Synthetic
+5.3,Bachelor's,Data Analyst,E-commerce,Ahmedabad,Large,SQL / Python,1022000,INR,Annual,Synthetic
+16.9,Bachelor's,Cloud Engineer,Education,Chennai,Medium,AWS / Azure,2511000,INR,Annual,Synthetic
+6.9,Bachelor's,AI Engineer,Telecommunications,Chennai,Medium,Python / Deep Learning,1920000,INR,Annual,Synthetic
+13.9,Bachelor's,Data Analyst,Education,Kolkata,Enterprise,SQL / Python,1535000,INR,Annual,Synthetic
+17.2,Bachelor's,Backend Developer,Information Technology,Kochi,Medium,Python / Java,2319000,INR,Annual,Synthetic
+2.0,Bachelor's,Cybersecurity Analyst,Education,Chennai,Enterprise,Security / Networking,817000,INR,Annual,Synthetic
+15.4,Bachelor's,Cloud Engineer,Telecommunications,Delhi NCR,Large,AWS / Azure,2411000,INR,Annual,Synthetic
+6.5,Master's,AI Engineer,Consulting,Kochi,Enterprise,Python / Deep Learning,2072000,INR,Annual,Synthetic
+4.7,Bachelor's,Frontend Developer,E-commerce,Hyderabad,Enterprise,JavaScript / React,920000,INR,Annual,Synthetic
+13.9,Bachelor's,Frontend Developer,E-commerce,Jaipur,Enterprise,JavaScript / React,1529000,INR,Annual,Synthetic
+18.2,Bachelor's,Cloud Engineer,Banking & Finance,Delhi NCR,Small,AWS / Azure,2701000,INR,Annual,Synthetic
+6.3,PhD,Data Scientist,Education,Jaipur,Large,Python / Machine Learning,1448000,INR,Annual,Synthetic
+11.6,Master's,Machine Learning Engineer,Manufacturing,Chennai,Large,Python / TensorFlow,2499000,INR,Annual,Synthetic
+6.2,Bachelor's,Business Analyst,Education,Kolkata,Large,Excel / Power BI,882000,INR,Annual,Synthetic
+11.3,Bachelor's,Cloud Engineer,Information Technology,Hyderabad,Small,AWS / Azure,2037000,INR,Annual,Synthetic
+12.6,Diploma,Data Scientist,Banking & Finance,Kolkata,Enterprise,Python / Machine Learning,2046000,INR,Annual,Synthetic
+12.4,Master's,Data Engineer,Consulting,Hyderabad,Small,SQL / Spark,2282000,INR,Annual,Synthetic
+12.7,Bachelor's,Frontend Developer,Information Technology,Kolkata,Medium,JavaScript / React,1340000,INR,Annual,Synthetic
+3.1,Bachelor's,Data Engineer,Telecommunications,Ahmedabad,Medium,SQL / Spark,1253000,INR,Annual,Synthetic
+14.0,PhD,DevOps Engineer,E-commerce,Chennai,Small,Docker / Kubernetes,2251000,INR,Annual,Synthetic
+13.7,Master's,Data Analyst,Consulting,Chennai,Large,SQL / Python,1723000,INR,Annual,Synthetic
+13.8,Diploma,DevOps Engineer,Education,Hyderabad,Startup,Docker / Kubernetes,1992000,INR,Annual,Synthetic
+1.9,Diploma,Backend Developer,Consulting,Ahmedabad,Large,Python / Java,851000,INR,Annual,Synthetic
+9.2,Diploma,Cybersecurity Analyst,Healthcare,Delhi NCR,Large,Security / Networking,1456000,INR,Annual,Synthetic
+8.5,Bachelor's,Backend Developer,Telecommunications,Delhi NCR,Medium,Python / Java,1480000,INR,Annual,Synthetic
+2.2,Diploma,Software Developer,Manufacturing,Pune,Large,Java / Python,900000,INR,Annual,Synthetic
+4.8,Master's,Cybersecurity Analyst,Consulting,Mumbai,Small,Security / Networking,1041000,INR,Annual,Synthetic
+9.1,Master's,Cloud Engineer,Information Technology,Pune,Large,AWS / Azure,1800000,INR,Annual,Synthetic
+15.0,Bachelor's,Data Scientist,Consulting,Jaipur,Enterprise,Python / Machine Learning,2484000,INR,Annual,Synthetic
+5.1,Bachelor's,Cloud Engineer,Healthcare,Jaipur,Small,AWS / Azure,1334000,INR,Annual,Synthetic
+16.7,Bachelor's,Cybersecurity Analyst,Banking & Finance,Pune,Large,Security / Networking,1889000,INR,Annual,Synthetic
+11.1,Diploma,Frontend Developer,Telecommunications,Pune,Medium,JavaScript / React,1363000,INR,Annual,Synthetic
+15.3,Master's,DevOps Engineer,Education,Ahmedabad,Medium,Docker / Kubernetes,2202000,INR,Annual,Synthetic
+9.7,Bachelor's,Business Analyst,Banking & Finance,Delhi NCR,Large,Excel / Power BI,1155000,INR,Annual,Synthetic
+10.2,Bachelor's,Frontend Developer,Information Technology,Hyderabad,Medium,JavaScript / React,1018000,INR,Annual,Synthetic
+12.6,Bachelor's,Data Analyst,Consulting,Kolkata,Large,SQL / Python,1244000,INR,Annual,Synthetic
+18.6,Diploma,Cloud Engineer,Consulting,Bengaluru,Small,AWS / Azure,2673000,INR,Annual,Synthetic
+10.1,Bachelor's,Machine Learning Engineer,Banking & Finance,Mumbai,Medium,Python / TensorFlow,2307000,INR,Annual,Synthetic
+10.8,Master's,Cybersecurity Analyst,Consulting,Hyderabad,Enterprise,Security / Networking,1788000,INR,Annual,Synthetic
+12.2,Master's,Data Engineer,Consulting,Jaipur,Startup,SQL / Spark,2155000,INR,Annual,Synthetic
+14.9,Bachelor's,Backend Developer,Consulting,Ahmedabad,Medium,Python / Java,1947000,INR,Annual,Synthetic
+1.9,Master's,Data Scientist,Banking & Finance,Mumbai,Small,Python / Machine Learning,1114000,INR,Annual,Synthetic
+10.6,Bachelor's,Cloud Engineer,Telecommunications,Delhi NCR,Large,AWS / Azure,1948000,INR,Annual,Synthetic
+9.9,Master's,Data Scientist,Consulting,Jaipur,Medium,Python / Machine Learning,1939000,INR,Annual,Synthetic
+18.5,Bachelor's,Backend Developer,Consulting,Kochi,Medium,Python / Java,2295000,INR,Annual,Synthetic
+10.1,Bachelor's,AI Engineer,Telecommunications,Ahmedabad,Small,Python / Deep Learning,2380000,INR,Annual,Synthetic
+9.6,Master's,DevOps Engineer,Banking & Finance,Mumbai,Medium,Docker / Kubernetes,1799000,INR,Annual,Synthetic
+19.3,Bachelor's,DevOps Engineer,Information Technology,Bengaluru,Enterprise,Docker / Kubernetes,2680000,INR,Annual,Synthetic
+9.3,Diploma,DevOps Engineer,Healthcare,Bengaluru,Medium,Docker / Kubernetes,1612000,INR,Annual,Synthetic
+4.0,Bachelor's,Data Engineer,Information Technology,Mumbai,Medium,SQL / Spark,1461000,INR,Annual,Synthetic
+4.7,Bachelor's,Machine Learning Engineer,Banking & Finance,Mumbai,Large,Python / TensorFlow,1666000,INR,Annual,Synthetic
+2.4,Bachelor's,AI Engineer,Information Technology,Hyderabad,Medium,Python / Deep Learning,1325000,INR,Annual,Synthetic
+0.5,Bachelor's,Cybersecurity Analyst,Education,Delhi NCR,Medium,Security / Networking,754000,INR,Annual,Synthetic
+8.9,Master's,DevOps Engineer,Telecommunications,Hyderabad,Medium,Docker / Kubernetes,1898000,INR,Annual,Synthetic
+15.5,Bachelor's,Business Analyst,Telecommunications,Chennai,Small,Excel / Power BI,1545000,INR,Annual,Synthetic
+14.8,Bachelor's,Data Scientist,Education,Bengaluru,Large,Python / Machine Learning,2499000,INR,Annual,Synthetic
+1.1,Bachelor's,Data Engineer,E-commerce,Mumbai,Enterprise,SQL / Spark,1214000,INR,Annual,Synthetic
+11.6,Master's,Backend Developer,E-commerce,Kochi,Enterprise,Python / Java,1865000,INR,Annual,Synthetic
+3.5,Bachelor's,AI Engineer,Banking & Finance,Delhi NCR,Enterprise,Python / Deep Learning,1650000,INR,Annual,Synthetic
+18.9,Bachelor's,Frontend Developer,E-commerce,Bengaluru,Medium,JavaScript / React,1754000,INR,Annual,Synthetic
+3.8,Bachelor's,Software Developer,Banking & Finance,Jaipur,Small,Java / Python,936000,INR,Annual,Synthetic
+12.7,Master's,Data Analyst,Telecommunications,Jaipur,Large,SQL / Python,1392000,INR,Annual,Synthetic
+6.9,Master's,AI Engineer,Consulting,Kochi,Enterprise,Python / Deep Learning,2064000,INR,Annual,Synthetic
+13.0,Bachelor's,Cybersecurity Analyst,Telecommunications,Mumbai,Large,Security / Networking,1716000,INR,Annual,Synthetic
+8.5,Master's,Data Analyst,Healthcare,Kolkata,Medium,SQL / Python,1103000,INR,Annual,Synthetic
+15.3,Bachelor's,Backend Developer,Manufacturing,Kochi,Large,Python / Java,2114000,INR,Annual,Synthetic
+5.0,Diploma,Backend Developer,Education,Jaipur,Large,Python / Java,1065000,INR,Annual,Synthetic
+18.2,Bachelor's,Backend Developer,E-commerce,Bengaluru,Enterprise,Python / Java,2345000,INR,Annual,Synthetic
+10.3,Diploma,DevOps Engineer,Healthcare,Jaipur,Large,Docker / Kubernetes,1640000,INR,Annual,Synthetic
+15.2,Bachelor's,Data Scientist,Manufacturing,Chennai,Medium,Python / Machine Learning,2252000,INR,Annual,Synthetic
+17.1,Bachelor's,Software Developer,Banking & Finance,Chennai,Small,Java / Python,2144000,INR,Annual,Synthetic
+20.0,Bachelor's,Machine Learning Engineer,Consulting,Delhi NCR,Medium,Python / TensorFlow,3558000,INR,Annual,Synthetic
+4.9,Bachelor's,Machine Learning Engineer,Healthcare,Ahmedabad,Medium,Python / TensorFlow,1554000,INR,Annual,Synthetic
+6.1,Bachelor's,AI Engineer,Healthcare,Mumbai,Enterprise,Python / Deep Learning,1877000,INR,Annual,Synthetic
+5.4,Master's,DevOps Engineer,Manufacturing,Delhi NCR,Medium,Docker / Kubernetes,1394000,INR,Annual,Synthetic
+5.6,Master's,Data Analyst,Information Technology,Jaipur,Medium,SQL / Python,934000,INR,Annual,Synthetic
+11.9,Bachelor's,Business Analyst,Banking & Finance,Delhi NCR,Medium,Excel / Power BI,1322000,INR,Annual,Synthetic
+19.9,Bachelor's,Machine Learning Engineer,Banking & Finance,Bengaluru,Large,Python / TensorFlow,3651000,INR,Annual,Synthetic
+19.8,Bachelor's,Machine Learning Engineer,E-commerce,Pune,Medium,Python / TensorFlow,3520000,INR,Annual,Synthetic
+10.8,Bachelor's,Software Developer,Telecommunications,Delhi NCR,Small,Java / Python,1654000,INR,Annual,Synthetic
+13.0,Bachelor's,Machine Learning Engineer,Banking & Finance,Ahmedabad,Enterprise,Python / TensorFlow,2633000,INR,Annual,Synthetic
+17.3,Bachelor's,Backend Developer,Healthcare,Delhi NCR,Medium,Python / Java,2392000,INR,Annual,Synthetic
+18.7,Master's,DevOps Engineer,Education,Kochi,Medium,Docker / Kubernetes,2492000,INR,Annual,Synthetic
+4.5,Bachelor's,Business Analyst,Consulting,Kolkata,Small,Excel / Power BI,853000,INR,Annual,Synthetic
+10.8,Bachelor's,Cloud Engineer,Information Technology,Delhi NCR,Medium,AWS / Azure,1912000,INR,Annual,Synthetic
+16.7,Bachelor's,Backend Developer,Manufacturing,Pune,Large,Python / Java,2199000,INR,Annual,Synthetic
+6.4,Master's,Data Analyst,Information Technology,Delhi NCR,Enterprise,SQL / Python,975000,INR,Annual,Synthetic
+9.1,Diploma,Data Scientist,Telecommunications,Mumbai,Startup,Python / Machine Learning,1685000,INR,Annual,Synthetic
+19.7,Master's,Software Developer,Consulting,Ahmedabad,Enterprise,Java / Python,2502000,INR,Annual,Synthetic
+19.7,Bachelor's,Machine Learning Engineer,Education,Mumbai,Large,Python / TensorFlow,3408000,INR,Annual,Synthetic
+18.2,Bachelor's,AI Engineer,Banking & Finance,Kochi,Small,Python / Deep Learning,3593000,INR,Annual,Synthetic
+16.1,Bachelor's,AI Engineer,Healthcare,Hyderabad,Small,Python / Deep Learning,3055000,INR,Annual,Synthetic
+5.7,Diploma,AI Engineer,Education,Chennai,Small,Python / Deep Learning,1607000,INR,Annual,Synthetic
+6.8,Master's,Business Analyst,Education,Mumbai,Enterprise,Excel / Power BI,1075000,INR,Annual,Synthetic
+11.2,Bachelor's,Data Engineer,Healthcare,Bengaluru,Small,SQL / Spark,2044000,INR,Annual,Synthetic
+11.4,PhD,Business Analyst,Information Technology,Kochi,Medium,Excel / Power BI,1566000,INR,Annual,Synthetic
+10.4,Bachelor's,Frontend Developer,E-commerce,Bengaluru,Large,JavaScript / React,1477000,INR,Annual,Synthetic
+12.9,Master's,Cloud Engineer,Telecommunications,Delhi NCR,Enterprise,AWS / Azure,2245000,INR,Annual,Synthetic
+8.5,Master's,Cybersecurity Analyst,E-commerce,Kochi,Large,Security / Networking,1401000,INR,Annual,Synthetic
+15.1,Bachelor's,Cybersecurity Analyst,Consulting,Kolkata,Large,Security / Networking,1795000,INR,Annual,Synthetic
+7.0,Bachelor's,Business Analyst,Education,Pune,Small,Excel / Power BI,1016000,INR,Annual,Synthetic
+6.9,Master's,Data Analyst,Education,Hyderabad,Enterprise,SQL / Python,1204000,INR,Annual,Synthetic
+3.0,Bachelor's,Cloud Engineer,Information Technology,Hyderabad,Small,AWS / Azure,1111000,INR,Annual,Synthetic
+4.2,Master's,Frontend Developer,Education,Bengaluru,Small,JavaScript / React,754000,INR,Annual,Synthetic
+17.1,Bachelor's,Cloud Engineer,Education,Bengaluru,Enterprise,AWS / Azure,2479000,INR,Annual,Synthetic
+9.2,Bachelor's,Data Engineer,E-commerce,Delhi NCR,Small,SQL / Spark,1907000,INR,Annual,Synthetic
+4.9,Bachelor's,AI Engineer,Telecommunications,Hyderabad,Small,Python / Deep Learning,1698000,INR,Annual,Synthetic
+15.3,Master's,Frontend Developer,Education,Bengaluru,Large,JavaScript / React,1499000,INR,Annual,Synthetic
+11.3,PhD,DevOps Engineer,Consulting,Chennai,Medium,Docker / Kubernetes,2006000,INR,Annual,Synthetic
+0.9,Diploma,AI Engineer,Telecommunications,Hyderabad,Small,Python / Deep Learning,1224000,INR,Annual,Synthetic
+6.7,Master's,Software Developer,Information Technology,Bengaluru,Large,Java / Python,1421000,INR,Annual,Synthetic
+4.0,Master's,Backend Developer,Telecommunications,Chennai,Large,Python / Java,1327000,INR,Annual,Synthetic
+13.3,Diploma,Data Engineer,Manufacturing,Kochi,Large,SQL / Spark,2335000,INR,Annual,Synthetic
+5.9,Bachelor's,Cybersecurity Analyst,Information Technology,Delhi NCR,Small,Security / Networking,1065000,INR,Annual,Synthetic
+1.8,Master's,Cloud Engineer,Education,Delhi NCR,Medium,AWS / Azure,1030000,INR,Annual,Synthetic
+1.6,Bachelor's,AI Engineer,Banking & Finance,Kochi,Large,Python / Deep Learning,1272000,INR,Annual,Synthetic
+11.8,Diploma,Frontend Developer,Consulting,Kolkata,Small,JavaScript / React,1166000,INR,Annual,Synthetic
+0.9,Master's,Data Engineer,Telecommunications,Bengaluru,Small,SQL / Spark,977000,INR,Annual,Synthetic
+17.1,Bachelor's,Backend Developer,Healthcare,Hyderabad,Startup,Python / Java,2317000,INR,Annual,Synthetic
+3.5,Master's,AI Engineer,Information Technology,Chennai,Medium,Python / Deep Learning,1519000,INR,Annual,Synthetic
+12.3,Master's,Software Developer,Information Technology,Chennai,Small,Java / Python,1877000,INR,Annual,Synthetic
+9.2,Master's,Business Analyst,Manufacturing,Mumbai,Large,Excel / Power BI,1266000,INR,Annual,Synthetic
+9.1,Bachelor's,Data Scientist,E-commerce,Mumbai,Enterprise,Python / Machine Learning,1908000,INR,Annual,Synthetic
+1.9,Bachelor's,AI Engineer,Education,Hyderabad,Small,Python / Deep Learning,1234000,INR,Annual,Synthetic
+16.2,Bachelor's,Frontend Developer,Banking & Finance,Kochi,Large,JavaScript / React,1619000,INR,Annual,Synthetic
+17.9,Bachelor's,Frontend Developer,Consulting,Ahmedabad,Small,JavaScript / React,1722000,INR,Annual,Synthetic
+0.7,Bachelor's,Data Engineer,Consulting,Jaipur,Startup,SQL / Spark,673000,INR,Annual,Synthetic
+4.0,Bachelor's,Backend Developer,Information Technology,Mumbai,Large,Python / Java,1217000,INR,Annual,Synthetic
+18.1,Bachelor's,AI Engineer,Manufacturing,Chennai,Medium,Python / Deep Learning,3219000,INR,Annual,Synthetic
+11.2,Diploma,Data Engineer,Consulting,Delhi NCR,Enterprise,SQL / Spark,2183000,INR,Annual,Synthetic
+3.4,Bachelor's,Data Engineer,Healthcare,Chennai,Medium,SQL / Spark,1297000,INR,Annual,Synthetic
+4.5,Bachelor's,Data Scientist,Information Technology,Chennai,Small,Python / Machine Learning,1325000,INR,Annual,Synthetic
+13.4,Bachelor's,Data Analyst,Consulting,Hyderabad,Medium,SQL / Python,1331000,INR,Annual,Synthetic
+14.6,Master's,Frontend Developer,E-commerce,Pune,Small,JavaScript / React,1475000,INR,Annual,Synthetic
+12.2,Diploma,DevOps Engineer,Information Technology,Jaipur,Enterprise,Docker / Kubernetes,1905000,INR,Annual,Synthetic
+19.1,Master's,DevOps Engineer,Education,Kochi,Large,Docker / Kubernetes,2627000,INR,Annual,Synthetic
+10.1,Master's,Business Analyst,Manufacturing,Pune,Medium,Excel / Power BI,1099000,INR,Annual,Synthetic
+6.4,Bachelor's,Business Analyst,Information Technology,Chennai,Medium,Excel / Power BI,1005000,INR,Annual,Synthetic
+9.8,Bachelor's,Frontend Developer,Healthcare,Delhi NCR,Large,JavaScript / React,1288000,INR,Annual,Synthetic
+7.5,Bachelor's,Machine Learning Engineer,Information Technology,Ahmedabad,Large,Python / TensorFlow,1913000,INR,Annual,Synthetic
+4.9,Bachelor's,Data Analyst,Consulting,Kochi,Startup,SQL / Python,810000,INR,Annual,Synthetic
+1.4,Bachelor's,Frontend Developer,Information Technology,Chennai,Startup,JavaScript / React,630000,INR,Annual,Synthetic
+7.4,Bachelor's,Software Developer,Education,Ahmedabad,Startup,Java / Python,1083000,INR,Annual,Synthetic
+14.4,Master's,Machine Learning Engineer,Telecommunications,Kochi,Medium,Python / TensorFlow,2652000,INR,Annual,Synthetic
+0.9,Master's,Software Developer,Telecommunications,Jaipur,Medium,Java / Python,798000,INR,Annual,Synthetic
+9.1,Master's,Data Analyst,Education,Bengaluru,Small,SQL / Python,1080000,INR,Annual,Synthetic
+13.1,Bachelor's,Business Analyst,Consulting,Jaipur,Medium,Excel / Power BI,1342000,INR,Annual,Synthetic
+12.4,Bachelor's,DevOps Engineer,Banking & Finance,Chennai,Medium,Docker / Kubernetes,2029000,INR,Annual,Synthetic
+15.6,PhD,Cloud Engineer,Information Technology,Pune,Startup,AWS / Azure,2620000,INR,Annual,Synthetic
+16.3,Bachelor's,Backend Developer,Information Technology,Ahmedabad,Enterprise,Python / Java,2254000,INR,Annual,Synthetic
+14.4,Diploma,Backend Developer,Manufacturing,Jaipur,Medium,Python / Java,1963000,INR,Annual,Synthetic
+2.5,Bachelor's,Software Developer,Telecommunications,Hyderabad,Medium,Java / Python,770000,INR,Annual,Synthetic
+9.8,Bachelor's,Data Scientist,Information Technology,Chennai,Medium,Python / Machine Learning,1890000,INR,Annual,Synthetic
+12.3,Bachelor's,Business Analyst,Banking & Finance,Hyderabad,Medium,Excel / Power BI,1424000,INR,Annual,Synthetic
+5.3,Diploma,Data Engineer,Telecommunications,Mumbai,Enterprise,SQL / Spark,1642000,INR,Annual,Synthetic
+1.3,Bachelor's,Data Analyst,Manufacturing,Kochi,Medium,SQL / Python,511000,INR,Annual,Synthetic
+4.9,Bachelor's,Frontend Developer,Healthcare,Pune,Medium,JavaScript / React,838000,INR,Annual,Synthetic
+9.4,Bachelor's,Software Developer,Consulting,Delhi NCR,Enterprise,Java / Python,1684000,INR,Annual,Synthetic
+8.6,Diploma,Machine Learning Engineer,Consulting,Pune,Large,Python / TensorFlow,2052000,INR,Annual,Synthetic
+3.9,Bachelor's,Cloud Engineer,Education,Kolkata,Large,AWS / Azure,1051000,INR,Annual,Synthetic
+16.6,Master's,Data Engineer,E-commerce,Kochi,Small,SQL / Spark,2945000,INR,Annual,Synthetic
+18.6,Bachelor's,Business Analyst,Consulting,Kolkata,Small,Excel / Power BI,1622000,INR,Annual,Synthetic
+4.4,Master's,Cloud Engineer,Manufacturing,Kolkata,Large,AWS / Azure,1315000,INR,Annual,Synthetic
+18.6,Master's,DevOps Engineer,Telecommunications,Jaipur,Medium,Docker / Kubernetes,2606000,INR,Annual,Synthetic
+0.8,Bachelor's,Cybersecurity Analyst,E-commerce,Kochi,Large,Security / Networking,779000,INR,Annual,Synthetic
+18.5,Master's,Business Analyst,Education,Jaipur,Large,Excel / Power BI,1776000,INR,Annual,Synthetic
+19.1,Master's,AI Engineer,Telecommunications,Bengaluru,Small,Python / Deep Learning,3673000,INR,Annual,Synthetic
+0.7,Bachelor's,Backend Developer,Banking & Finance,Delhi NCR,Small,Python / Java,798000,INR,Annual,Synthetic
+15.4,Diploma,DevOps Engineer,Consulting,Jaipur,Medium,Docker / Kubernetes,2083000,INR,Annual,Synthetic
+19.4,Diploma,Cybersecurity Analyst,Information Technology,Bengaluru,Small,Security / Networking,2410000,INR,Annual,Synthetic
+18.2,PhD,Business Analyst,Manufacturing,Kolkata,Large,Excel / Power BI,1884000,INR,Annual,Synthetic
+19.4,Master's,AI Engineer,Manufacturing,Pune,Large,Python / Deep Learning,3775000,INR,Annual,Synthetic
+11.2,Master's,Data Engineer,Telecommunications,Jaipur,Medium,SQL / Spark,2114000,INR,Annual,Synthetic
+2.0,Master's,Cloud Engineer,Information Technology,Kolkata,Large,AWS / Azure,1105000,INR,Annual,Synthetic
+17.1,Diploma,Software Developer,E-commerce,Ahmedabad,Medium,Java / Python,2045000,INR,Annual,Synthetic
+12.5,Master's,DevOps Engineer,Consulting,Jaipur,Large,Docker / Kubernetes,1926000,INR,Annual,Synthetic
+12.5,Bachelor's,Business Analyst,Banking & Finance,Bengaluru,Small,Excel / Power BI,1419000,INR,Annual,Synthetic
+8.6,Master's,Cybersecurity Analyst,Manufacturing,Chennai,Large,Security / Networking,1418000,INR,Annual,Synthetic
+11.7,Diploma,Backend Developer,Education,Jaipur,Large,Python / Java,1778000,INR,Annual,Synthetic
+3.5,Bachelor's,AI Engineer,Consulting,Mumbai,Small,Python / Deep Learning,1401000,INR,Annual,Synthetic
+14.9,Master's,Data Analyst,Telecommunications,Jaipur,Medium,SQL / Python,1499000,INR,Annual,Synthetic
+2.0,Master's,Data Scientist,Healthcare,Bengaluru,Enterprise,Python / Machine Learning,1154000,INR,Annual,Synthetic
+14.7,Bachelor's,Data Engineer,Manufacturing,Delhi NCR,Small,SQL / Spark,2570000,INR,Annual,Synthetic
+17.1,Bachelor's,Cloud Engineer,E-commerce,Delhi NCR,Large,AWS / Azure,2546000,INR,Annual,Synthetic
+9.7,Bachelor's,Cybersecurity Analyst,Manufacturing,Kolkata,Enterprise,Security / Networking,1504000,INR,Annual,Synthetic
+10.4,PhD,Backend Developer,Manufacturing,Jaipur,Enterprise,Python / Java,1923000,INR,Annual,Synthetic
+6.6,Bachelor's,Business Analyst,Manufacturing,Hyderabad,Medium,Excel / Power BI,972000,INR,Annual,Synthetic
+19.4,Bachelor's,Data Engineer,Banking & Finance,Mumbai,Large,SQL / Spark,3007000,INR,Annual,Synthetic
+14.8,Bachelor's,DevOps Engineer,Education,Chennai,Enterprise,Docker / Kubernetes,2070000,INR,Annual,Synthetic
+7.7,Bachelor's,Business Analyst,Telecommunications,Kolkata,Medium,Excel / Power BI,1099000,INR,Annual,Synthetic
+3.9,Bachelor's,Backend Developer,Consulting,Ahmedabad,Startup,Python / Java,874000,INR,Annual,Synthetic
+4.8,Bachelor's,DevOps Engineer,Manufacturing,Ahmedabad,Startup,Docker / Kubernetes,1124000,INR,Annual,Synthetic
+9.5,Master's,Data Scientist,Consulting,Hyderabad,Large,Python / Machine Learning,1987000,INR,Annual,Synthetic
+18.9,Master's,DevOps Engineer,Consulting,Kochi,Medium,Docker / Kubernetes,2665000,INR,Annual,Synthetic
+14.8,Master's,Data Scientist,Consulting,Pune,Small,Python / Machine Learning,2464000,INR,Annual,Synthetic
+4.7,Bachelor's,Software Developer,Manufacturing,Mumbai,Medium,Java / Python,995000,INR,Annual,Synthetic
+17.3,Bachelor's,Cybersecurity Analyst,Telecommunications,Pune,Large,Security / Networking,1991000,INR,Annual,Synthetic
+7.9,Master's,Cloud Engineer,Information Technology,Kochi,Medium,AWS / Azure,1748000,INR,Annual,Synthetic
+17.1,Master's,DevOps Engineer,E-commerce,Mumbai,Enterprise,Docker / Kubernetes,2566000,INR,Annual,Synthetic
+5.2,Bachelor's,Cloud Engineer,E-commerce,Kolkata,Large,AWS / Azure,1126000,INR,Annual,Synthetic
+12.6,Master's,Business Analyst,Education,Jaipur,Enterprise,Excel / Power BI,1504000,INR,Annual,Synthetic
+18.6,Master's,Frontend Developer,Telecommunications,Ahmedabad,Enterprise,JavaScript / React,1821000,INR,Annual,Synthetic
+5.5,Master's,Data Analyst,E-commerce,Kochi,Small,SQL / Python,969000,INR,Annual,Synthetic
+14.0,Master's,Data Scientist,Banking & Finance,Pune,Large,Python / Machine Learning,2568000,INR,Annual,Synthetic
+19.8,Bachelor's,Software Developer,Manufacturing,Chennai,Startup,Java / Python,2249000,INR,Annual,Synthetic
+3.4,Bachelor's,Data Analyst,E-commerce,Delhi NCR,Enterprise,SQL / Python,976000,INR,Annual,Synthetic
+2.2,Bachelor's,Data Engineer,Information Technology,Kolkata,Small,SQL / Spark,1070000,INR,Annual,Synthetic
+13.6,Diploma,Cybersecurity Analyst,Healthcare,Kolkata,Large,Security / Networking,1853000,INR,Annual,Synthetic
+7.1,Master's,DevOps Engineer,Consulting,Delhi NCR,Large,Docker / Kubernetes,1529000,INR,Annual,Synthetic
+1.9,Bachelor's,Backend Developer,Information Technology,Hyderabad,Small,Python / Java,890000,INR,Annual,Synthetic
+9.8,Bachelor's,AI Engineer,E-commerce,Mumbai,Large,Python / Deep Learning,2495000,INR,Annual,Synthetic
+15.2,Master's,DevOps Engineer,Telecommunications,Chennai,Startup,Docker / Kubernetes,2208000,INR,Annual,Synthetic
+6.1,Master's,AI Engineer,Information Technology,Bengaluru,Medium,Python / Deep Learning,2101000,INR,Annual,Synthetic
+7.0,Master's,Backend Developer,Banking & Finance,Delhi NCR,Medium,Python / Java,1478000,INR,Annual,Synthetic
+17.0,Bachelor's,Software Developer,Consulting,Ahmedabad,Medium,Java / Python,2271000,INR,Annual,Synthetic
+10.6,Master's,DevOps Engineer,Telecommunications,Delhi NCR,Medium,Docker / Kubernetes,2072000,INR,Annual,Synthetic
+16.9,Bachelor's,Machine Learning Engineer,Banking & Finance,Delhi NCR,Enterprise,Python / TensorFlow,3261000,INR,Annual,Synthetic
+9.2,Bachelor's,Frontend Developer,Banking & Finance,Pune,Medium,JavaScript / React,1245000,INR,Annual,Synthetic
+19.1,Diploma,Data Analyst,E-commerce,Kolkata,Medium,SQL / Python,1838000,INR,Annual,Synthetic
+13.2,Bachelor's,Cybersecurity Analyst,Manufacturing,Chennai,Enterprise,Security / Networking,1670000,INR,Annual,Synthetic
+2.8,Master's,Business Analyst,Manufacturing,Mumbai,Large,Excel / Power BI,775000,INR,Annual,Synthetic
+17.8,Bachelor's,Data Scientist,Banking & Finance,Bengaluru,Startup,Python / Machine Learning,2816000,INR,Annual,Synthetic
+10.0,Bachelor's,Machine Learning Engineer,Manufacturing,Ahmedabad,Enterprise,Python / TensorFlow,2258000,INR,Annual,Synthetic
+3.3,Master's,Data Engineer,Consulting,Kochi,Startup,SQL / Spark,1211000,INR,Annual,Synthetic
+3.5,Master's,Data Engineer,Banking & Finance,Delhi NCR,Medium,SQL / Spark,1421000,INR,Annual,Synthetic
+13.9,Bachelor's,Cybersecurity Analyst,Information Technology,Kochi,Medium,Security / Networking,1566000,INR,Annual,Synthetic
+1.4,PhD,Software Developer,Consulting,Mumbai,Large,Java / Python,1043000,INR,Annual,Synthetic
+6.1,Master's,DevOps Engineer,Telecommunications,Bengaluru,Small,Docker / Kubernetes,1375000,INR,Annual,Synthetic
+3.2,PhD,Backend Developer,Education,Kochi,Small,Python / Java,1123000,INR,Annual,Synthetic
+9.1,PhD,Cybersecurity Analyst,Healthcare,Mumbai,Large,Security / Networking,1723000,INR,Annual,Synthetic
+8.6,Master's,Machine Learning Engineer,Healthcare,Kolkata,Small,Python / TensorFlow,2089000,INR,Annual,Synthetic
+10.7,Master's,Data Analyst,Banking & Finance,Bengaluru,Medium,SQL / Python,1449000,INR,Annual,Synthetic
+6.0,Bachelor's,Data Analyst,Banking & Finance,Hyderabad,Large,SQL / Python,903000,INR,Annual,Synthetic
+1.1,Bachelor's,Frontend Developer,E-commerce,Chennai,Large,JavaScript / React,747000,INR,Annual,Synthetic
+12.5,Bachelor's,DevOps Engineer,Information Technology,Hyderabad,Small,Docker / Kubernetes,2011000,INR,Annual,Synthetic
+7.8,Master's,Data Analyst,Education,Jaipur,Medium,SQL / Python,1133000,INR,Annual,Synthetic
+13.2,Bachelor's,Frontend Developer,Telecommunications,Kochi,Enterprise,JavaScript / React,1645000,INR,Annual,Synthetic
+2.6,Master's,Data Scientist,Consulting,Delhi NCR,Medium,Python / Machine Learning,1084000,INR,Annual,Synthetic
+0.8,Bachelor's,DevOps Engineer,Telecommunications,Delhi NCR,Startup,Docker / Kubernetes,768000,INR,Annual,Synthetic
+5.3,Bachelor's,Cloud Engineer,Healthcare,Pune,Small,AWS / Azure,1217000,INR,Annual,Synthetic
+9.4,Bachelor's,Cybersecurity Analyst,Telecommunications,Bengaluru,Medium,Security / Networking,1477000,INR,Annual,Synthetic
+8.2,Bachelor's,Cloud Engineer,Banking & Finance,Pune,Enterprise,AWS / Azure,1751000,INR,Annual,Synthetic
+16.3,Bachelor's,Business Analyst,Education,Jaipur,Medium,Excel / Power BI,1500000,INR,Annual,Synthetic
+7.9,Bachelor's,Cybersecurity Analyst,Manufacturing,Bengaluru,Startup,Security / Networking,1334000,INR,Annual,Synthetic
+10.8,Master's,Data Analyst,Banking & Finance,Hyderabad,Medium,SQL / Python,1298000,INR,Annual,Synthetic
+12.1,Bachelor's,AI Engineer,Telecommunications,Jaipur,Startup,Python / Deep Learning,2445000,INR,Annual,Synthetic
+0.9,Diploma,Cloud Engineer,Telecommunications,Ahmedabad,Small,AWS / Azure,718000,INR,Annual,Synthetic
+10.5,Diploma,Cloud Engineer,Banking & Finance,Kolkata,Enterprise,AWS / Azure,1899000,INR,Annual,Synthetic
+7.2,Bachelor's,Frontend Developer,Information Technology,Pune,Large,JavaScript / React,984000,INR,Annual,Synthetic
+8.7,Bachelor's,Cybersecurity Analyst,Education,Delhi NCR,Startup,Security / Networking,1257000,INR,Annual,Synthetic
+2.5,Master's,Frontend Developer,Healthcare,Delhi NCR,Medium,JavaScript / React,823000,INR,Annual,Synthetic
+15.8,Master's,Data Analyst,Telecommunications,Hyderabad,Small,SQL / Python,1560000,INR,Annual,Synthetic
+18.9,Bachelor's,AI Engineer,Banking & Finance,Ahmedabad,Small,Python / Deep Learning,3616000,INR,Annual,Synthetic
+0.9,Bachelor's,Machine Learning Engineer,Manufacturing,Kochi,Medium,Python / TensorFlow,1009000,INR,Annual,Synthetic
+12.2,Bachelor's,Data Scientist,Information Technology,Bengaluru,Medium,Python / Machine Learning,2261000,INR,Annual,Synthetic
+15.4,Bachelor's,Business Analyst,Healthcare,Hyderabad,Large,Excel / Power BI,1594000,INR,Annual,Synthetic
+6.1,Master's,Machine Learning Engineer,Telecommunications,Hyderabad,Enterprise,Python / TensorFlow,1910000,INR,Annual,Synthetic
+15.9,Bachelor's,AI Engineer,E-commerce,Jaipur,Small,Python / Deep Learning,3054000,INR,Annual,Synthetic
+12.8,Master's,Backend Developer,Telecommunications,Pune,Enterprise,Python / Java,2021000,INR,Annual,Synthetic
+18.6,Bachelor's,Data Analyst,Banking & Finance,Jaipur,Medium,SQL / Python,1810000,INR,Annual,Synthetic
+19.6,Bachelor's,DevOps Engineer,E-commerce,Ahmedabad,Small,Docker / Kubernetes,2542000,INR,Annual,Synthetic
+1.3,Bachelor's,Data Engineer,Education,Chennai,Large,SQL / Spark,1027000,INR,Annual,Synthetic
+9.2,Bachelor's,Software Developer,Healthcare,Delhi NCR,Startup,Java / Python,1328000,INR,Annual,Synthetic
+11.2,PhD,Cloud Engineer,Banking & Finance,Jaipur,Medium,AWS / Azure,2185000,INR,Annual,Synthetic
+3.4,Bachelor's,Data Engineer,Education,Ahmedabad,Large,SQL / Spark,1135000,INR,Annual,Synthetic
+7.1,Master's,Data Analyst,Education,Bengaluru,Small,SQL / Python,1104000,INR,Annual,Synthetic
+19.8,Master's,Cybersecurity Analyst,Manufacturing,Pune,Enterprise,Security / Networking,2384000,INR,Annual,Synthetic
+0.8,Bachelor's,Frontend Developer,Education,Kolkata,Small,JavaScript / React,606000,INR,Annual,Synthetic
+9.3,Bachelor's,Cloud Engineer,Education,Mumbai,Large,AWS / Azure,1662000,INR,Annual,Synthetic
+16.9,Bachelor's,AI Engineer,Manufacturing,Pune,Startup,Python / Deep Learning,3061000,INR,Annual,Synthetic
+6.8,Bachelor's,Business Analyst,Telecommunications,Kochi,Small,Excel / Power BI,877000,INR,Annual,Synthetic
+9.9,Master's,Cloud Engineer,Information Technology,Chennai,Medium,AWS / Azure,1802000,INR,Annual,Synthetic
+19.6,Bachelor's,Software Developer,Telecommunications,Kolkata,Enterprise,Java / Python,2253000,INR,Annual,Synthetic
+9.8,Master's,Machine Learning Engineer,Healthcare,Bengaluru,Small,Python / TensorFlow,2328000,INR,Annual,Synthetic
+3.1,Bachelor's,Frontend Developer,Education,Mumbai,Enterprise,JavaScript / React,821000,INR,Annual,Synthetic
+1.5,Bachelor's,AI Engineer,E-commerce,Pune,Small,Python / Deep Learning,1147000,INR,Annual,Synthetic
+18.9,Master's,Data Engineer,Consulting,Hyderabad,Medium,SQL / Spark,3036000,INR,Annual,Synthetic
+5.7,Bachelor's,Frontend Developer,Telecommunications,Pune,Medium,JavaScript / React,870000,INR,Annual,Synthetic
+10.3,Master's,Cybersecurity Analyst,Telecommunications,Chennai,Startup,Security / Networking,1644000,INR,Annual,Synthetic
+2.3,Bachelor's,AI Engineer,Consulting,Hyderabad,Enterprise,Python / Deep Learning,1378000,INR,Annual,Synthetic
+8.8,PhD,AI Engineer,E-commerce,Delhi NCR,Medium,Python / Deep Learning,2326000,INR,Annual,Synthetic
+18.6,Master's,Software Developer,E-commerce,Delhi NCR,Large,Java / Python,2499000,INR,Annual,Synthetic
+10.3,Master's,Cloud Engineer,Healthcare,Hyderabad,Medium,AWS / Azure,1922000,INR,Annual,Synthetic
+19.4,Bachelor's,Business Analyst,Consulting,Chennai,Medium,Excel / Power BI,2014000,INR,Annual,Synthetic
+5.5,Master's,Backend Developer,Education,Pune,Large,Python / Java,1220000,INR,Annual,Synthetic
+10.3,Bachelor's,Frontend Developer,Banking & Finance,Hyderabad,Enterprise,JavaScript / React,1451000,INR,Annual,Synthetic
+17.3,Master's,Data Scientist,E-commerce,Kochi,Large,Python / Machine Learning,2840000,INR,Annual,Synthetic
+9.2,Bachelor's,Software Developer,Healthcare,Kochi,Medium,Java / Python,1355000,INR,Annual,Synthetic
+6.0,Bachelor's,Data Engineer,Manufacturing,Chennai,Large,SQL / Spark,1472000,INR,Annual,Synthetic
+17.2,Bachelor's,AI Engineer,Information Technology,Kochi,Large,Python / Deep Learning,3432000,INR,Annual,Synthetic
+8.1,Bachelor's,AI Engineer,Manufacturing,Delhi NCR,Medium,Python / Deep Learning,2162000,INR,Annual,Synthetic
+10.8,Bachelor's,Machine Learning Engineer,Manufacturing,Mumbai,Large,Python / TensorFlow,2245000,INR,Annual,Synthetic
+19.5,Master's,Cloud Engineer,Banking & Finance,Jaipur,Medium,AWS / Azure,2764000,INR,Annual,Synthetic
+4.1,Bachelor's,Data Scientist,Banking & Finance,Chennai,Large,Python / Machine Learning,1115000,INR,Annual,Synthetic
+6.4,Master's,Cloud Engineer,Manufacturing,Kolkata,Enterprise,AWS / Azure,1611000,INR,Annual,Synthetic
+1.1,Diploma,Frontend Developer,Healthcare,Kolkata,Enterprise,JavaScript / React,619000,INR,Annual,Synthetic
+8.1,Master's,Backend Developer,Consulting,Hyderabad,Large,Python / Java,1595000,INR,Annual,Synthetic
+4.4,Master's,Cloud Engineer,Education,Ahmedabad,Large,AWS / Azure,1146000,INR,Annual,Synthetic
+13.8,Bachelor's,Backend Developer,Consulting,Delhi NCR,Large,Python / Java,1954000,INR,Annual,Synthetic
+4.0,Master's,Cybersecurity Analyst,Telecommunications,Hyderabad,Small,Security / Networking,1009000,INR,Annual,Synthetic
+13.7,Master's,Data Engineer,Consulting,Bengaluru,Medium,SQL / Spark,2470000,INR,Annual,Synthetic
+5.6,Master's,DevOps Engineer,Information Technology,Ahmedabad,Small,Docker / Kubernetes,1352000,INR,Annual,Synthetic
+7.4,Bachelor's,Business Analyst,Healthcare,Bengaluru,Startup,Excel / Power BI,1061000,INR,Annual,Synthetic
+7.3,Bachelor's,Software Developer,Information Technology,Mumbai,Enterprise,Java / Python,1623000,INR,Annual,Synthetic
+14.5,Master's,Cybersecurity Analyst,Manufacturing,Jaipur,Enterprise,Security / Networking,1923000,INR,Annual,Synthetic
+9.6,Bachelor's,Frontend Developer,Telecommunications,Hyderabad,Medium,JavaScript / React,1299000,INR,Annual,Synthetic
+7.5,Master's,Data Engineer,Healthcare,Kolkata,Small,SQL / Spark,1619000,INR,Annual,Synthetic
+17.1,Bachelor's,Data Scientist,Healthcare,Ahmedabad,Large,Python / Machine Learning,2463000,INR,Annual,Synthetic
+11.7,Master's,Data Scientist,Manufacturing,Jaipur,Medium,Python / Machine Learning,2034000,INR,Annual,Synthetic
+4.7,Bachelor's,Data Engineer,Banking & Finance,Kolkata,Large,SQL / Spark,1296000,INR,Annual,Synthetic
+18.1,Diploma,Machine Learning Engineer,Telecommunications,Ahmedabad,Enterprise,Python / TensorFlow,3249000,INR,Annual,Synthetic
+7.2,PhD,DevOps Engineer,Telecommunications,Jaipur,Medium,Docker / Kubernetes,1518000,INR,Annual,Synthetic
+1.3,Master's,AI Engineer,Banking & Finance,Kochi,Small,Python / Deep Learning,1086000,INR,Annual,Synthetic
+10.1,Master's,Cloud Engineer,Banking & Finance,Pune,Small,AWS / Azure,2058000,INR,Annual,Synthetic
+2.9,PhD,Cloud Engineer,Healthcare,Ahmedabad,Startup,AWS / Azure,1124000,INR,Annual,Synthetic
+5.2,Bachelor's,Business Analyst,Telecommunications,Mumbai,Medium,Excel / Power BI,799000,INR,Annual,Synthetic
+15.1,Bachelor's,Data Analyst,Healthcare,Jaipur,Startup,SQL / Python,1468000,INR,Annual,Synthetic
+3.0,Bachelor's,Frontend Developer,E-commerce,Pune,Startup,JavaScript / React,638000,INR,Annual,Synthetic
+16.2,Bachelor's,Backend Developer,Telecommunications,Bengaluru,Small,Python / Java,2271000,INR,Annual,Synthetic
+18.8,Bachelor's,AI Engineer,Banking & Finance,Mumbai,Small,Python / Deep Learning,3536000,INR,Annual,Synthetic
+12.3,Master's,Machine Learning Engineer,Telecommunications,Kolkata,Large,Python / TensorFlow,2547000,INR,Annual,Synthetic
+14.4,Diploma,Backend Developer,Banking & Finance,Pune,Startup,Python / Java,1980000,INR,Annual,Synthetic
+14.4,Bachelor's,Frontend Developer,Banking & Finance,Pune,Enterprise,JavaScript / React,1666000,INR,Annual,Synthetic
+19.9,Bachelor's,Data Scientist,Banking & Finance,Delhi NCR,Small,Python / Machine Learning,3010000,INR,Annual,Synthetic
+7.2,Bachelor's,Data Scientist,Healthcare,Kochi,Startup,Python / Machine Learning,1445000,INR,Annual,Synthetic
+3.7,Bachelor's,Frontend Developer,Information Technology,Delhi NCR,Startup,JavaScript / React,840000,INR,Annual,Synthetic
+10.6,Bachelor's,Data Analyst,Consulting,Chennai,Large,SQL / Python,1342000,INR,Annual,Synthetic
+10.9,Bachelor's,Data Analyst,Healthcare,Kolkata,Small,SQL / Python,1171000,INR,Annual,Synthetic
+4.0,Bachelor's,Frontend Developer,Education,Delhi NCR,Medium,JavaScript / React,783000,INR,Annual,Synthetic
+12.5,Master's,Machine Learning Engineer,Consulting,Hyderabad,Startup,Python / TensorFlow,2460000,INR,Annual,Synthetic
+0.8,Bachelor's,Data Engineer,Education,Delhi NCR,Enterprise,SQL / Spark,1054000,INR,Annual,Synthetic
+18.6,Master's,Data Analyst,Education,Pune,Small,SQL / Python,1723000,INR,Annual,Synthetic
+5.7,Bachelor's,Software Developer,Information Technology,Bengaluru,Medium,Java / Python,1189000,INR,Annual,Synthetic
+1.3,Bachelor's,Backend Developer,Healthcare,Kolkata,Enterprise,Python / Java,971000,INR,Annual,Synthetic
+2.6,Bachelor's,DevOps Engineer,Manufacturing,Hyderabad,Small,Docker / Kubernetes,841000,INR,Annual,Synthetic
+5.2,PhD,Business Analyst,Telecommunications,Pune,Small,Excel / Power BI,1168000,INR,Annual,Synthetic
+5.8,Bachelor's,AI Engineer,Information Technology,Mumbai,Large,Python / Deep Learning,1901000,INR,Annual,Synthetic
+1.1,Bachelor's,Frontend Developer,Telecommunications,Jaipur,Small,JavaScript / React,578000,INR,Annual,Synthetic
+5.9,Bachelor's,Backend Developer,Education,Hyderabad,Startup,Python / Java,1097000,INR,Annual,Synthetic
+4.3,Master's,Backend Developer,Education,Pune,Medium,Python / Java,975000,INR,Annual,Synthetic
+7.9,Master's,AI Engineer,E-commerce,Ahmedabad,Startup,Python / Deep Learning,2080000,INR,Annual,Synthetic
+8.0,Bachelor's,DevOps Engineer,Banking & Finance,Delhi NCR,Enterprise,Docker / Kubernetes,1713000,INR,Annual,Synthetic
+7.1,Master's,DevOps Engineer,Healthcare,Chennai,Large,Docker / Kubernetes,1612000,INR,Annual,Synthetic
+6.9,Master's,Cybersecurity Analyst,Healthcare,Jaipur,Medium,Security / Networking,1235000,INR,Annual,Synthetic
+2.2,Bachelor's,Data Engineer,Healthcare,Hyderabad,Small,SQL / Spark,886000,INR,Annual,Synthetic
+1.0,Bachelor's,Data Engineer,Healthcare,Delhi NCR,Large,SQL / Spark,904000,INR,Annual,Synthetic
+4.4,Bachelor's,DevOps Engineer,E-commerce,Ahmedabad,Large,Docker / Kubernetes,1387000,INR,Annual,Synthetic
+15.3,PhD,Software Developer,Information Technology,Kolkata,Startup,Java / Python,1973000,INR,Annual,Synthetic
+19.8,Bachelor's,Frontend Developer,Healthcare,Bengaluru,Enterprise,JavaScript / React,2088000,INR,Annual,Synthetic
+18.6,Bachelor's,AI Engineer,Healthcare,Kolkata,Medium,Python / Deep Learning,3397000,INR,Annual,Synthetic
+10.3,Bachelor's,Frontend Developer,Banking & Finance,Ahmedabad,Large,JavaScript / React,1274000,INR,Annual,Synthetic
+10.9,Diploma,Machine Learning Engineer,Consulting,Mumbai,Small,Python / TensorFlow,2371000,INR,Annual,Synthetic
+6.6,Master's,Data Engineer,Manufacturing,Mumbai,Small,SQL / Spark,1581000,INR,Annual,Synthetic
+15.6,Bachelor's,Software Developer,Consulting,Kolkata,Large,Java / Python,2146000,INR,Annual,Synthetic
+15.4,Master's,AI Engineer,Telecommunications,Mumbai,Large,Python / Deep Learning,3265000,INR,Annual,Synthetic
+17.0,Bachelor's,AI Engineer,Information Technology,Jaipur,Medium,Python / Deep Learning,3334000,INR,Annual,Synthetic
+18.0,Bachelor's,Software Developer,Consulting,Mumbai,Startup,Java / Python,2157000,INR,Annual,Synthetic
+9.0,Diploma,Data Engineer,E-commerce,Kochi,Large,SQL / Spark,1913000,INR,Annual,Synthetic
+15.5,Master's,DevOps Engineer,Manufacturing,Kolkata,Small,Docker / Kubernetes,2357000,INR,Annual,Synthetic
+16.2,Bachelor's,Cloud Engineer,E-commerce,Chennai,Medium,AWS / Azure,2444000,INR,Annual,Synthetic
+6.5,Diploma,Machine Learning Engineer,E-commerce,Bengaluru,Large,Python / TensorFlow,2010000,INR,Annual,Synthetic
+18.6,Master's,Business Analyst,E-commerce,Hyderabad,Startup,Excel / Power BI,1782000,INR,Annual,Synthetic
+2.3,Bachelor's,Business Analyst,Healthcare,Ahmedabad,Startup,Excel / Power BI,664000,INR,Annual,Synthetic
+19.9,Bachelor's,Business Analyst,Telecommunications,Ahmedabad,Startup,Excel / Power BI,1795000,INR,Annual,Synthetic
+15.5,Bachelor's,Data Analyst,Manufacturing,Bengaluru,Enterprise,SQL / Python,1552000,INR,Annual,Synthetic
+2.3,Master's,Software Developer,Information Technology,Delhi NCR,Medium,Java / Python,1029000,INR,Annual,Synthetic
+13.3,Bachelor's,AI Engineer,Banking & Finance,Kochi,Large,Python / Deep Learning,2863000,INR,Annual,Synthetic
+1.2,Bachelor's,Machine Learning Engineer,Education,Bengaluru,Enterprise,Python / TensorFlow,1107000,INR,Annual,Synthetic
+15.5,Bachelor's,Software Developer,Telecommunications,Kolkata,Large,Java / Python,2013000,INR,Annual,Synthetic
+16.1,Bachelor's,Software Developer,Consulting,Mumbai,Medium,Java / Python,2101000,INR,Annual,Synthetic
+12.2,Bachelor's,Machine Learning Engineer,Telecommunications,Jaipur,Medium,Python / TensorFlow,2439000,INR,Annual,Synthetic
+17.2,Bachelor's,Data Scientist,Manufacturing,Mumbai,Medium,Python / Machine Learning,2625000,INR,Annual,Synthetic
+2.4,Bachelor's,Frontend Developer,Consulting,Bengaluru,Medium,JavaScript / React,778000,INR,Annual,Synthetic
+5.9,Bachelor's,AI Engineer,Manufacturing,Chennai,Enterprise,Python / Deep Learning,1830000,INR,Annual,Synthetic
+8.6,Master's,Data Analyst,Healthcare,Hyderabad,Large,SQL / Python,1241000,INR,Annual,Synthetic
+1.3,Diploma,Software Developer,Telecommunications,Mumbai,Medium,Java / Python,731000,INR,Annual,Synthetic
+9.2,Bachelor's,Data Analyst,Banking & Finance,Kolkata,Medium,SQL / Python,1369000,INR,Annual,Synthetic
+5.7,Master's,Data Engineer,Healthcare,Pune,Enterprise,SQL / Spark,1517000,INR,Annual,Synthetic
+8.2,Master's,Software Developer,Manufacturing,Kochi,Small,Java / Python,1299000,INR,Annual,Synthetic
+8.8,Master's,Cybersecurity Analyst,Banking & Finance,Pune,Large,Security / Networking,1491000,INR,Annual,Synthetic
+17.6,Bachelor's,Business Analyst,Manufacturing,Hyderabad,Small,Excel / Power BI,1832000,INR,Annual,Synthetic
+5.8,Bachelor's,Cybersecurity Analyst,Telecommunications,Kochi,Large,Security / Networking,1019000,INR,Annual,Synthetic
+17.9,Bachelor's,Business Analyst,Healthcare,Mumbai,Large,Excel / Power BI,1830000,INR,Annual,Synthetic
+8.8,Bachelor's,Backend Developer,Information Technology,Pune,Medium,Python / Java,1543000,INR,Annual,Synthetic
+6.9,Bachelor's,AI Engineer,Manufacturing,Ahmedabad,Small,Python / Deep Learning,1875000,INR,Annual,Synthetic
+10.3,Bachelor's,Backend Developer,Education,Pune,Large,Python / Java,1712000,INR,Annual,Synthetic
+8.6,Bachelor's,DevOps Engineer,Manufacturing,Jaipur,Medium,Docker / Kubernetes,1615000,INR,Annual,Synthetic
+5.5,Bachelor's,DevOps Engineer,E-commerce,Chennai,Medium,Docker / Kubernetes,1269000,INR,Annual,Synthetic
+10.3,Bachelor's,Business Analyst,Manufacturing,Jaipur,Medium,Excel / Power BI,1181000,INR,Annual,Synthetic
+3.5,Bachelor's,Cloud Engineer,E-commerce,Bengaluru,Medium,AWS / Azure,1077000,INR,Annual,Synthetic
+7.4,Master's,Software Developer,Healthcare,Mumbai,Large,Java / Python,1457000,INR,Annual,Synthetic
+11.5,Master's,Cybersecurity Analyst,Healthcare,Kochi,Small,Security / Networking,1520000,INR,Annual,Synthetic
+8.6,Bachelor's,Cloud Engineer,Banking & Finance,Ahmedabad,Medium,AWS / Azure,1674000,INR,Annual,Synthetic
+16.6,Bachelor's,AI Engineer,Consulting,Kochi,Enterprise,Python / Deep Learning,3175000,INR,Annual,Synthetic
+5.5,Bachelor's,Software Developer,Manufacturing,Hyderabad,Startup,Java / Python,1087000,INR,Annual,Synthetic
+19.4,Diploma,Cybersecurity Analyst,Banking & Finance,Chennai,Medium,Security / Networking,2093000,INR,Annual,Synthetic
+15.8,Master's,Backend Developer,Education,Delhi NCR,Large,Python / Java,2250000,INR,Annual,Synthetic
+19.4,Bachelor's,Machine Learning Engineer,Banking & Finance,Chennai,Enterprise,Python / TensorFlow,3411000,INR,Annual,Synthetic
+16.8,Bachelor's,Machine Learning Engineer,Telecommunications,Bengaluru,Medium,Python / TensorFlow,3038000,INR,Annual,Synthetic
+3.3,Bachelor's,Data Engineer,Banking & Finance,Hyderabad,Large,SQL / Spark,1431000,INR,Annual,Synthetic
+10.8,Bachelor's,Software Developer,Healthcare,Kolkata,Small,Java / Python,1543000,INR,Annual,Synthetic
+3.8,Bachelor's,Data Scientist,Manufacturing,Pune,Medium,Python / Machine Learning,1272000,INR,Annual,Synthetic
+16.5,Bachelor's,Backend Developer,Consulting,Hyderabad,Enterprise,Python / Java,2448000,INR,Annual,Synthetic
+11.9,PhD,Business Analyst,Consulting,Bengaluru,Enterprise,Excel / Power BI,1598000,INR,Annual,Synthetic
+5.6,Bachelor's,Software Developer,Consulting,Pune,Medium,Java / Python,1273000,INR,Annual,Synthetic
+18.6,Bachelor's,DevOps Engineer,Banking & Finance,Mumbai,Medium,Docker / Kubernetes,2492000,INR,Annual,Synthetic
+2.7,Diploma,Cybersecurity Analyst,Information Technology,Chennai,Medium,Security / Networking,944000,INR,Annual,Synthetic
+11.5,Bachelor's,Data Engineer,Consulting,Mumbai,Startup,SQL / Spark,2073000,INR,Annual,Synthetic
+14.6,Bachelor's,DevOps Engineer,Consulting,Hyderabad,Enterprise,Docker / Kubernetes,2188000,INR,Annual,Synthetic
+1.6,Bachelor's,Backend Developer,Healthcare,Delhi NCR,Large,Python / Java,971000,INR,Annual,Synthetic
+12.2,Master's,Data Scientist,Information Technology,Jaipur,Medium,Python / Machine Learning,2251000,INR,Annual,Synthetic
+16.4,Bachelor's,Data Analyst,Manufacturing,Pune,Small,SQL / Python,1599000,INR,Annual,Synthetic
+1.8,Bachelor's,DevOps Engineer,Information Technology,Chennai,Medium,Docker / Kubernetes,979000,INR,Annual,Synthetic
+10.5,Diploma,DevOps Engineer,Information Technology,Mumbai,Small,Docker / Kubernetes,1774000,INR,Annual,Synthetic
+5.5,Diploma,Cloud Engineer,Consulting,Chennai,Large,AWS / Azure,1440000,INR,Annual,Synthetic
+13.4,Bachelor's,Data Scientist,E-commerce,Chennai,Medium,Python / Machine Learning,2268000,INR,Annual,Synthetic
+2.8,Master's,Software Developer,Information Technology,Ahmedabad,Small,Java / Python,994000,INR,Annual,Synthetic
+18.8,Bachelor's,Data Analyst,Manufacturing,Chennai,Large,SQL / Python,1784000,INR,Annual,Synthetic
+17.9,Bachelor's,Data Analyst,Healthcare,Kochi,Enterprise,SQL / Python,1802000,INR,Annual,Synthetic
+4.1,Master's,Machine Learning Engineer,Telecommunications,Mumbai,Small,Python / TensorFlow,1424000,INR,Annual,Synthetic
+6.8,Diploma,Data Engineer,Consulting,Pune,Medium,SQL / Spark,1582000,INR,Annual,Synthetic
+12.0,Bachelor's,Data Analyst,Banking & Finance,Pune,Medium,SQL / Python,1232000,INR,Annual,Synthetic
+14.5,Bachelor's,DevOps Engineer,Manufacturing,Hyderabad,Small,Docker / Kubernetes,2116000,INR,Annual,Synthetic
+9.1,Master's,Backend Developer,Education,Mumbai,Medium,Python / Java,1739000,INR,Annual,Synthetic
+3.5,Bachelor's,Software Developer,E-commerce,Pune,Large,Java / Python,972000,INR,Annual,Synthetic
+2.5,Master's,Data Engineer,Consulting,Bengaluru,Small,SQL / Spark,1266000,INR,Annual,Synthetic
+20.0,Master's,Cybersecurity Analyst,E-commerce,Kochi,Small,Security / Networking,2366000,INR,Annual,Synthetic
+9.4,Master's,Software Developer,E-commerce,Jaipur,Enterprise,Java / Python,1438000,INR,Annual,Synthetic
+17.5,PhD,Data Analyst,Consulting,Pune,Medium,SQL / Python,1813000,INR,Annual,Synthetic
+9.9,Master's,Data Analyst,Manufacturing,Kochi,Large,SQL / Python,1276000,INR,Annual,Synthetic
+18.5,Master's,AI Engineer,Education,Bengaluru,Large,Python / Deep Learning,3381000,INR,Annual,Synthetic
+2.2,Master's,Data Scientist,Education,Chennai,Large,Python / Machine Learning,1028000,INR,Annual,Synthetic
+2.7,Master's,Business Analyst,Manufacturing,Hyderabad,Large,Excel / Power BI,954000,INR,Annual,Synthetic
+18.6,Master's,Frontend Developer,Banking & Finance,Chennai,Large,JavaScript / React,2034000,INR,Annual,Synthetic
+19.0,Master's,Cybersecurity Analyst,E-commerce,Ahmedabad,Large,Security / Networking,2337000,INR,Annual,Synthetic
+6.6,Bachelor's,Data Analyst,Education,Ahmedabad,Medium,SQL / Python,944000,INR,Annual,Synthetic
+7.4,Bachelor's,AI Engineer,Telecommunications,Delhi NCR,Medium,Python / Deep Learning,2062000,INR,Annual,Synthetic
+9.3,Bachelor's,Cloud Engineer,Healthcare,Kolkata,Medium,AWS / Azure,1742000,INR,Annual,Synthetic
+8.6,Master's,Backend Developer,Healthcare,Ahmedabad,Medium,Python / Java,1507000,INR,Annual,Synthetic
+4.2,Bachelor's,Machine Learning Engineer,Education,Mumbai,Small,Python / TensorFlow,1435000,INR,Annual,Synthetic
+18.0,Master's,DevOps Engineer,Banking & Finance,Hyderabad,Medium,Docker / Kubernetes,2576000,INR,Annual,Synthetic
+5.4,Master's,Software Developer,Information Technology,Mumbai,Medium,Java / Python,1386000,INR,Annual,Synthetic
+14.3,PhD,Backend Developer,Education,Ahmedabad,Startup,Python / Java,2146000,INR,Annual,Synthetic
+1.8,Bachelor's,Frontend Developer,Healthcare,Chennai,Small,JavaScript / React,744000,INR,Annual,Synthetic
+1.3,Master's,Machine Learning Engineer,Education,Kolkata,Large,Python / TensorFlow,1123000,INR,Annual,Synthetic
+13.2,Master's,Frontend Developer,Telecommunications,Delhi NCR,Medium,JavaScript / React,1462000,INR,Annual,Synthetic
+7.1,Master's,Data Scientist,Consulting,Bengaluru,Large,Python / Machine Learning,1864000,INR,Annual,Synthetic
+13.3,Master's,Data Analyst,Telecommunications,Mumbai,Medium,SQL / Python,1571000,INR,Annual,Synthetic
+2.3,Bachelor's,Software Developer,Education,Kochi,Enterprise,Java / Python,870000,INR,Annual,Synthetic
+19.0,Bachelor's,Data Scientist,Education,Bengaluru,Large,Python / Machine Learning,2781000,INR,Annual,Synthetic
+15.1,Bachelor's,Frontend Developer,Banking & Finance,Mumbai,Startup,JavaScript / React,1598000,INR,Annual,Synthetic
+17.6,PhD,AI Engineer,Consulting,Hyderabad,Enterprise,Python / Deep Learning,3594000,INR,Annual,Synthetic
+3.2,Bachelor's,Data Scientist,Manufacturing,Kochi,Startup,Python / Machine Learning,1072000,INR,Annual,Synthetic
+6.7,Master's,Data Analyst,Information Technology,Bengaluru,Medium,SQL / Python,1253000,INR,Annual,Synthetic
+7.7,Master's,Data Scientist,Information Technology,Kochi,Large,Python / Machine Learning,1884000,INR,Annual,Synthetic
+11.0,Bachelor's,Data Engineer,Healthcare,Chennai,Medium,SQL / Spark,2120000,INR,Annual,Synthetic
+6.3,Bachelor's,Software Developer,Information Technology,Jaipur,Medium,Java / Python,1068000,INR,Annual,Synthetic
+1.7,Bachelor's,Backend Developer,Healthcare,Kolkata,Medium,Python / Java,835000,INR,Annual,Synthetic
+7.7,Master's,Data Analyst,Consulting,Pune,Startup,SQL / Python,1242000,INR,Annual,Synthetic
+5.5,Bachelor's,Software Developer,E-commerce,Delhi NCR,Startup,Java / Python,1044000,INR,Annual,Synthetic
+8.0,Bachelor's,Frontend Developer,Information Technology,Chennai,Startup,JavaScript / React,1035000,INR,Annual,Synthetic
+4.3,Master's,Backend Developer,E-commerce,Bengaluru,Startup,Python / Java,1312000,INR,Annual,Synthetic
+5.6,Bachelor's,Data Engineer,Banking & Finance,Delhi NCR,Large,SQL / Spark,1653000,INR,Annual,Synthetic
+12.7,Master's,Cybersecurity Analyst,Education,Mumbai,Medium,Security / Networking,1957000,INR,Annual,Synthetic
+8.1,Bachelor's,Backend Developer,Information Technology,Kolkata,Medium,Python / Java,1372000,INR,Annual,Synthetic
+7.2,Bachelor's,AI Engineer,Education,Jaipur,Large,Python / Deep Learning,1838000,INR,Annual,Synthetic
