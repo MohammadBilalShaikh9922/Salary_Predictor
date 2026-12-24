@@ -383,7 +383,12 @@ if page == "Salary Predictor":
         try:
             prediction = predict_salary(model, input_data)
 
-            record_prediction(experience, prediction)
+            # Save the prediction and all seven input factors.
+            record_prediction(
+                experience,
+                prediction,
+                input_data=input_data
+            )
 
             st.markdown("---")
             st.markdown("### Your Prediction")
